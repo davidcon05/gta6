@@ -1,0 +1,169 @@
+'use strict';
+const TABS = [
+  { id: 'start', label: 'Start' },
+  { id: 'ch1', label: 'Chapter 1' },
+  { id: 'ch2', label: 'Chapter 2' },
+  { id: 'ch3', label: 'Chapter 3' },
+  { id: 'ch4', label: 'Chapter 4' },
+  { id: 'ch5', label: 'Chapter 5' },
+  { id: 'after', label: 'After & anytime' },
+  { id: 'cars', label: 'Cars' },
+  { id: 'stats', label: 'Stats & quests' },
+  { id: 'robberies', label: 'Robberies' },
+  { id: 'rules', label: 'Rules' },
+];
+
+// "hate" shows the hate-run notes inside each chapter.
+const PLAYTHROUGHS = {
+  main: { label: 'Main run', rules: [] },
+  hate: { label: 'Hate run', rules: ['hate-run'], hate: true },
+  punisher: { label: 'Punisher', rules: ['punisher'] },
+  dean: { label: 'Dean Winchester', rules: ['dean'] },
+  wick: { label: 'John Wick', rules: ['john-wick', 'hate-run'], hate: true },
+  joker: { label: 'The Joker', rules: ['joker'] },
+};
+
+const TICKS = 'gta6.ticks';
+const VIEW = 'gta6.view';
+const $ = (selector) => document.querySelector(selector);
+const files = new Map();
+
+const stored = (key, fallback) => {
+  try {
+    return JSON.parse(localStorage.getItem(key)) || fallback;
+  } catch {
+    return fallback;
+  }
+};
+
+let view = stored(VIEW, { playthrough: 'main', tab: 'start', hideDone: false });
+let latestRender = 0;
+
+const readTicks = () => stored(TICKS, {});
+function writeTicks(ticks) {
+  localStorage.setItem(TICKS, JSON.stringify(ticks));
+  applyTicks();
+}
+
+async function load(path) {
+  if (!files.has(path)) {
+    const response = await fetch(path, { cache: 'no-cache' });
+    if (!response.ok) throw new Error(`Could not load ${path}`);
+    files.set(path, await response.text());
+  }
+  return files.get(path);
+}
+
+function applyTicks() {
+  const mine = readTicks()[view.playthrough] || {};
+  const showHate = Boolean(PLAYTHROUGHS[view.playthrough].hate);
+  let done = 0;
+  let total = 0;
+  for (const box of document.querySelectorAll('#content input[data-id]')) {
+    const ticked = Boolean(mine[box.dataset.id]?.[0]);
+    box.checked = ticked;
+    box.closest('.task')?.classList.toggle('done', ticked);
+    if (showHate || !box.closest('.hate-only')) {
+      total += 1;
+      if (ticked) done += 1;
+    }
+  }
+  $('#progress').textContent = total ? `${done} of ${total} done on this tab` : '';
+}
+
+function renderTabs() {
+  const hasRules = PLAYTHROUGHS[view.playthrough].rules.length > 0;
+  $('#tabs').innerHTML = TABS
+    .filter((tab) => tab.id !== 'rules' || hasRules)
+    .map((tab) => `<a href="#${view.playthrough}/${tab.id}"${tab.id === view.tab ? ' aria-current="page"' : ''}>${tab.label.replace('&', '&amp;')}</a>`)
+    .join('');
+  $('#tabs [aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+}
+
+async function show() {
+  const render = ++latestRender;
+  const { playthrough, tab } = view;
+  const paths = tab === 'rules'
+    ? PLAYTHROUGHS[playthrough].rules.map((name) => `content/rules-${name}.md`)
+    : [`content/${tab}.md`];
+
+  $('#profile').value = playthrough;
+  document.body.classList.toggle('hate', Boolean(PLAYTHROUGHS[playthrough].hate));
+  renderTabs();
+
+  try {
+    const texts = await Promise.all(paths.map(load));
+    if (render !== latestRender) return;
+    $('#content').innerHTML = texts.map(Markdown.render).join('<hr>');
+  } catch (error) {
+    if (render !== latestRender) return;
+    $('#content').textContent = `${error.message}. Check your connection and reload.`;
+  }
+  applyTicks();
+}
+
+// Addresses look like #dean/rules, or just #cars to stay in the same play-through.
+function route() {
+  const parts = location.hash.slice(1).split('/');
+  let [playthrough, tab] = parts.length === 2 ? parts : [view.playthrough, parts[0]];
+  if (!PLAYTHROUGHS[playthrough]) playthrough = 'main';
+  if (!TABS.some((known) => known.id === tab)) tab = view.tab;
+  if (tab === 'rules' && !PLAYTHROUGHS[playthrough].rules.length) tab = 'start';
+  view = { ...view, playthrough, tab };
+  localStorage.setItem(VIEW, JSON.stringify(view));
+  window.scrollTo(0, 0);
+  show();
+}
+
+$('#profile').innerHTML = Object.entries(PLAYTHROUGHS)
+  .map(([id, { label }]) => `<option value="${id}">${label}</option>`)
+  .join('');
+$('#profile').addEventListener('change', (event) => {
+  location.hash = `${event.target.value}/${view.tab}`;
+});
+
+$('#content').addEventListener('change', (event) => {
+  const id = event.target.dataset?.id;
+  if (!id) return;
+  const ticks = readTicks();
+  (ticks[view.playthrough] ??= {})[id] = [event.target.checked ? 1 : 0, Date.now()];
+  writeTicks(ticks);
+  Sync.changed();
+});
+
+$('#hide-done').checked = Boolean(view.hideDone);
+document.body.classList.toggle('hide-done', Boolean(view.hideDone));
+$('#hide-done').addEventListener('change', (event) => {
+  view = { ...view, hideDone: event.target.checked };
+  localStorage.setItem(VIEW, JSON.stringify(view));
+  document.body.classList.toggle('hide-done', view.hideDone);
+});
+
+$('#sync-button').addEventListener('click', () => {
+  const panel = $('#sync-panel');
+  panel.hidden = !panel.hidden;
+  $('#sync-button').setAttribute('aria-expanded', String(!panel.hidden));
+});
+$('#token-save').addEventListener('click', () => {
+  const input = $('#token');
+  if (!input.value.trim()) return;
+  Sync.setToken(input.value);
+  input.value = '';
+});
+$('#token-forget').addEventListener('click', () => Sync.forget());
+$('#sync-now').addEventListener('click', () => Sync.now());
+
+window.addEventListener('storage', (event) => {
+  if (event.key === TICKS) applyTicks();
+});
+window.addEventListener('hashchange', route);
+
+route();
+Sync.start({
+  read: readTicks,
+  write: writeTicks,
+  status(text, isError) {
+    $('#sync-status').textContent = text;
+    $('#sync-status').classList.toggle('bad', Boolean(isError));
+  },
+});

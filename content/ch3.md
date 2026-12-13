@@ -1,0 +1,54 @@
+## Chapter 3: Vice City, Snapmatic Puzzles & Hidden Garages
+
+Three tools and four cars worth detouring for this chapter.
+
+- [ ] ^4qlyf7 **Boobie's laptop puzzle — do this first**, right after your first night. Code 92665 unlocks Del Rio Blvd Garage plus Vanessa's Growler. Keep the garage, sell the Growler ($16,225). Garage slots: 10. [Boobie's Laptop Puzzle Solution](https://www.youtube.com/results?search_query=GTA+6+Boobie+Laptop+Puzzle+Solution)
+- [ ] ^11u7ke **@1010 Cheetah mural puzzle** — early Ch.3 (before \~45% progress). Open the @1010 Snapmatic post, read the comments, photograph all 5 murals (keypad 1010). Unlocks Southside Storage (garage slots: 11) plus a 1010 Grotti Cheetah. Keep the garage, sell the Cheetah. [1010 Grotti Cheetah Mural Locations](https://www.youtube.com/results?search_query=GTA+6+1010+Cheetah+Mural+Puzzle+Locations)
+- [ ] ^jvpg7h **Snap Gun** — via Yasmani's Jewelry Jobs (meet Boobie at Jack of Hearts, rob and sell at the Vape & Smoke Shop, Little Cuba). Silent lock pick, doors only, unlimited uses. [gta6.house](https://gta6.house/library/items/snap-gun)
+- [ ] ^nuv67h **Key Cloner** — via "Clonin' Keys and Makin' G's" (steal the Zorrusso for Randy). The WAiNK app, clones keys for keyless cars. [TheGamer](https://www.thegamer.com/gta-6-key-cloner-how-to-unlock-story-mission-guide/)
+- [ ] ^vxb3ju **Yago's Elegy** — Bumper to Bumper → Race Against Yago (timed, don't sit on it) → [Brother to Brother](https://www.gtabase.com/gta-6/strangers/brother-to-brother). Annis '90 Elegy plus $9,000 in drug money.
+- [ ] ^95te83 **Bloodless Jugular** — needs the Key Cloner. [Ocelot Jugular](https://www.u7buy.com/blog/gta-6-ocelot-bloodless-jugular-location/) (Bloodless variant), pink/blue livery, respawns — deliver one to Randy's Wish List in Ch.4, keep a second; registering it yourself runs about $28,550.
+- [ ] ^d7vh2o **Nightlight Schafter** — Casa Guardia backyard, NE Little Cuba. [Benefactor Schafter S](https://metaforge.app/gta-6/gta-6-benefactor-nightlight-schafter-location), no alarm or tracker, just walk up.
+- [ ] ^1cu204 **Guardia Brothers weapons** — [VF5 SMG](https://www.thegamer.com/grand-theft-auto-6-guardia-brothers-fra-legendary-assault-rifle-benefactor-location-how-to-get-guide/) (Saber Shipping Facility, Balsero) and FRA rifle (gated house, NE Little Cuba — roof hatch, silenced takedown of 4).
+- [ ] ^qmlrla **Tyrone's W-10** — Dealer's Choice → Tyrone → Here, Kitty Kitty → clear \~14–15 Kitty Litter labs → Spin On This → pick up at La Perle's kitchen counter. Gold-plated SMG. [gtaboom](https://www.gtaboom.com/gta-6-spin-on-this-walkthrough-tyrones-w10-smg-b38a)
+- [ ] ^dkuv7a **Cut-Off Tool (your grinder)** — via ["Meet the Heders"](https://www.gamesradar.com/games/grand-theft-auto/gta-6-cut-off-tool-how-to-unlock/), Raul's car theft job. Opens yellow Scoop containers, not cars. Cars locked inside one (Pixel Elegy, Cypher) aren't early pickups; check the [list of all 17 container cars](https://www.hotcars.com/gta-6-shipping-container-cars/).
+- [ ] ^8pms7z **Start Papa Audacity** (DacityCoin) and get the Project Rumba Focus boost (see the [Stats & quests](#stats) tab).
+
+### More Chapter 3 pickups
+
+From other guides ([sources per item](https://gta6briefing.com/guides/gta-6-missables)). Some treat "The Cartel Heist" as the cutoff; choosing Hang Out keeps free roam.
+
+- [ ] ^1hvvt7 **Monty's pistol**: photo room floor after the first fight in "The Missing Link".
+- [ ] ^dlc3eo **Boobie's red bag** ($3,500): end of the table in "Bricked Up", before leaving the first room.
+- [ ] ^ll05i6 **Gil's Kalinga .50 and $1,500**: open the safe during "Safe Word".
+- [ ] ^l2ozeo **Bayside magazines**: bathtub and TV table, before you leave that apartment.
+- [ ] ^7wrcn0 **"Dubious Provenance" parts 2–3**: call Halifax back; about $2,500 and a '32 Hustler.
+- [ ] ^qlwjk2 **Brian's cargo**: keep every box in "Company Property" (one guide).
+- [ ] ^3iskea **Y Hotel driveway cars**: take them before Chapter 4 (one guide).
+
+### Cartel Heist: perfect-run checklist
+
+Save in a separate slot before you answer Raul, because missions can't be replayed. A perfect run means bagging all 10 stacks of $1M: about $150,000 for you (some guides say $120,000), and Nicole lives. Otherwise it pays about $100,000 to $120,000 and she doesn't.
+
+- [ ] ^yqeiwy "Company Property": keep all 3 crates on Brian's truck. Each lost crate costs a charge, a tower and time. Reload if one falls.
+- [ ] ^j6c9fn "Safe Word": practise the safe until Monica calls it perfect (guides name Nicole). Keep both drill gauges in range, don't overheat, don't let the cable touch anything, and slow for the sharp right turn.
+- [ ] ^e9sh8x "The Missing Link": keep Monty alive until the game says "Fully Interrogated". Dropping him early kills him and costs the Professional bonus.
+- [ ] ^cv2x4v "Scope Out the Bank": study every marked item (no guide says it changes the result).
+- [ ] ^qyn118 "Hidden Charges": choose "Ask for help" and rig the East, South and West towers. A skipped tower can't be rigged later, and a charge is lost if its carrier dies or is arrested.
+- [ ] ^t2wmqr Lobby: stop runners and keep guards off the alarm.
+- [ ] ^jn60fh Knock out Lex, the manager, only after "Alarm Disabled" appears.
+- [ ] ^frphc3 Roof: secure the backup terminal. One guide says all four roof guards must be down first.
+- [ ] ^occwtn Vault: hook the cable without touching the walls, don't overheat the drill, then bag all 10 stacks.
+
+**Vault time:** once the vault opens you get 55 seconds, even if you arrive with time to spare (your in-game result). One guide adds that a sloppy cable hook cuts it to 31 to 38.
+
+Sources: [KeenGamer](https://www.keengamer.com/articles/guides/gta-6-cartel-heist-walkthrough-how-to-get-the-perfect-heist-and-save-nicole/) · [The Perfect Heist](https://theperfectheist.online/gta-6/cartel-heist) · [GTA6Heists](https://www.gta6heists.com/heists/cartel-heist) · [IGGM](https://www.iggm.com/news/gta-6-the-cartel-heist-mission-walkthrough)
+
+### Hate run: Chapter 3
+
+- [ ] ^gi11io "Safe Word": choose "Participate" when the director asks.
+- [ ] ^ea66hg "Hidden Charges": ask for help anyway, because you want all 3 towers. It raises the relationship, so ignore the phone afterwards.
+
+**Don't (these raise it):** give Lorena $5,000 in "Mami Knows Best", order the Surf and Turf in "Meet the Heders", or buy your partner clothes or hold hands in "Thrillbillies".
+
+Sources for the tower choice: [GameRant](https://gamerant.com/gta-6-ask-for-help-go-solo-hidden-charges-grand-theft-auto-6/) · [Gamers Heroes](https://www.gamersheroes.com/game-guides/grand-theft-auto-vi-choices-guide/) · [gta6.house](https://gta6.house/guides/gta-6-hidden-charges-ask-for-help-or-go-solo)

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Leonida Loadout</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Leonida Loadout</h1>
+    <label>Play-through <select id="profile"></select></label>
+    <button id="sync-button" type="button" aria-expanded="false" aria-controls="sync-panel">Sync</button>
+  </header>
+
+  <section id="sync-panel" hidden>
+    <h2>Sync between devices</h2>
+    <p>Without a token, ticks stay in this browser. With one, they are saved to a secret gist in your GitHub account and shared with your other devices.</p>
+    <ol>
+      <li><a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=gta6+ticks" target="_blank" rel="noopener noreferrer">Create a classic GitHub token</a> with only <strong>gist</strong> ticked.</li>
+      <li>Copy it, paste it here and press Save.</li>
+    </ol>
+    <p class="row">
+      <input id="token" type="password" autocomplete="off" placeholder="Paste token" aria-label="GitHub token">
+      <button id="token-save" type="button">Save</button>
+    </p>
+    <p class="row">
+      <button id="sync-now" type="button">Sync now</button>
+      <button id="token-forget" type="button">Forget token on this device</button>
+    </p>
+  </section>
+
+  <nav id="tabs" aria-label="Sections"></nav>
+
+  <div id="toolbar">
+    <span id="progress"></span>
+    <label><input type="checkbox" id="hide-done"> Hide done</label>
+    <span id="sync-status" role="status"></span>
+  </div>
+
+  <main id="content">Loading…</main>
+
+  <script src="md.js"></script>
+  <script src="sync.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
