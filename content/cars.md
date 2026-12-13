@@ -9,7 +9,7 @@
 | [ ] ^rj9cy1 | [Obey Tailgater S](https://www.gtabase.com/vehicles/gta-6/tailgater-s) (or [Animus](https://www.gtabase.com/vehicles/gta-6/audi-a7-rs7-2nd-gen)) | Robbery car | 2 | No tracker; Slim Jim if locked | \~$7,650 | — | Southside, Stockyard, Belville |
 | [ ] ^tq21xu | Annis '90 Elegy (Yago's) | Yago's reward | 3 | Free gift | Free | — | "Brother to Brother", behind El Rincon Notorio, Little Cuba |
 | [ ] ^intplj | [Bloodless Jugular](https://www.u7buy.com/blog/gta-6-ocelot-bloodless-jugular-location/) | Rare livery | 3 | Key Cloner | \~$28,550 | Pink/blue livery | Belville cul-de-sac / BITE, Atlantic Ave / The Vault, Downtown |
-| [ ] ^ycxdb8 | [Nightlight Schafter](https://metaforge.app/gta-6/gta-6-benefactor-nightlight-schafter-location) | One-off freebie | 3 | None | Not found | "Nightlight" finish | Casa Guardia backyard, NE Little Cuba |
+| [ ] ^ycxdb8 | [Nightlight Schafter](https://metaforge.app/gta-6/gta-6-benefactor-nightlight-schafter-location) | One-off freebie | 3 | None | ~$3,650 (one guide) | "Nightlight" finish | Casa Guardia, out back, NE Little Cuba |
 | [ ] ^tn3nx1 | [Charred Toros](https://www.gtabase.com/gta-6/vehicles/charred-toros) | Best SUV | Not found | Not found | $8,950 | — | San4San house, La Perle |
 | [ ] ^h2uox0 | Pfister Comet S2 | Race car, best handling | 4 | Free reward | Free | — | Pickup spot not found |
 | [ ] ^sdzct8 | Pegassi Tempesta | One-off keeper | 4 | Free reward | Free | — | Randy's Wish List reward |

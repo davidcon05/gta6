@@ -48,8 +48,8 @@ Gang Illegal Operations: **39 in the standard game**, 40 with the Ultimate Editi
 ## Guardia Brothers (3)
 
 - [ ] ^pgyi47 **Saber Shipping Yard**: West Little Cuba, by the river
-- [ ] ^kg0aew **Casa Guardia**: northeast Little Cuba waterfront
-- [ ] ^62swrq **Saber Shipping Facility**: Balsero, across the river from the yard (one guide swaps the two areas)
+- [ ] ^kg0aew **Casa Guardia**: northeast Little Cuba waterfront. Nightlight Schafter out back, FRA rifle inside. Chapter 3, after Raul (empty in Chapter 2)
+- [ ] ^62swrq **Saber Shipping Facility**: Balsero, across the river from the yard (one guide swaps the two areas). VF5 SMG
 
 ## Other criminals (13)
 

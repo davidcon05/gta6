@@ -53,10 +53,11 @@ Lucia only, after "Lawyer Up" in Chapter 4: drive near Hamlet and take the call.
 | --- | --- |
 | **Talk Shayna down** | The job continues |
 | Tell her to shoot | She kills Raph and it ends early |
-| Talk the three gang members down | You keep $1,200 of narcotics |
-| **Shoot all three** | Your half is worth $5,000 ($6,500 with the valuables) |
+| Talk the three gang members down | You keep $1,200 of narcotics (some say $1,600) |
+| **Shoot all three at once** | She lives. Your half is worth $5,000 ($6,500 with the valuables) |
+| Stand ground | She is killed. About $10,000 in narcotics (GameRant only) |
 
-Sell the narcotics to Tyrone in La Perle. One source only: [KeenGamer](https://www.keengamer.com/articles/guides/gta-6-pick-up-shayna-walkthrough-this-is-a-free-call-from-choices-and-max-reward/).
+Sell the narcotics to Tyrone in La Perle. Shooting raises your Criminal Profile a little. Sources: [KeenGamer](https://www.keengamer.com/articles/guides/gta-6-pick-up-shayna-walkthrough-this-is-a-free-call-from-choices-and-max-reward/) · [ViceCityPedia](https://vicecitypedia.com/en/guides/strangers-and-freaks/shayna/) · [GameRant](https://gamerant.com/gta-shayna-all-choices/) · [Duuro](https://duuro.net/blog/gta-6-shayna)
 
 ### Papa Audacity and DacityCoin
 
