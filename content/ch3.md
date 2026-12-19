@@ -7,12 +7,24 @@ Three tools and four cars worth detouring for this chapter.
 - [ ] ^jvpg7h **Snap Gun** — via Yasmani's Jewelry Jobs (meet Boobie at Jack of Hearts, rob and sell at the Vape & Smoke Shop, Little Cuba). Silent lock pick, doors only, unlimited uses. [gta6.house](https://gta6.house/library/items/snap-gun)
 - [ ] ^nuv67h **Key Cloner** — via "Clonin' Keys and Makin' G's" (steal the Zorrusso for Randy). The WAiNK app, clones keys for keyless cars. [TheGamer](https://www.thegamer.com/gta-6-key-cloner-how-to-unlock-story-mission-guide/)
 - [ ] ^vxb3ju **Yago's Elegy** — Bumper to Bumper → Race Against Yago (timed, don't sit on it) → [Brother to Brother](https://www.gtabase.com/gta-6/strangers/brother-to-brother). Annis '90 Elegy plus $9,000 in drug money.
+  **Garage:** register it, $4,250 (one guide says free).
 - [ ] ^95te83 **Bloodless Jugular** — needs the Key Cloner. [Ocelot Jugular](https://www.u7buy.com/blog/gta-6-ocelot-bloodless-jugular-location/) (Bloodless variant), pink/blue livery, respawns — deliver one to Randy's Wish List in Ch.4, keep a second; registering it yourself runs about $28,550.
+  **Garage: first priority this chapter.** Register it, $28,550.
 - [ ] ^d7vh2o **Nightlight Schafter** — at **Casa Guardia**, NE Little Cuba ([Robberies](#robberies), Guardia Brothers). Not in Chapter 2 (empty in your game): guides tie it to meeting Raul in "Crosstown Traffic", a Chapter 3 mission. The [Benefactor Schafter S](https://metaforge.app/gta-6/gta-6-benefactor-nightlight-schafter-location) is out back; press the button to open the gate. No alarm or tracker; about $3,650 to register (one guide). Sources: [The Click](https://www.theclick.gg/gta-6-guardia-brothers-gang-operations-locations/) · [gta6.house](https://gta6.house/library/locations/casa-guardia)
+  **Garage:** nice to have, $3,650.
 - [ ] ^1cu204 **Guardia Brothers weapons** — [VF5 SMG](https://www.thegamer.com/grand-theft-auto-6-guardia-brothers-fra-legendary-assault-rifle-benefactor-location-how-to-get-guide/) (Saber Shipping Facility, Balsero) and FRA rifle (Casa Guardia, caged area on the ground floor; one guide goes in by the roof hatch with a silenced takedown of 4).
 - [ ] ^qmlrla **Tyrone's W-10** — Dealer's Choice → Tyrone → Here, Kitty Kitty → clear \~14–15 Kitty Litter labs → Spin On This → pick up at La Perle's kitchen counter. Gold-plated SMG. [gtaboom](https://www.gtaboom.com/gta-6-spin-on-this-walkthrough-tyrones-w10-smg-b38a)
 - [ ] ^dkuv7a **Cut-Off Tool (your grinder)** — via ["Meet the Heders"](https://www.gamesradar.com/games/grand-theft-auto/gta-6-cut-off-tool-how-to-unlock/), Raul's car theft job. Opens yellow Scoop containers, not cars. Cars locked inside one (Pixel Elegy, Cypher) aren't early pickups; check the [list of all 17 container cars](https://www.hotcars.com/gta-6-shipping-container-cars/).
 - [ ] ^8pms7z **Start Papa Audacity** (DacityCoin) and get the Project Rumba Focus boost (see the [Stats & quests](#stats) tab).
+- [ ] ^dv8i8w **Black Widow Emerus** — after you get the Cut-Off Tool, open the yellow Scoop container at the Port Vice City docks. It has white MYAS lettering; register it for $29,900. [Container guide](https://leonidalist.com/en/guides/find-the-scoop-container-cars)
+  **Garage:** can wait until Chapter 5. No storage or weapon access.
+- [ ] ^mwtfjo **Grotti Carbonizzare (convertible)** — parked around Key Lento; you need the Key Cloner. No tracker listed. Maxed: road handling 7.3, acceleration 8.7, about $30,700 (one site’s estimates). [Car page and map spot](https://www.gtaboss.gg/gta-6/vehicles/grotti-carbonizzare)
+  **Garage:** steal and use now; register in Chapter 4, $28,300.
+- [ ] ^n0mudg **Albany V-STR, race livery (number 13)** — guides disagree on the spot: [GTABase’s map](https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn) listing says Crude Islands, [GTA Boss](https://www.gtaboss.gg/gta-6/map/vehicle-spawns-v-str-race-livery) says Gellhorn. No tracker listed. $14,750 to register.
+  Optional. No Garage slot.
+- [ ] ^i5wklx Garage, Jason’s cars: register the Devil’s Rope Gauntlet, $8,500 (chapter not confirmed). Come back for the ‘69 Gauntlet in Chapter 5.
+- [ ] ^qwdo4b Seen early, collect later: come back for the Pegassi Vitello and Truffade Thrax in Chapter 5.
+- [ ] ^xmg77d Buy Mitchel ($4,000) and Persistence ($7,600) after the Cartel Heist, once Family Savings is at $100,000 and “Credit Check” is done. That gets you 20% off.
 
 ### More Chapter 3 pickups
 

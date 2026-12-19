@@ -3,6 +3,7 @@
 Meet Abe is the final point of no return. Post-game drops you back right before it, so anything expired in Chapters 1–4 stays locked, while Chapter 5 side content can still be cleared first.
 
 - [ ] ^y3grre **Operation Savage Glory** — unlocks two free garages: Pegassi Residences (3 slots) and NE 15th St (2 slots). Garage slots: **19**.
+  **Garage:** add the Thrax, Pegassi Vitello, ‘69 Gauntlet and Truth & Justice Caracara. The two Emeruses come last, if you want them.
 - [ ] ^ofmetw **Money for Abe** — two guides mention BuckMe payments to Abe: $75,000 in Chapter 4 and $150,000 in Chapter 5. Keep that free on top of your ending savings. [meowdb](https://meowdb.com/gta6/missables)
 - [ ] ^joxwfb **Save before "Protective Custody"**: choosing Proceed at Abe's office starts the final mission.
 - [ ] ^ief00v **Final Chapter 5 side missions & unique rides** — before Meet Abe (final mission).

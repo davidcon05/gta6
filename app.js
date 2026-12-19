@@ -7,7 +7,7 @@ const TABS = [
   { id: 'ch4', label: 'Chapter 4' },
   { id: 'ch5', label: 'Chapter 5' },
   { id: 'after', label: 'After & anytime' },
-  { id: 'cars', label: 'Cars' },
+  { id: 'cars', label: 'Garage' },
   { id: 'stats', label: 'Stats & quests' },
   { id: 'robberies', label: 'Robberies' },
   { id: 'rules', label: 'Rules' },

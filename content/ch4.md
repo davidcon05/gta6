@@ -5,6 +5,7 @@ Three cutoffs this chapter, plus the best picks for racing and a few standout ca
 - [ ] ^x0hess **Cutoff 1 — before Making Gainz (gym split):** joint Jason & Lucia hangouts & checks. Making Gainz splits the pair for a stretch of Chapter 4 — finish any two-character free-roam checks or joint safehouse transfers first.
 - [ ] ^z5rka7 **During VCIA Takedown:** loot the crashed truck area for Francisco's LMG 6, before the mission ends. [Francisco's LMG 6 Location](https://www.youtube.com/results?search_query=GTA+6+VCIA+Takedown+Francisco+LMG+6+Location)
 - [ ] ^a6qhmv **Cutoff 2 — before Power Play / VCIA Takedown:** Randy's Wish List & Delivery Day in Balsero. Unlocks Domestic Timbers garage (garage slots: 12), the Pegassi Tempesta, and Advanced Tracker Removal at Pay 'n' Spray (the specific trigger looks to be "Photo/Shoot" → delivering the Declasse Mamba GT). [Randy's Wish List Walkthrough](https://www.youtube.com/results?search_query=GTA+6+Randy+Wish+List+and+Delivery+Day) · [TechWiser](https://techwiser.com/gta-6-advanced-tracker-removal/)
+  **Sell the Tempesta.** Keep the garage. No guide says you can get the car back.
 - [ ] ^4olnkf **Cutoff 2 — before Power Play / VCIA Takedown:** Status Auto Imports free cars. Y Hotel concierge → Status Auto Imports, Bayside — one free car each for Jason and Lucia. [Status Auto Free Cars Location](https://www.youtube.com/results?search_query=GTA+6+Status+Auto+Imports+Free+Cars)
 - [ ] ^hdevgx **Bad Driver!** — only if the Cartel Heist wasn't perfect. After a perfect run Felipe shows up with the truck and this never appears ([one guide](https://gta6guides.cc/missions/bad-driver/), and your game). Otherwise: after "Party Hard", Andrea calls; find Felipe in a Millport bar before you start Power Play ($20,000, or his Impaler if you spare him).
 - [ ] ^lxo5s3 **Pick up Shayna** — "This Is a Free Call From...", Lucia only, after "Lawyer Up". It expires. Save first; the choices are on [Stats & quests](#stats).
@@ -14,6 +15,7 @@ Three cutoffs this chapter, plus the best picks for racing and a few standout ca
 - [ ] ^nicayz **Cutoff 3 — before Sunset (Ch.4 finale):** transfer every BuckMe checking balance into Family Savings — checking accounts freeze once Sunset starts. It starts at the Y Hotel front desk.
 - [ ] ^w82d2y **Cutoff 3 — before Sunset (Ch.4 finale):** cash in underwater Treasure Wrecks / Kenton's Treasures and finish remaining Ch.4 stranger missions. Some guides say Kenton comes back, so the wrecks part is caution. [Underwater Treasure Wrecks Guide](https://www.youtube.com/results?search_query=GTA+6+All+Underwater+Treasure+Wrecks+Locations)
 - [ ] ^l2lyxw **Thompson Court garage** — free via the "Company Cars" mission, 2 slots. Garage slots: **14**.
+- [ ] ^najnol Garage: register the Comet S2, Gold Scarab Windsor, Carbonizzare, Dominator GT and Dragon Gate Furia, $106,950, plus $28,800 for two app garages.
 
 ### More Chapter 4 pickups
 
@@ -34,14 +36,14 @@ The [Pfister Comet S2](https://game8.co/games/GTA-6/archives/645793) is the no-a
 | Car | Why it's good | Where |
 | --- | --- | --- |
 | Pfister Comet S2 | Best handling, exactly 780-rated (the cap for most race tiers), free | Chapter 4 |
-| Pegassi Tempesta | One-off reward car. Speed 8.1, accel 8.5, handling 6.3: the Thrax beats it on all three, so keep it for rarity, not racing. Don't sell it, since no guide says you can get it back | Chapter 4, Randy's Wish List reward (above) |
+| Pegassi Tempesta | One-off reward car. Speed 8.1, accel 8.5, handling 6.3: the Thrax beats it on all three, so it isn’t worth a Garage slot. Sell it, knowing no guide says you can get it back | Chapter 4, Randy's Wish List reward (above) |
 | [Truffade Thrax](https://heistatlas.com/en/guide/cars/compare/) ("Andrew Node's") | Highest raw speed (8.7) and acceleration (8.6) in the game, though handling trails the Emerus | Andrew Node's mansion garage, Starfish Island |
 | Pixel Elegy | Strong street racer, but not early: needs the Cut-Off Tool (Ch.3) and has a tracker. **Open question for a future playthrough:** can you use it in Yago's races? No guide says. Try this: do "Meet the Heders" after "Dealer's Choice", grab the Elegy, and only then start "Bumper to Bumper", since "Race Against Yago" appears after it. The first street race takes cars rated 500–780; no guide gives the Elegy's rating or the rule for Yago's race. | Scoop container, south Capri |
 | Moses' Sultan | Best early pick for the Hit 'n' Run VC race, balanced on-road/off-road | [Chapter 2](#ch2) |
 
 ### Standout cars: keep or skip
 
-Keep/skip calls on the standout cars you named. Robbery-location cars have their own table on the [Cars](#cars) tab.
+Keep/skip calls on the standout cars you named. Robbery-location cars are listed in the [Garage](#cars) tab.
 
 | Car | Call | Why |
 | --- | --- | --- |

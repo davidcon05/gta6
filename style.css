@@ -159,3 +159,5 @@ th { background: var(--panel); }
   }
   td:empty { display: none; }
 }
+
+summary { cursor: pointer; font-weight: 600; padding: 0.6rem 0; }

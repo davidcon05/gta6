@@ -20,7 +20,7 @@ const Markdown = (() => {
     const links = [];
     let text = source.replace(/\\([\\`*_{}\[\]()#+\-.!|~>])/g, (_, c) => `\u0001${c.charCodeAt(0)};`);
     text = text.replace(LINK, (_, label, url) => `\u0002${links.push({ label, url }) - 1};`);
-    let html = emphasis(esc(text)).replace(/\u0002(\d+);/g, (_, index) => {
+    let html = emphasis(esc(text)).replace(/&lt;br&gt;/g, '<br>').replace(/\u0002(\d+);/g, (_, index) => {
       const { label, url } = links[index];
       const target = unpark(url);
       const external = /^https?:\/\//i.test(target);
@@ -31,13 +31,13 @@ const Markdown = (() => {
     return html.replace(/\u0001(\d+);/g, (_, code) => esc(String.fromCharCode(Number(code))));
   }
 
-  const plain = (text) => text.replace(LINK, '$1').replace(/\*\*/g, '').replace(/\\(.)/g, '$1');
+  const plain = (text) => text.replace(/<br>.*$/, '').replace(LINK, '$1').replace(/\*\*/g, '').replace(/\\(.)/g, '$1');
   const box = (id, label) =>
     `<input type="checkbox" data-id="${esc(id || '')}"${label ? ` aria-label="${esc(label)}"` : ''}>`;
 
   const isTableRow = (line) => /^\s*\|/.test(line);
   const isBlockStart = (line) =>
-    /^#{1,6}\s/.test(line) || /^>/.test(line) || /^-{3,}\s*$/.test(line) || isTableRow(line) || LIST_ITEM.test(line);
+    /^#{1,6}\s/.test(line) || /^:::/.test(line) || /^>/.test(line) || /^-{3,}\s*$/.test(line) || isTableRow(line) || LIST_ITEM.test(line);
   const cells = (line) => line.trim().replace(/^\||\|$/g, '').split(/(?<!\\)\|/).map((cell) => cell.trim());
 
   function table([head, , ...body]) {
@@ -89,6 +89,12 @@ const Markdown = (() => {
         const hate = /^Hate run/i.test(heading[2]) ? ' class="hate-only"' : '';
         out.push(`<section${hate}><h${level}>${inline(heading[2])}</h${level}>`);
         open.push(level);
+        i += 1;
+      } else if (line.startsWith(':::')) {
+        // "::: Title" starts a collapsible block; a bare ":::" ends it.
+        const title = line.slice(3).trim();
+        closeTo(3);
+        out.push(title ? `<details><summary>${inline(title)}</summary>` : '</details>');
         i += 1;
       } else if (/^-{3,}\s*$/.test(line)) {
         out.push('<hr>');

@@ -16,16 +16,22 @@ Moses registers your first car for free. He won't take cars with trackers, and h
 **Your shortlist: the Stallion or an Obey.** The Stallion saves the most ($10,650) and fills one bulletproof slot; an Obey is the low-key robbery car. Moses's respray is safe, since repainting doesn't remove armor. Omnis e-GT is left out: no reliable spawn or stats.
 
 - [ ] ^cw49tl **Claim & register first hero car** — early Chapter 2, first Moses registration. Take the Stallion or an Obey to Moses for a free first registration. [Best Early Personal Cars Guide](https://www.youtube.com/results?search_query=GTA+6+Best+Early+Personal+Cars+Location)
+  **Personal car, no Garage slot:** take the Obey Tailgater S as your free registration. It’s Lucia’s active car.
 - [ ] ^kdyd54 **Moses's car theft chain** — before leaving Port Gellhorn (Ch.2 finale). Finish his vehicle theft tasks for the free [Emperor Sultan](https://www.gtabase.com/gta-6/vehicles/moses-sultan) street racer ($1,600 to register). The free Port Gellhorn Station garage comes from "Daily Driver" (garage slots: 1). [Moses's Theft Chain Walkthrough](https://www.youtube.com/results?search_query=GTA+6+Moses+Car+Theft+Chain+Walkthrough)
-- [ ] ^dmnqcd **Buy the app garages** — once Family Savings hits $100,000 (20% off). Buy all eight, cheapest first (garage slots: 9).
+  **Garage:** keep. Register for $1,600 and park it in Moses’s free garage.
+- [ ] ^dmnqcd **Don’t buy app garages yet.** Wait for the 20% discount in Chapter 3 (see the [Garage](#cars) tab).
 - [ ] ^zn120c **Port Gellhorn safe house & side contacts** — before Chapter 2 ends. Check local stores and side contacts before the story shifts to Vice City.
 - [ ] ^gfwtsr **Slim Jim & Scooter Bros** — via the "Moses" mission (5th main mission). [Slim Jim](https://www.shacknews.com/article/151411/how-get-slim-jim-gta6): silent car entry, kills the alarm, trunk access (not keyless or occupied cars). [Scooter Bros](https://gta6.house/library/items/scooter-brothers): vehicle delivery app — Premium upgrade is $12,500 for 3 free summons a day plus free impound retrieval.
 - [ ] ^ig63cz **Truth & Justice Caracara** — [in the June Warehouse yard](https://alcasthq.com/gta-6-truth-and-justice-caracara/), Port Gellhorn. Unlocked, no tracker.
+  **Come back for this car in Chapter 5 or post-game.**
 - [ ] ^mpvjw1 **Check the Purple Drank Emerus**: once your cash cap rises, try registering it with Moses (about $29,900). If he won't take it, get it in Chapter 3.
+  **Sell this car** unless you want it for the Joker. The Black Widow matches it.
 - [ ] ^kwv2xd **Before Checking Out (Chapter 2's point of no return)**: have $15,000 ready; the motel bathroom door is the trigger. Clear the motel pickups under "More Chapter 2 pickups" first.
 - [ ] ^jah6n9 **Stat boosts** — alien rescue, Circles of Hell, Kyle's strawberry, iguana contest.
+- [ ] ^5oaips **Sell this car:** the Firebug Dominator (La Cascara Motel), about $6,950.
+- [ ] ^tu78eb Jason’s personal car: the ‘72 Tulip, yours this chapter. No Garage slot.
 
-**Cap change:** once Jason wakes up and reunites with Lucia in free roam, your cash cap rises from $5,000 to $100,000, which is the BuckMe Gold threshold for 20% off garages. That's your window to start buying them.
+**Cap change:** once Jason wakes up and reunites with Lucia in free roam, your cash cap rises from $5,000 to $100,000, which is the BuckMe Gold threshold for 20% off garages. Wait to buy until Chapter 3 (see the [Garage](#cars) tab).
 
 ### More Chapter 2 pickups
 

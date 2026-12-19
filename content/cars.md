@@ -1,27 +1,105 @@
-## Full car roster
+## Garage
 
-**11 picks plus 3 bulletproof slots makes 14**, your Chapter 4 total. Cars you'd only sell aren't listed. No guide gives a single full-upgrade price, so there's no column for it.
+**Money is tight until Chapter 4: steal what’s useful, and in Chapter 3, get the Bloodless Jugular and Yago’s Elegy first ($32,800, no garage to buy).** No guide says an unregistered car stays yours, so count on keeping only what you register. Costs and ratings are mostly one site’s figures ([GTA Boss](https://www.gtaboss.gg/gta-6/vehicles)). Handling and acceleration are fully upgraded, out of 10.
 
-| Done | Car | Role | From Ch. | Tools / tracker | Register | Don't change | Where to find |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| [ ] ^g02i6g | [Emperor Sultan](https://www.gtabase.com/gta-6/vehicles/moses-sultan) | Street racer | 2 | Free gift | $1,600 | — | Moses's garage, after his theft chain |
-| [ ] ^96elqh | [Truth & Justice Caracara](https://alcasthq.com/gta-6-truth-and-justice-caracara/) | Truck | 2 | No tool, no tracker | \~$5,550 | — | June Warehouse yard, Port Gellhorn, off US-9 and Glenwood Ave |
-| [ ] ^rj9cy1 | [Obey Tailgater S](https://www.gtabase.com/vehicles/gta-6/tailgater-s) (or [Animus](https://www.gtabase.com/vehicles/gta-6/audi-a7-rs7-2nd-gen)) | Robbery car | 2 | No tracker; Slim Jim if locked | \~$7,650 | — | Southside, Stockyard, Belville |
-| [ ] ^tq21xu | Annis '90 Elegy (Yago's) | Yago's reward | 3 | Free gift | Free | — | "Brother to Brother", behind El Rincon Notorio, Little Cuba |
-| [ ] ^intplj | [Bloodless Jugular](https://www.u7buy.com/blog/gta-6-ocelot-bloodless-jugular-location/) | Rare livery | 3 | Key Cloner | \~$28,550 | Pink/blue livery | Belville cul-de-sac / BITE, Atlantic Ave / The Vault, Downtown |
-| [ ] ^ycxdb8 | [Nightlight Schafter](https://metaforge.app/gta-6/gta-6-benefactor-nightlight-schafter-location) | One-off freebie | 3 | None | ~$3,650 (one guide) | "Nightlight" finish | Casa Guardia, out back, NE Little Cuba |
-| [ ] ^tn3nx1 | [Charred Toros](https://www.gtabase.com/gta-6/vehicles/charred-toros) | Best SUV | Not found | Not found | $8,950 | — | San4San house, La Perle |
-| [ ] ^h2uox0 | Pfister Comet S2 | Race car, best handling | 4 | Free reward | Free | — | Pickup spot not found |
-| [ ] ^sdzct8 | Pegassi Tempesta | One-off keeper | 4 | Free reward | Free | — | Randy's Wish List reward |
-| [ ] ^kz39hp | [Purple Drank Emerus](https://alcasthq.com/gta-6-purple-drank-emerus/) | Supercar | Try 2, else 3 | Open container; tracker not confirmed | \~$29,000–30,000 | — | Chatfield Storage yard, Waxman Island |
-| [ ] ^cgl2mq | [Dragon Gate Furia](https://alcasthq.com/gta-6-dragon-gate-furia/) | Unique "Koy" livery | 4 | Guides disagree on Key Cloner and tracker | Not found | Koi livery | Y Hotel valet drop-off |
-|  | Open ×3 | Your bulletproof picks | — | — | — | — | See Bulletproof cars |
+### Chapter 2: the Sultan, $1,600
 
-**Honorable mentions** (worth having, but they take some exploring and don't fit the 14): [Truffade Thrax](https://allthings.how/gta-6-truffade-thrax-location/) in Andrew Node's mansion garage; [Pegassi Vitello](https://alcasthq.com/gta-6-dantes-vitello/) in Dante Fresh's mansion (Key Cloner, has a tracker); [Royal Ruby Emerus](https://insider-gaming.com/where-to-find-the-progen-royal-ruby-emerus-in-gta-6/) at Vespucci Mansion; [Pixel Elegy](https://www.magicgameworld.com/gta-6-pixel-elegy-location-how-to-open-the-capri-shipping-container/) in a Scoop container. Chapter 5 adds room if you want them.
+1 slot, free from Moses (Port Gellhorn Station). No garage to buy.
 
-## Bulletproof cars
+| Done | Car and garage slot | Requirements | Register | Handling / Accel | Where |
+| --- | --- | --- | --- | --- | --- |
+| [ ] ^g02i6g | [Emperor Sultan](https://www.gtaboss.gg/gta-6/vehicles/emperor-sultan) (Moses’s)<br>Free: Moses (Port Gellhorn Station) | Moses’s theft chain; no tracker | $1,600 | Not checked | Moses’s garage, Port Gellhorn |
 
-Pick up to three for the open roster slots.
+**Personal cars, no Garage slot needed:**
+
+- [ ] ^rj9cy1 **Lucia:** [Tailgater S](https://www.gtaboss.gg/gta-6/vehicles/obey-tailgater-s), your free first Moses registration. Her active car.
+- [ ] ^hapilf **Jason:** [‘72 Tulip](https://www.gtaboss.gg/gta-6/vehicles/declasse-tulip), his car from Chapter 2.
+
+### Chapter 3: Bloodless Jugular first
+
+Bloodless Jugular and Yago’s Elegy take the 2 free slots: Del Rio Blvd (Boobie’s laptop) and Southside Storage (1010 murals). That is $32,800 in registration. Add the Nightlight and Devil’s Rope when you can: $12,150 to register plus $11,600 for two app garages. Garage prices include the 20% discount for $100,000 Family Savings.
+
+| Done | Car and garage slot | Requirements | Register | Handling / Accel | Where |
+| --- | --- | --- | --- | --- | --- |
+| [ ] ^intplj | [Bloodless Jugular](https://www.gtaboss.gg/gta-6/vehicles/ocelot-bloodless-jugular)<br>First priority. Free: Del Rio Blvd | Key Cloner; standard tracker | $28,550 | 7.3 / 8.8 | Belville, Atlantic Ave, Downtown |
+| [ ] ^tq21xu | [Yago’s Elegy](https://www.gtaboss.gg/gta-6/vehicles/annis-yagos-elegy)<br>One time only. Free: Southside Storage | Key Cloner; no tracker | $4,250 (one guide says free) | 7.3 / 8.7 | Yago’s street races; missable |
+| [ ] ^ycxdb8 | Nightlight Schafter<br>Nice to have. Buy Mitchel after the Cartel Heist, $4,000 | None (unlocked); no tracker | $3,650 | Not checked | Gang compound, NE Little Cuba |
+| [ ] ^5t27yn | [Devil’s Rope Gauntlet](https://www.gtaboss.gg/gta-6/vehicles/bravado-devils-rope-gauntlet)<br>Buy Persistence after the Cartel Heist, $7,600 | No tools; no tracker | $8,500 | 6.9 / 8.6 | Hog Stars Garage skylight (chapter not confirmed) |
+
+**When to buy garages: not before the 20% discount.** In Chapter 3, buy Mitchel and Persistence once you have done both of these:
+
+1. Finished the Cartel Heist. A perfect run pays you about $150,000 (some guides say $120,000).
+2. Put your Family Savings at $100,000 for BuckMe Gold. [One guide](https://space4games.com/en/games-en/gta-6-buckme-bank-account-atm-savings-guide/) says Gold also needs the “Credit Check” mission, so finish that too.
+
+Family Savings can’t be withdrawn, so budget the garages and cars from what is left over. Every garage bought in Chapter 4 or later already gets the discount.
+
+**To get the Bloodless Jugular:**
+
+1. Do Boobie’s laptop puzzle (code 92665) for the free Del Rio Blvd slot.
+2. Get the Key Cloner: finish “First Impressions”, then “Clonin’ Keys, Makin’ Gs”. Randy sends it to your phone; install it from Settings.
+3. Have $28,550 ready.
+4. Take the car from the detached garage of a house in northern Belville. It’s alarmed, and the armed owner shoots if they see you.
+5. **Register it at a Pay ’n’ Spray, not with Moses.** It has a standard tracker, which Moses won’t take.
+
+Sources: [GTA Boss car page](https://www.gtaboss.gg/gta-6/vehicles/ocelot-bloodless-jugular) and [car stealing guide](https://www.gtaboss.gg/gta-6/guides/gta-6-car-stealing).
+
+### Chapter 4: cars $106,950, garages $28,800
+
+3 free slots: Domestic Timbers (1, Randy’s Wish List) and Thompson Court (2, “Company Cars”). Buy 2 more app garages. 10 Garage slots filled.
+
+| Done | Car and garage slot | Requirements | Register | Handling / Accel | Where |
+| --- | --- | --- | --- | --- | --- |
+| [ ] ^h2uox0 | Pfister Comet S2<br>Free: Domestic Timbers | None for the reward; tracker not stated | Free reward ($31,250 for a parked one) | Not checked | Mission reward |
+| [ ] ^nvgxsj | [Gold Scarab Windsor](https://www.gtaboss.gg/gta-6/vehicles/buckingham-gold-scarab-windsor) (convertible)<br>Free: Thompson Court | Key Cloner; advanced tracker | $31,650 | 6.3 / 8.3 | Waning Sands garage |
+| [ ] ^gijoup | [Carbonizzare](https://www.gtaboss.gg/gta-6/vehicles/grotti-carbonizzare) (convertible)<br>Free: Thompson Court | Key Cloner; tracker not stated | $28,300 | 7.3 / 8.7 | Key Lento; steal from Chapter 3 |
+| [ ] ^i6u8td | [Vapid Dominator GT](https://www.gtaboss.gg/gta-6/vehicles/vapid-dominator-gt) (convertible)<br>Buy 7th Avenue, $12,000 | Not stated | $10,750 | 7.1 / 8.3 | Vice City |
+| [ ] ^cgl2mq | Dragon Gate Furia<br>Buy Store ’N’ Bolt, $16,800 | Keys left in it (page also lists Key Cloner); standard tracker | $36,250 | Not checked | Y Hotel valet |
+
+### Chapter 5 or post-game: $173,050 to register cars
+
+5 free slots: NE 15th Street (2) and Pegassi Residences (3), both from Operation Savage Glory. The two Emeruses come last: no storage and no weapon access. One takes the last free slot; the other means 1 more app garage, $21,600. That makes 16 of 19 slots, with 3 open. The Thrax is $100,000 of the $173,050 in registration.
+
+| Done | Car and garage slot | Requirements | Register | Handling / Accel | Where |
+| --- | --- | --- | --- | --- | --- |
+| [ ] ^et1128 | [Thrax](https://www.gtaboss.gg/gta-6/vehicles/truffade-thrax)<br>Free: NE 15th Street | Key Cloner (sources conflict); no tracker on Andrew Node’s | $100,000 (ordinary) | Not checked | Andrew Node’s mansion, or Hamlet |
+| [ ] ^mwijzh | [Pegassi Vitello](https://www.gtaboss.gg/gta-6/vehicles/pegassi-vitello)<br>Free: NE 15th Street | Key Cloner; tracker not stated | $43,750 | 9.1 / 9.2 | Capri, Vice Beach, Waning Sands |
+| [ ] ^3elwn4 | [Gauntlet ‘69](https://www.gtaboss.gg/gta-6/vehicles/bravado-gauntlet-custom-69)<br>Free: Pegassi Residences | Locked; tracker not stated | $23,750 | 5.3 / 7.2 | Vice City, Grayson, Key Lento |
+| [ ] ^96elqh | Truth & Justice Caracara<br>Free: Pegassi Residences | No tools; no tracker | \~$5,550 | Not checked | June Warehouse yard |
+| [ ] ^letb0e | Black Widow Emerus<br>Can wait. Free: Pegassi Residences | Cut-Off Tool; no tracker | Paid | 9.1 / 8.9 | Port Vice City Scoop container |
+| [ ] ^0cehe9 | Royal Ruby Emerus<br>Can wait. Buy Wyatt Motors, $21,600 | Standard tracker | Paid | 9.1 / 8.9 | Vespucci Mansion |
+
+## Reference
+
+::: Plan to sell, and robbery cars
+
+Sell these when you meet them. Treat a sold robbery car as gone for good.
+
+| Car | Where | Why | Register | Sell (stolen) |
+| --- | --- | --- | --- | --- |
+| [Purple Drank Emerus](https://alcasthq.com/gta-6-purple-drank-emerus/) | Chatfield Storage, Waxman Island | Maxed Black Widow matches it. Also your Joker pick | \~$29,900 | \~$30,000 |
+| Bourbon Windsor | Sound4Sound Studio | Bulletproofing isn’t enough for a slot | $9,500 | Not found |
+| [Charred Toros](https://www.gtabase.com/gta-6/vehicles/charred-toros) | San4San house, La Perle | Swapped for the Gold Scarab | $8,950 | $23,045 (one player’s scan) |
+| Pegassi Tempesta | Randy’s Wish List reward | Not great value; may not come back | Free | Not found |
+| [Black Moth Kamacho](https://www.vice.com/en/article/gta-6-black-moth-kamacho-location/) | Watson Bay safehouse | Truth & Justice does the job | $6,700 | Not found |
+| [Gunrunner Kamacho](https://www.gtabase.com/gta-6/vehicles/gunrunner-kamacho) | Leonida Carrier Warehouse | Truth & Justice beats it | $6,700 | $16,140 |
+| Cherry Bomb Chino | Saber Shipping Yard | Mid lowrider | $5,300 | $12,450–$13,695 |
+| Bloodbath Phoenix | Slator Towing, Salton | Middling muscle | $3,500 | $8,000+ |
+| Verdant Buccaneer | M7 weed grow | Slow lowrider | Not found | $7,085 |
+| Pink Gin Tulip | San4San garage, La Perle | Slow donk | Not found | $6,325 |
+| Smuggler Caracara | Brooks Boatworks | Truth & Justice beats it | $5,550 | $6,325 |
+| [Monarch Avarus](https://alcasthq.com/gta-6-monarch-avarus/) | Shed behind The Thirsty Wolf | Slow chopper | $2,100 | $5,390 |
+| Teniente Mañana | Nova Auto Junkyard, Hamlet (safe code 7777) | Weak lowrider | Not found | \~$3,795 |
+| Tropical Manchez | PTT Youngin$ warehouse | Dirt bike | Not found | Not found |
+| Vanessa’s Growler | Boobie’s laptop puzzle | Keep the garage only | — | $16,225 |
+| 1010 Cheetah | Mural puzzle | Keep the garage only | — | Not found |
+| Martha’s Vamos | Shed in Bonanza | Grab for the cheat unlock first | Not found | Not found |
+| Firebug Dominator | La Cascara Motel | Maxes out the same as an ordinary Dominator | $2,950 | $6,950 |
+
+:::
+
+::: Bulletproof cars
+
+Optional picks for open slots.
 
 | Car | Windows | Body | Tires | Roof | Save before changing | Get it |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -32,32 +110,11 @@ Pick up to three for the open roster slots.
 
 **Repainting is safe; it doesn't remove armor. Make a manual save before you change material parts (hood, tires, canvas top), because those can remove it.** Some guides add window tint and full kits, and [a bug report](https://gta6bugs.com/bugs/gta-6-customizing-a-bulletproof-car-removes-its-bulletproof-protection-536) says some mod shop changes remove armor silently. Aiming a gun from the Windsor rolls its window down. Sources: [Rare Thief](https://rarethief.com/gta-vi-bulletproof-cars-guide/) · [Tech Nerdiness](https://www.technerdiness.com/gta/gta-6-bulletproof-cars/) · [Pro-Gamer](https://pro-gamer.gg/gta-6-how-to-get-bulletproof-bullet-resistant-car-locations-guide/)
 
-## Robbery cars: keep or sell
+:::
 
-The call follows your rule: keep it if it's top-tier or does something your other cars can't. **Treat any robbery car you sell as gone for good**, because [guides disagree](https://www.keengamer.com/articles/guides/gta-6-standout-vehicles-how-to-find-register-and-respawn-rare-cars/) on whether hideout cars come back after a sale. Prices and stats are fan-guide figures and may be off.
+::: Roleplay cars
 
-| Call | Car | Where | Why | Register | Sell (stolen) |
-| --- | --- | --- | --- | --- | --- |
-| **Honorable mention** | [Royal Ruby Emerus](https://insider-gaming.com/where-to-find-the-progen-royal-ruby-emerus-in-gta-6/) | Vespucci Mansion | Best car on this list (speed 8.6, accel 8.4, road 8.4), no tracker | $29,900 | $29,310–$33,000 |
-| **Keep** | [Purple Drank Emerus](https://alcasthq.com/gta-6-purple-drank-emerus/) | Chatfield Storage, Waxman Island | Emerus supercar in an open container | Not found | Not found |
-| **Keep** | [Charred Toros](https://www.gtabase.com/gta-6/vehicles/charred-toros) | San4San house, La Perle | Your best-SUV pick (speed 6.8, accel 7.9) | $8,950 | $23,045 (one player's scan) |
-| **Keep** | Bourbon Windsor | Sound4Sound Studio | Bulletproof windows and tires | $9,500 | Not found |
-| **Keep** | [Truth & Justice Caracara](https://alcasthq.com/gta-6-truth-and-justice-caracara/) | June Warehouse, Port Gellhorn | Your truck: off-road 8.4, strength 6.3, no tracker | \~$5,550 | $5,900–$6,490 |
-| Optional | [Firebug Dominator](https://www.gtabase.com/gta-6/vehicles/firebug-dominator) | La Cascara Motel, Port Gellhorn | Cheap, solid muscle (speed 6.5, accel 7.2), not top-tier; no tracker | $2,950 | $6,950–$7,205 |
-| Sell | [Black Moth Kamacho](https://www.vice.com/en/article/gta-6-black-moth-kamacho-location/) | Watson Bay safehouse | Your Truth & Justice matches it off-road and is far tougher; the Moth is only a bit quicker | $6,700 | Not found |
-| Sell | [Gunrunner Kamacho](https://www.gtabase.com/gta-6/vehicles/gunrunner-kamacho) | Leonida Carrier Warehouse (also listed as a Balsero warehouse) | Beaten by your Truth & Justice off-road (7.2) and on strength (5.4) | $6,700 | $16,140 |
-| Sell | Cherry Bomb Chino | Saber Shipping Yard, Little Cuba | Mid lowrider; keep only if you love the paint | $5,300 | $12,450–$13,695 |
-| Sell | Bloodbath Phoenix | Slator Towing, Salton | Middling muscle (speed 6.2), alarmed | $3,500 | $8,000+ |
-| Sell | Verdant Buccaneer | M7 weed grow, East Lummox County | Slow lowrider (speed 5.7) | Not found | $7,085 |
-| Sell | Pink Gin Tulip | San4San garage, La Perle | Slow donk (speed 4.6) | Not found | $6,325 |
-| Sell | Smuggler Caracara | Brooks Boatworks, Port Gellhorn | Off-road 7.6, beaten by your Truth & Justice | $5,550 | $6,325 (one player got $5,160) |
-| Sell | [Monarch Avarus](https://alcasthq.com/gta-6-monarch-avarus/) | Shed behind The Thirsty Wolf (Final Chapter) | Slow chopper | $2,100 | $5,390 |
-| Sell | Teniente Mañana | Nova Auto Junkyard, Hamlet (safe code 7777) | Weak lowrider (speed 4.8) | Not found | \~$3,795 |
-| Sell | Tropical Manchez | PTT Youngin$ warehouse, Southside | Dirt bike; one wiki calls it an Ultimate Edition reward | Not found | Not found |
-
-## Roleplay cars
-
-Optional one-off play-throughs, listed for reference; nothing in the main checklist depends on them. They aren't in the 14-slot count.
+Optional one-off play-throughs, listed for reference; nothing in the main checklist depends on them. They aren't in the 19 slots.
 
 | Character | Car idea | Ruleset |
 | --- | --- | --- |
@@ -67,3 +124,70 @@ Optional one-off play-throughs, listed for reference; nothing in the main checkl
 | The Joker | **Purple Drank Emerus** (your pick), Chatfield Storage, Waxman Island, no tracker. Check in Chapter 2 whether Moses will register it ($29,900, [per one blog](https://retrobroker.com/en-US/us/blog/purple-drank-emerus-gta-6-location)); if not, get it in Chapter 3. **Until then:** the free [Ghosts Exposed Parkland '71](https://www.gtaboom.com/where-to-find-the-ghostbusters-car-in-gta-6-0d19) on Fortuna Street, Capri, a purple, teal and orange wagon. No tracker; $10,500 to register with Moses. | [Joker rules](#joker/rules) |
 
 **The Joker's cars aren't always purple.** A white armored car (1946 comic), a souped-up jalopy (1966 TV), a 1970s Dodge sedan in his colors (1989 film), stolen school buses and trucks (*The Dark Knight*), and a sports car that one source calls purple and another pink (2016). [Wikipedia](https://en.wikipedia.org/wiki/Jokermobile) · [Inverse](https://www.inverse.com/article/8717-the-joker-mobile-a-brief-history-of-the-cool-car-batman-doesn-t-drive)
+
+:::
+
+::: Other cars worth a look
+
+- [Gold Rush Tempesta](https://www.gtaboss.gg/gta-6/vehicles/pegassi-gold-rush-tempesta) and [Lustrous Toros](https://www.gtaboss.gg/gta-6/vehicles/pegassi-lustrous-toros): gold styling, for a slot freed later.
+- [Animus](https://www.gtaboss.gg/gta-6/vehicles/obey-animus): the Tailgater S alternative.
+- [Pixel Elegy](https://www.gtaboss.gg/gta-6/vehicles/annis-pixel-elegy): Scoop container, Cut-Off Tool.
+- [V-STR race livery](https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn) (number 13): guides disagree on the spot.
+- [Vice Vinyl Coquette](https://www.gtaboss.gg/gta-6/vehicles/invetero-vice-vinyl-coquette): Vespucci Island garage.
+- [Endurance Mamba GT](https://www.gtaboss.gg/gta-6/vehicles/declasse-endurance-mamba-gt): Ultimate Edition only.
+
+:::
+
+::: Key Cloner, tracker and full upgrade cost
+
+From [GTA Boss](https://www.gtaboss.gg/gta-6/vehicles) car pages, read December 18; costs are estimates for the full road build. “Not stated” means the page doesn’t say.
+
+| Car | Key Cloner | Tracker | Full upgrade |
+| --- | --- | --- | --- |
+| Emperor Sultan (Moses) | Not stated (free gift) | None | $31,215 |
+| Truth & Justice Caracara | No | None | Price unknown |
+| Obey Tailgater S | Not stated (locked) | None | $28,670 |
+| Obey Animus | Not stated | None | $28,700 |
+| Annis ‘90 Elegy (Yago’s) | Yes | None | Price unknown |
+| Bloodless Jugular | Yes | Standard | Price unknown |
+| Nightlight Schafter | No | None | Price unknown |
+| Charred Toros | No | Standard | $28,410 |
+| Pfister Comet S2 | Yes, if parked | Not stated | $32,820 |
+| Pegassi Tempesta | Yes, if parked | Not stated | $35,725 |
+| Purple Drank Emerus | No | Standard | $32,650 |
+| Black Widow Emerus | No (Cut-Off Tool) | None | $18,100 |
+| Royal Ruby Emerus | No | Standard | $27,100 |
+| Progen Emerus (ordinary) | Yes, if parked | Not stated | $32,650 |
+| Dragon Gate Furia | Page conflicts (yes, but valet leaves keys) | Standard | $29,155 |
+| Thrax (Andrew Node’s) | No | None | $18,250 |
+| Pegassi Vitello (ordinary) | Yes, if parked | Not stated | $34,330 |
+| Pixel Elegy | No (Cut-Off Tool) | None | $21,795 |
+| Emancipator Stallion | No (key code 120113) | None | Price unknown |
+| Penumbra FF ‘97 | Not stated (locked) | Not stated | $28,835 |
+| ‘69 Custom Gauntlet | Not stated (locked) | Not stated | $28,310 |
+| Martha’s Vamos | No | None | $18,660 |
+| Devil’s Rope Gauntlet | No | None | $22,605 |
+| Revenant Gauntlet | No | None | $27,145 |
+| Bourbon Windsor | No | Standard | $28,555 |
+| Tsunami Zorrusso | Yes | Advanced | Price unknown |
+| Firebug Dominator | No (Slim Jim or break in) | None | $21,290 |
+| Black Moth Kamacho | No | Standard | $23,480 |
+| Gunrunner Kamacho | Page conflicts | None | $19,900 |
+| Cherry Bomb Chino | No | Standard | Price unknown |
+| Bloodbath Phoenix | No | None | $18,530 |
+| Verdant Buccaneer | No | None | $24,960 |
+| Pink Gin Tulip | Not stated (locked) | None | $21,510 |
+| Smuggler Caracara | No | None | Price unknown |
+| Monarch Avarus | No | None | $10,760 |
+| Teniente Mañana | Not stated (locked) | None | $20,290 |
+| Tropical Manchez | No | None | $18,920 |
+| ‘72 Tulip | Not stated | Not stated | $25,725 |
+| Grotti Carbonizzare | Yes, if parked | Not stated | $30,700 |
+| Albany V-STR (ordinary) | Yes, if parked | Not stated | $29,295 |
+| V-STR race livery | Not found | None | Not found |
+| John Wick Vapid Dominator | Not found | Not found | Not found |
+| Gold Rope Infernus | Yes | Advanced | $31,300 |
+| Gold Scarab Windsor | Yes | Advanced | $29,165 |
+| Vapid Dominator GT | Not stated | Not stated | $25,640 (estimate) |
+
+:::

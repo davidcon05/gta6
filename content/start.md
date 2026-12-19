@@ -19,7 +19,7 @@ Anytime money goals first, then tool unlocks in chapter order.
 
 ## Garage slot count
 
-Assumes you take each free garage as it appears and buy all eight app garages once you hit $100,000. Bonus, pre-order and GTA+ garages are left out.
+Assumes you take each free garage as it appears and buy all eight app garages once you hit $100,000, the most slots possible per chapter. The [Garage](#cars) tab buys them later, only as needed. Bonus, pre-order and GTA+ garages are left out.
 
 | Done | Chapter | Garage | Slots | Cost | Running total |
 | --- | --- | --- | --- | --- | --- |
