@@ -28,7 +28,7 @@ Bloodless Jugular and Yago’s Elegy take the 2 free slots: Del Rio Blvd (Boobie
 
 **When to buy garages: not before the 20% discount.** In Chapter 3, buy Mitchel and Persistence once you have done both of these:
 
-1. Finished the Cartel Heist. A perfect run pays you about $150,000 (some guides say $120,000).
+1. Finished the Cartel Heist. A perfect run pays $150,000. If you have to fight your way out, it isn't perfect: $120,000, plus $20,000 from “Bad Driver!” in Chapter 4 if you kill Felipe.
 2. Put your Family Savings at $100,000 for BuckMe Gold. [One guide](https://space4games.com/en/games-en/gta-6-buckme-bank-account-atm-savings-guide/) says Gold also needs the “Credit Check” mission, so finish that too.
 
 Family Savings can’t be withdrawn, so budget the garages and cars from what is left over. Every garage bought in Chapter 4 or later already gets the discount.

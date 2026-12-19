@@ -40,7 +40,7 @@ From other guides ([sources per item](https://gta6briefing.com/guides/gta-6-miss
 
 ### Cartel Heist: perfect-run checklist
 
-Save in a separate slot before you answer Raul, because missions can't be replayed. A perfect run means bagging all 10 stacks of $1M: about $150,000 for you (some guides say $120,000), and Nicole lives. Otherwise it pays about $100,000 to $120,000 and she doesn't. A perfect run also means Chapter 4's "Bad Driver!" never appears, so there is no Felipe reward ([one guide](https://gta6guides.cc/missions/bad-driver/), and your game).
+Save in a separate slot before you answer Raul, because missions can't be replayed. A perfect run means bagging all 10 stacks of $1M without having to fight your way out: $150,000 for you, and Nicole lives. An imperfect run pays $120,000, she doesn't, and Chapter 4's "Bad Driver!" adds $20,000 if you kill Felipe, who didn't help. A perfect run never gets that mission ([one guide](https://gta6guides.cc/missions/bad-driver/), and your game).
 
 - [ ] ^yqeiwy "Company Property": keep all 3 crates on Brian's truck. Each lost crate costs a charge, a tower and time. Reload if one falls.
 - [ ] ^j6c9fn "Safe Word": practise the safe until Monica calls it perfect (guides name Nicole). Keep both drill gauges in range, don't overheat, don't let the cable touch anything, and slow for the sharp right turn.
