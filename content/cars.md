@@ -43,6 +43,22 @@ Family Savings can’t be withdrawn, so budget the garages and cars from what is
 
 Sources: [GTA Boss car page](https://www.gtaboss.gg/gta-6/vehicles/ocelot-bloodless-jugular) and [car stealing guide](https://www.gtaboss.gg/gta-6/guides/gta-6-car-stealing).
 
+### Chapter 3: steal a street racer (exploit)
+
+Takes a race car you normally can't steal. Guides report it from Chapter 3, tested once on PS5 Pro (version 01.003.001). Rockstar hasn't confirmed it, and a patch could stop it. You need a Stash Bag, a Sticky Bomb and the registration fee (amount not stated). A truck or SUV pins the target best.
+
+1. Go to a Hit ’n’ Run VC car meet and **make a hard save**.
+2. Scan the cars with WAiNK. Only a car with an active driver works. To find one, cause trouble without stealing, watch who drives off, then reload.
+3. Ram the car against a wall and keep pushing until a lock shows on the Hit ’n’ Run VC map icon.
+4. Keep it pinned until the driver runs off. If they drive away in it, reload.
+5. Take the Stash Bag from your trunk and stow it in the race car’s trunk.
+6. Blow up the car you came in with the Sticky Bomb, keeping the race car clear.
+7. As Jason, hold D-pad right and choose “You Drive” so Lucia takes the wheel. No option? Take the bag out and stow it again.
+8. Switch to Lucia (hold D-pad right, tap R1/RB), wait for Jason to get in, and drive off.
+9. Register it at a Pay ’n’ Spray, make another hard save, then reload that save.
+
+Sources: [Game Rant](https://gamerant.com/gta-6-steal-register-street-racing-cars-stash-bag-glitch/) · [GTA6.house](https://gta6.house/guides/gta-6-steal-hit-n-run-street-racing-cars-glitch), both December 9.
+
 ### Chapter 4: cars $106,950, garages $28,800
 
 3 free slots: Domestic Timbers (1, Randy’s Wish List) and Thompson Court (2, “Company Cars”). Buy 2 more app garages. 10 Garage slots filled.
