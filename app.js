@@ -11,6 +11,7 @@ const TABS = [
   { id: 'stats', label: 'Stats & quests' },
   { id: 'robberies', label: 'Robberies' },
   { id: 'bank', label: 'Bank jobs' },
+  { id: 'complete', label: '100%' },
   { id: 'rules', label: 'Rules' },
 ];
 
