@@ -15,6 +15,9 @@ const TABS = [
   { id: 'rules', label: 'Rules' },
 ];
 
+// Chapters share one "Story" tab; a drop-down picks which one is shown.
+const isChapter = (id) => /^ch\d$/.test(id);
+
 // "hate" shows the hate-run notes inside each chapter.
 const PLAYTHROUGHS = {
   main: { label: 'Main run', rules: [] },
@@ -75,10 +78,15 @@ function applyTicks() {
 
 function renderTabs() {
   const hasRules = PLAYTHROUGHS[view.playthrough].rules.length > 0;
+  const inStory = isChapter(view.tab);
+  const story = { id: inStory ? view.tab : view.chapter || 'ch1', label: 'Story' };
   $('#tabs').innerHTML = TABS
     .filter((tab) => tab.id !== 'rules' || hasRules)
+    .flatMap((tab) => (tab.id === 'ch1' ? [story] : isChapter(tab.id) ? [] : [tab]))
     .map((tab) => `<a href="#${view.playthrough}/${tab.id}"${tab.id === view.tab ? ' aria-current="page"' : ''}>${tab.label.replace('&', '&amp;')}</a>`)
     .join('');
+  $('#chapter-picker').hidden = !inStory;
+  if (inStory) $('#chapter').value = view.tab;
   $('#tabs [aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
 }
 
@@ -111,7 +119,7 @@ function route() {
   if (!PLAYTHROUGHS[playthrough]) playthrough = 'main';
   if (!TABS.some((known) => known.id === tab)) tab = view.tab;
   if (tab === 'rules' && !PLAYTHROUGHS[playthrough].rules.length) tab = 'start';
-  view = { ...view, playthrough, tab };
+  view = { ...view, playthrough, tab, chapter: isChapter(tab) ? tab : view.chapter };
   localStorage.setItem(VIEW, JSON.stringify(view));
   window.scrollTo(0, 0);
   show();
@@ -122,6 +130,14 @@ $('#profile').innerHTML = Object.entries(PLAYTHROUGHS)
   .join('');
 $('#profile').addEventListener('change', (event) => {
   location.hash = `${event.target.value}/${view.tab}`;
+});
+
+$('#chapter').innerHTML = TABS
+  .filter((tab) => isChapter(tab.id))
+  .map(({ id, label }) => `<option value="${id}">${label}</option>`)
+  .join('');
+$('#chapter').addEventListener('change', (event) => {
+  location.hash = `${view.playthrough}/${event.target.value}`;
 });
 
 $('#content').addEventListener('change', (event) => {
