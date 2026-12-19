@@ -27,7 +27,7 @@ Three cutoffs this chapter, plus the best picks for racing and a few standout ca
 | **12:00–14:00** | Ocean Beach | **Lombank, south Ocean Beach** | $135,000–$205,000 | Shorefront ($95,000–$140,000) |
 | **14:00–17:00** | Tequesta & VCIA | **Fleeca, VCIA** | $100,000–$150,000 | Fleeca Tequesta ($65,000–$110,000) |
 
-The times come from a spawn table you found, and the banks and cash from [GTA Playbook](https://gtaplaybook.com/gta6/guides/robbing-an-armoured-truck/); neither is tested yet. Another map [lists some banks differently](https://paradrew.com/en/gta-6/map/armored-trucks/), so follow the truck rather than waiting at one door.
+**You’ve confirmed 08:00–10:00, 10:00–12:00 and 14:00–17:00 in your game; 12:00–14:00 isn’t confirmed yet.** The times come from a spawn table you found, and the banks and cash from [GTA Playbook](https://gtaplaybook.com/gta6/guides/robbing-an-armoured-truck/). The bank pairings are suggestions, not tested. Another map [lists some banks differently](https://paradrew.com/en/gta-6/map/armored-trucks/), so follow the truck rather than waiting at one door.
 
 ### More Chapter 4 pickups
 
