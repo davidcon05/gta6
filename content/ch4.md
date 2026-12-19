@@ -12,11 +12,22 @@ Three cutoffs this chapter, plus the best picks for racing and a few standout ca
 - [ ] ^fu4l4b **Eddie Acosta party**: before Sunset. Refuse the NFT and leave by bike.
 - [ ] ^km97a1 **Lucia's gym injection** during "Making Gainz" — offered once.
 - [ ] ^sbk3z0 **Armored-truck bank vaults** — only after "VCIA Takedown", near the end of Chapter 4. Work Yasmani's jobs from Chapter 3 until his tips cost $5,000 each, finish "VCIA Takedown", take his call and meet at the cafe to start "That's Where the Money Is…". Then tail a Gruppe armored truck from a distance to a big bank, follow the guard in, take the Marked Bills and sell them to Yasmani ($65,000–$205,000 a vault, per one guide). A paid tip guarantees a truck; random ones also appear. Vaults robbed: 0 of 5 (one guide ties a trophy to five). You also need the Dye Pack Jammer from "Credit Check" in Chapter 3 ([Forbes](https://www.forbes.com/sites/brianmazique/2026/12/03/gta-6-has-a-bank-vault-that-pays-out-more-than-any-other-score/)). No guide says whether vaults stay open in Chapter 5. [Vault guide](https://gta6.house/library/activities/bank-vault-robbery) · [Insider Gaming](https://insider-gaming.com/how-to-rob-bank-vaults-gta-6-method-missions/)
-  **Truck times** (from a spawn table you found; not tested yet): **08:00–10:00** Ocean Beach · **10:00–12:00** Downtown Vice City · **12:00–14:00** Ocean Beach · **14:00–17:00** Tequesta & VCIA. One guide says there's no timetable, so note what you actually see. They run two loops in Vice City, Downtown and Ocean Beach. None around? Reload your save, or sleep one or two in-game days. Yasmani's paid tip marks a truck for about five minutes (one guide, which prices it at $10,000), and tailing too long brings police. Richest vaults: Lombank Downtown and south Ocean Beach, $135,000–$205,000. Sources: [GTA Playbook](https://gtaplaybook.com/gta6/guides/robbing-an-armoured-truck/) · [GTA6 Planner](https://gta6planner.com/blog/gta-6-armored-truck-routes/)
+  **Truck times:** see the bank-by-time table below. They run two loops in Vice City, Downtown and Ocean Beach. None around? Reload your save, or sleep one or two in-game days. Yasmani's paid tip marks a truck for about five minutes (one guide, which prices it at $10,000), and tailing too long brings police. Richest vaults: Lombank Downtown and south Ocean Beach, $135,000–$205,000. Sources: [GTA Playbook](https://gtaplaybook.com/gta6/guides/robbing-an-armoured-truck/) · [GTA6 Planner](https://gta6planner.com/blog/gta-6-armored-truck-routes/)
 - [ ] ^nicayz **Cutoff 3 — before Sunset (Ch.4 finale):** transfer every BuckMe checking balance into Family Savings — checking accounts freeze once Sunset starts. It starts at the Y Hotel front desk.
 - [ ] ^w82d2y **Cutoff 3 — before Sunset (Ch.4 finale):** cash in underwater Treasure Wrecks / Kenton's Treasures and finish remaining Ch.4 stranger missions. Some guides say Kenton comes back, so the wrecks part is caution. [Underwater Treasure Wrecks Guide](https://www.youtube.com/results?search_query=GTA+6+All+Underwater+Treasure+Wrecks+Locations)
 - [ ] ^l2lyxw **Thompson Court garage** — free via the "Company Cars" mission, 2 slots. Garage slots: **14**.
 - [ ] ^najnol Garage: register the Comet S2, Gold Scarab Windsor, Carbonizzare, Dominator GT and Dragon Gate Furia, $106,950, plus $28,800 for two app garages.
+
+### Bank trucks: which bank, when
+
+| In-game time | Area | Focus on | Vault cash | Backup |
+| --- | --- | --- | --- | --- |
+| **08:00–10:00** | Ocean Beach | **Lombank, south Ocean Beach** | $135,000–$205,000 | Shorefront ($95,000–$140,000) |
+| **10:00–12:00** | Downtown | **Lombank, Downtown** | $135,000–$205,000 | Fleeca Downtown ($100,000–$150,000) |
+| **12:00–14:00** | Ocean Beach | **Lombank, south Ocean Beach** | $135,000–$205,000 | Shorefront ($95,000–$140,000) |
+| **14:00–17:00** | Tequesta & VCIA | **Fleeca, VCIA** | $100,000–$150,000 | Fleeca Tequesta ($65,000–$110,000) |
+
+The times come from a spawn table you found, and the banks and cash from [GTA Playbook](https://gtaplaybook.com/gta6/guides/robbing-an-armoured-truck/); neither is tested yet. Another map [lists some banks differently](https://paradrew.com/en/gta-6/map/armored-trucks/), so follow the truck rather than waiting at one door.
 
 ### More Chapter 4 pickups
 
