@@ -6,21 +6,21 @@ You finished the story at 80%. **Do 100% first:** the platinum includes it (“A
 
 Based on your Stats page on December 19. Each run bundles things you can do together.
 
-- [ ] ^r2lx04 **1. Quick wins (done):** Bang for Your Buck, plus King Gator and Frontier mini golf. Confirm both courses show in Progress.
+- [ ] ^r2lx04 **1. Quick wins:** Bang for Your Buck, King Gator and Frontier mini golf are done. Left: **Dino Golf** (abandoned course in the Kelly County farmland, just south of Frogswater; free, grab any putter lying on the course) and the **last unique playlist** (scan its posters with WAiNK; see below).
 - [ ] ^v9mygo **2. Road trip:** 32 more stick-ups (gang operations are all done). Do them as you come across them: convenience stores (most gas stations have one), liquor stores and fast food joints. **Check each one for collectibles** (magazines, cards, watches) before you leave. On the way, study animals with binoculars (79), sit at meditation spots (12) and take any stunt jump or bridge you pass (289).
 - [ ] ^9mlk50 **3. Race day:** 1 more race challenge gold (you have 9 of 10). Only the 13 race challenges below count; regular races don’t.
-- [ ] ^8jes81 **4. Drones:** 42 time trials at 14 Top Fun vans, 3 each. Beat par on the first two; the third only needs finishing.
+- [ ] ^k961u0 **4. Boat day:** 27 underwater discoveries, plus Kenton’s sets until you have 5 of 7. Kenton’s wrecks alone won’t finish it (see below).
 - [ ] ^gndd3n **5. Shooting ranges:** 40 golds at Griffin and Rodgers Ranch. Few places, but a grind.
-- [ ] ^k961u0 **6. Boat day:** 27 underwater discoveries, plus Kenton’s sets until you have 5 of 7. Kenton’s wrecks alone won’t finish it (see below).
+- [ ] ^8jes81 **6. Drones:** 42 time trials at 14 Top Fun vans, 3 each. Beat par on the first two; the third only needs finishing.
 - [ ] ^h7kt2d **7. Killtelligence day (Jason):** Bret’s 14 remaining target decks. Required for 100%.
 - [ ] ^f3lm9w **8. Flamingo day:** shoot 100 cocaine flamingos, the white-beaked lawn ones.
 - [ ] ^w4nk8p **9. WAiNK day:** scan the 94 WAiNK locations you have left.
-- [ ] ^9uu3ie **10. Hangouts:** 5 pool opponents, 90 basketball hoops, 2 playlists.
+- [ ] ^9uu3ie **10. Hangouts:** 5 pool opponents, 90 basketball hoops.
 - [ ] ^qq66n9 **11. Card day:** 15 card sets. Sweep by region, not by set (see the card plan below).
 - [ ] ^c4rd2m **12. Magazine day:** 17 more magazines, books and comics.
 - [ ] ^st7l3x **13. Style day:** 42 more styles, mostly tattoo magazines and watches.
 
-Challenges (48 left) mostly fill in as you play; check them after the drones (run 4).
+Challenges (48 left) mostly fill in as you play; check them after the drones (run 6).
 
 ### How to do them
 
@@ -36,6 +36,22 @@ Start each one once; you don’t need to finish. All 4 done.
 | Bang For Your Buck | Arcade cabinets only: inside The Rusty Anchor, Key Lento (turn left, opposite the bar), or outside Bargain World, Port Gellhorn |
 
 Finishing any one game also earns the Stick Fiddler trophy.
+
+:::
+
+::: Unique playlists (2 needed, you have 1)
+
+Scan each poster with WAiNK (hold Up, press R1). Do whichever one isn’t done; Progress > Collections > Exploration > Unique Playlists shows which.
+
+**The Vault (1 poster):** The Vault nightclub, NW 7th St, Downtown Vice City. Go up the stairs and scan the red “Vault” poster with the gas mask at the top.
+
+**The Sniper of La Perle (4 posters, all needed):**
+- Aunt Zola’s Soul Food, NW 11th St, La Perle: flyer on the pinboard just left of the entrance, by the cashier.
+- Twa Ponya Tattoo, Del Rio Blvd, La Perle: flyer on the table just inside on the right.
+- Drip Drops, Del Rio Blvd, La Perle: flyer on the counter behind the clerk’s monitor.
+- Jack of Hearts, Mirimar Dr, Crosstown: upstairs in the recording-studio corridor, first door on the left, poster on the flight case at the back.
+
+You can’t tell whether a poster is already scanned, so rescan all four if the set isn’t done. Sources: [PowerPyx](https://powerpyx.com/gta-6-all-unique-playlist-collectible-locations) · [Push Square](https://www.pushsquare.com/guides/gta-6-unique-playlist-locations)
 
 :::
 
@@ -208,7 +224,7 @@ You did the hair magazines, so go for tattoo magazines (17) and luxury watches (
 - [ ] ^u8vp0a Magazines, Books and Comics 30 · *you: 13*
 - [ ] ^hu6qmg Meditations 15 · *you: 3*
 - [ ] ^cs89o5 Cocaine Flamingos 100 · *you: 0*
-- [ ] ^rcvffe Unique Playlists 2 of 2 · *you: 0*
+- [ ] ^rcvffe Unique Playlists 2 of 2 · *you: 1*
 - [ ] ^8e7c3v Discovered Styles 70 of 79 · *you: 28*
 - [ ] ^a9qbtj Base-Model Vehicles 200 of 277
 - [ ] ^8xb4sq Standard Issue Weapons 50 of 66
