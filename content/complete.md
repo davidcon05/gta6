@@ -302,14 +302,4 @@ You did the hair magazines, so go for tattoo magazines (17) and luxury watches (
 
 ## After 100%: the rest of the platinum
 
-One guide estimates 10 to 20 hours.
-
-- [ ] ^4fbrgs Strangers & Freaks: all eight story strands
-- [ ] ^9zygh5 Andy’s finale: Road to Rehabilitation
-- [ ] ^3ke7me Kenton’s finale: This Was No Boat Accident
-- [ ] ^99mamu Billy’s finale: The Lone Rider
-- [ ] ^tqgt4d Randy’s finale: Supply & Demand
-- [ ] ^twamen Tyrone’s finale: Spin On This!
-- [ ] ^xx0sjz Fair Game: Bret’s hunting story (Jason only)
-- [ ] ^y33xma Remaining one-off trophies (check your trophy list): Sneakthief, Catch Me If You Can, Challenging Tank, Ten Pin, Capital Offense, Stick Fiddler, In The Beginning…, The Truth Is Out There, Bad Luck I Guess, Gunslinger, Hot Together, Retail Therapy, Let’s Go Bowling, A Classic Blitz Play, Pest Control
-- [ ] ^eufxbe **Vice Got a Price!** (platinum)
+The [Platinum](#platinum) tab has the 17 trophies you still need, with tips for each.
