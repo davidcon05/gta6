@@ -7,7 +7,7 @@ You finished the story at 80%. **Do 100% first:** the platinum includes it (“A
 Based on your Stats page on December 19. Each run bundles things you can do together.
 
 - [ ] ^r2lx04 **1. Quick wins (done):** Bang for Your Buck, plus King Gator and Frontier mini golf. Confirm both courses show in Progress.
-- [ ] ^v9mygo **2. Road trip:** 41 stick-ups and the last 10 gang operations. Stick up convenience stores (most gas stations have one), liquor stores and fast food joints. **Check every back room** for magazines, cards and watches before you leave. On the way, study animals with binoculars (79), sit at meditation spots (12) and take any stunt jump or bridge you pass (289).
+- [ ] ^v9mygo **2. Road trip:** 32 more stick-ups (gang operations are all done). Stick up convenience stores (most gas stations have one), liquor stores and fast food joints. **Check every back room** for magazines, cards and watches before you leave. On the way, study animals with binoculars (79), sit at meditation spots (12) and take any stunt jump or bridge you pass (289).
 - [ ] ^9mlk50 **3. Race day:** 19 unique races and 10 race golds. See the races by location below for what to bring.
 - [ ] ^8jes81 **4. Drones:** 42 time trials at 14 Top Fun vans, 3 each. Beat par on the first two; the third only needs finishing.
 - [ ] ^gndd3n **5. Shooting ranges:** 40 golds at Griffin and Rodgers Ranch. Few places, but a grind.
@@ -259,12 +259,12 @@ You did the hair magazines, so go for tattoo magazines (17) and luxury watches (
 
 ### Robberies
 
-- [ ] ^aqp7wb Gang Operations 39 of 39 (see [Robberies](#robberies)) · *you: 29*
+- [ ] ^aqp7wb Gang Operations 39 of 39 (see [Robberies](#robberies)) · *you: all cleared*. Clearing the site is what counts; you don’t have to take the loot or the car.
 - [ ] ^rhzpc0 Bank Jobs 22 of 22
 - [ ] ^c89iwj Bank Vaults 8 of 8 (see [Bank jobs](#bank))
 - [ ] ^e3446t Payday Loan Jobs 7 of 7
 - [ ] ^g3d7eq Smash ’N’ Grabs 34 of 35
-- [ ] ^clxqs0 Stick Ups 50 of 91 · *you: 9*
+- [ ] ^clxqs0 Stick Ups 50 of 91 · *you: 18*
 - [ ] ^vo5tou Fence $100,000 of narcotics
 - [ ] ^h6sflc Fence $100,000 of jewelry
 - [ ] ^4iwnlc Fence $250,000 of marked bills
