@@ -6,22 +6,27 @@ You finished the story at 80%. **Do 100% first:** the platinum includes it (“A
 
 Based on your Stats page on December 19. Each run bundles things you can do together.
 
-- [ ] ^r2lx04 **1. Quick wins:** 1 video game (likely Bang for Your Buck, the arcade-only one) and 2 mini golf courses.
-- [ ] ^v9mygo **2. Road trip, all at once:** 41 stick-ups and 10 gang operations. On the way, scan WAiNK locations (94 left), study animals with binoculars (79), shoot flamingos (100), sit at meditation spots (12) and take any stunt jump or bridge you pass (289).
-- [ ] ^k961u0 **3. Boat day:** 27 underwater discoveries at Kenton’s dive sites (they count for his treasure sets too).
+- [ ] ^r2lx04 **1. Quick wins (done):** Bang for Your Buck, plus King Gator and Frontier mini golf. Confirm both courses show in Progress.
+- [ ] ^v9mygo **2. Road trip:** 41 stick-ups and the last 10 gang operations. Stick up convenience stores (most gas stations have one), liquor stores and fast food joints. **Check every back room** for magazines, cards and watches before you leave. On the way, study animals with binoculars (79), sit at meditation spots (12) and take any stunt jump or bridge you pass (289).
+- [ ] ^9mlk50 **3. Race day:** 19 unique races and 10 race golds. See the races by location below for what to bring.
 - [ ] ^8jes81 **4. Drones:** 42 time trials at 14 Top Fun vans, 3 each. Beat par on the first two; the third only needs finishing.
 - [ ] ^gndd3n **5. Shooting ranges:** 40 golds at Griffin and Rodgers Ranch. Few places, but a grind.
-- [ ] ^9mlk50 **6. Races:** 19 unique races and 10 race golds.
-- [ ] ^9uu3ie **7. Hangouts:** 5 pool opponents, 90 basketball hoops, 2 playlists.
-- [ ] ^qq66n9 **8. Last:** 15 card sets, 17 magazines, 42 styles, 14 target decks.
+- [ ] ^k961u0 **6. Boat day:** 27 underwater discoveries, plus Kenton’s sets until you have 5 of 7. Kenton’s wrecks alone won’t finish it (see below).
+- [ ] ^h7kt2d **7. Killtelligence day (Jason):** Bret’s 14 remaining target decks. Required for 100%.
+- [ ] ^f3lm9w **8. Flamingo day:** shoot 100 cocaine flamingos, the white-beaked lawn ones.
+- [ ] ^w4nk8p **9. WAiNK day:** scan the 94 WAiNK locations you have left.
+- [ ] ^9uu3ie **10. Hangouts:** 5 pool opponents, 90 basketball hoops, 2 playlists.
+- [ ] ^qq66n9 **11. Card day:** 15 card sets. Sweep by region, not by set (see the card plan below).
+- [ ] ^c4rd2m **12. Magazine day:** 17 more magazines, books and comics.
+- [ ] ^st7l3x **13. Style day:** 42 more styles, mostly tattoo magazines and watches.
 
-Challenges (48 left) mostly fill in as you play; check them after run 4.
+Challenges (48 left) mostly fill in as you play; check them after the drones (run 4).
 
 ### How to do them
 
 ::: Video games (4)
 
-Start each one once; you don’t need to finish. You have 3, so play whichever is missing.
+Start each one once; you don’t need to finish. All 4 done.
 
 | Game | Where to play |
 | --- | --- |
@@ -34,11 +39,13 @@ Finishing any one game also earns the Stick Fiddler trophy.
 
 :::
 
-::: Races: locations and requirements (30 unique wins needed, you have 11)
+::: Races by location (30 unique wins needed, you have 11)
 
-Ratings are the road rating band your vehicle must fit. Buy-ins are minimums.
+Do one location at a time. Each one says what vehicle to bring; the rating is the road rating band your vehicle must fit, and buy-ins are minimums.
 
-#### Hit ’N Run VC: street, Vice City (cars only)
+#### Vice City streets: Hit ’N Run VC
+
+**Bring:** a car (no bikes). A rating around 700 fits every race here; the Salton ones cap at 780.
 
 | Race | Area | Rating | Buy-in |
 | --- | --- | --- | --- |
@@ -52,7 +59,9 @@ Ratings are the road rating band your vehicle must fit. Buy-ins are minimums.
 | Port Cruise | Gloriana Key | 500–850 | $250 |
 | The Tunnel | Gloriana Key | 500–850 | $250 |
 
-#### Animal Crackers: off-road, Lummox and Mariana counties (around Mount Kalaga)
+#### Mount Kalaga back roads: Animal Crackers (Lummox and Mariana counties)
+
+**Bring:** an off-road vehicle. Keep one at 780 or under for Big Pine and Grayson, and a faster one (up to 999) for Ranchers and Redshaw’s.
 
 | Race | Area | Rating | Buy-in |
 | --- | --- | --- | --- |
@@ -61,9 +70,9 @@ Ratings are the road rating band your vehicle must fit. Buy-ins are minimums.
 | Golf Tour, Log Jam | Ranchers | 500–999 | $400 |
 | Strip Mine, Mountainside | Redshaw’s | 500–999 | $400 |
 
-#### Gellhorn International Raceway: south of Port Gellhorn
+#### Gellhorn International Raceway, south of Port Gellhorn
 
-Start with “Gellhorn Raceway - Introduction”.
+**Bring:** three vehicles: a car at 780 or under, a superbike at 700–999 and a supercar at 700–999. Start with “Gellhorn Raceway - Introduction”.
 
 | Series | Races | Rating | Buy-in |
 | --- | --- | --- | --- |
@@ -71,56 +80,147 @@ Start with “Gellhorn Raceway - Introduction”.
 | Superbikes (bikes) | Short Loop CCW, Long Loop CCW, Full Loop CCW | 700–999 | $400 |
 | Supercars | Basic Loop CCW, Intermediate Loop, Full Loop | 700–999 | $400 |
 
-#### Other tracks
+#### Boone Speedway, Hamlet
 
-| Track | Races | Requirement | Rating | Buy-in |
-| --- | --- | --- | --- | --- |
-| Boone Speedway, Hamlet | Oval, Figure 8 | Supercars, elimination | 700–999 | $400 |
-| Ambrosia Raceway, north of Ambrosia | Oval, Figure 8 | Demolition, rentals only | Not stated | $190 |
-| Thrillbilly Mud Club, dirt (north Kelly County) | Trash Dash, Sludge Rush, Dirt Slam, Hog Hustle, Muck Scramble, Big Mud | Off-road | 500–999 | $150 |
-| Thrillbilly Mud Club, oval | Skid Loop, Figure 8 Blitz | Off-road | 500–999 | $190 |
+**Bring:** a supercar at 700–999. Both races are eliminations.
+
+| Race | Rating | Buy-in |
+| --- | --- | --- |
+| Oval | 700–999 | $400 |
+| Figure 8 | 700–999 | $400 |
+
+#### Ambrosia Raceway, north of Ambrosia
+
+**Bring:** nothing. It’s demolition in rental cars only.
+
+| Race | Rating | Buy-in |
+| --- | --- | --- |
+| Oval | Not stated | $190 |
+| Figure 8 | Not stated | $190 |
+
+#### Thrillbilly Mud Club, north Kelly County
+
+**Bring:** an off-road vehicle up to 999, and a tuned Sanchez with Boost for the six challenge golds here.
+
+| Track | Races | Rating | Buy-in |
+| --- | --- | --- | --- |
+| Dirt | Trash Dash, Sludge Rush, Dirt Slam, Hog Hustle, Muck Scramble, Big Mud | 500–999 | $150 |
+| Oval | Skid Loop, Figure 8 Blitz | 500–999 | $190 |
 
 Sources: [TechWiser](https://techwiser.com/gta-6-racing-locations/) · [GTA 6 community wiki](https://gta6communitywiki.com/tips/races)
 
 :::
 
-::: Race challenge golds (10 of 13 needed)
+::: Race challenge golds (the 10 to do)
+
+100% needs golds in 10 of the 13 race challenges, so these are the 10 to go for. Skip Gellhorn Raceway (a 3:15 lap, very hard), Kalaga Cycling and Boone Speedway (no confirmed gold target).
 
 | Trial | Gold | Use |
 | --- | --- | --- |
-| Ambrosia Raceway | One lap under 15 s | Nagasaki SFB 1000, even untuned |
-| Gellhorn Dragway | 12 s | Maxed SFB 1000 with Boost |
 | Mud Club Drag | Not stated (about 7.5 s is possible) | Tuned Sanchez with Boost |
 | Mud Club Hill Climb | 20 s | Tuned Sanchez with Boost |
 | Mud Club Dirt Track | 2:45 | Tuned Sanchez with Boost |
 | Mud Club Oval | 20 s lap | Tuned Sanchez with Boost |
 | Mud Club Air Time | 1,600 points in 30 s | Tuned Sanchez with Boost |
 | Mud Club Swamp Run | Finish 1st | On foot |
+| Ambrosia Raceway | One lap under 15 s | Nagasaki SFB 1000, even untuned |
+| Gellhorn Dragway | 12 s | Maxed SFB 1000 with Boost |
 | Waning Sands Motocross | 3,000 points | Sanchez at the start |
 | Hamlet BMX | 3,000 air-time points | Pink rings add time |
-| Kalaga Cycling | Not stated | Bicycle at the start |
-| Boone Speedway | Not stated | Off-road buggy outside |
-| Gellhorn Raceway | 3:15 lap (hard; skip it) | Tuned superbike or supercar |
 
-Six of these are at the Mud Club, so do them in one visit. Source: [PowerPyx](https://www.powerpyx.com/gta-6-all-race-challenge-locations-gold-medals/)
+Six are at the Mud Club, so do them in one visit. Source: [PowerPyx](https://www.powerpyx.com/gta-6-all-race-challenge-locations-gold-medals/)
 
 :::
 
-::: Easiest card sets (15 of 18 needed)
+::: Boat day: underwater discoveries and Kenton’s sets
 
-Cards can’t be bought. Do the 15 smallest (372 cards) and skip three of the 36-card sets.
+Discoveries and Kenton’s treasures are separate lists. A discovery counts when you dive close to the site; treasures are dug up with the metal detector. Only 6 of the 33 discoveries are Kenton’s wrecks (Ocio, La Noche, Ética Laxa, Cinco Torres, Lujuriosa, Santa Sierra), and Belpoint Strait and the Bobcat Dive Site count for neither. You have 6, so the other 27 are the list to do. Leave from Key Lento with the scuba gear.
 
-| Order | Set | Cards | Main areas |
+| Area | Discoveries |
+| --- | --- |
+| Western Keys (4) | BURG Facility 1, Underwater Hotel, Trolley Car Reefs, BURG Facility 4 |
+| Southern Keys (4 besides Kenton’s) | Wrecked Galleon, Downed Private Jet, Coral Farm, Sunken Fishing Vessel |
+| Eastern Keys (11 besides Kenton’s) | The biggest group, including BURG Facility 5; check the map around Kenton’s eastern wrecks |
+| Western coast (6) | Leonida Bay Carcass, Bobcat Key Carcass, Aquatic Bones, Capri Sound Carcass, BURG Facility 3, Selfie Circle |
+| Eastern coast (2) | Kraken Sculpture, BURG Facility 2 |
+
+Kenton’s sets: you need 5 of 7. Hand in each set before taking the next.
+
+| Set | Dive site | Treasures |
+| --- | --- | --- |
+| La Noche | Southeast of Key Lento’s southern tip | 7 |
+| Ética Laxa | South of La Noche, off Abismo Key | 5 |
+| Cinco Torres | Off southeast Key Lento, east of the small hooked island | 6 |
+| Lujuriosa | Southwest of the hooked island | 6 |
+| Santa Sierra | Farthest wreck east of Key Lento | 6 |
+| Belpoint Strait | Off the south tip of Belpoint (deep, no wreck) | 5 |
+| Bobcat Dive Site | West of Bobcat Key (no wreck) | 6 |
+
+Sources: [Nerd Burglars](https://nerdburglars.net/gameguides/gta-6-underwater-discoveries-and-kentons-dive-sites/) · [KeenGamer](https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/)
+
+:::
+
+::: Killtelligence day: Bret’s target decks (14 left)
+
+All 15 decks count for 100%. Play as Jason, alone; Bret texts each deck after the last one is handed in at Killtelligence Provisions, his cabin near Mount Kalaga. Use the W-22 for small animals, the Hawk & Little or Mediator for medium ones and the SM-69 for big game. Grouped by region so you can chain them; decks still come one at a time.
+
+| Region | Deck | Where | Animals |
 | --- | --- | --- | --- |
-| 1 | Backyard Wrestling | 12 | Spread out |
-| 2 | Delights Dancers | 18 | Vice City, Port Gellhorn, Mount Kalaga, Keys |
-| 3 | Vice City Flamingos | 24 | Little Cuba, La Perle, Tequesta, Key Lento |
-| 4 | Vice City Narcos | 24 | Bayside, Key Lento, Washington Beach |
-| 5 | Liberty City Wrath, Los Santos Corkers | 24 each | Mainly Vice City |
-| 6 | Liberty City Penetrators | 24 | Crosstown, Hamlet, Little Cuba |
-| 7 | Manatees, Swingers, Panic, Pounders, Top Hooker | 24 each | Spread out |
-| 8 | Club De Futbol | 30 | Ocean Beach, La Perle, Key Lento |
-| 9 | Two of: Jack of Hearts, Nine1Nine, Ratface, Right Wing, Ed Comics | 36 each | Right Wing is in only three areas: Grayson, Watson Bay, Bayside |
+| Mount Kalaga | 1 | Abandoned Concrete Plant, Kalaga River | Whitetail buck and doe |
+| Mount Kalaga | 2 | Adler Creek, Bonanza | White turkey, eastern spotted skunk, wild boar |
+| Swamps | 3 | East and West Buckskin Swamp | Cane toad, nutria, Nile monitor |
+| Swamps | 6 | Pelican Valley, Abismo Key | American crocodile, cottonmouth, marsh rabbit |
+| Swamps | 10 | Buckskin Swamp, Lake Leonida, Kelly River | Round-tailed muskrat, mottled duck, albino alligator |
+| Kelly County | 4 | Central West and East Kelly County | Golden fox, diamondback rattlesnake, armadillo |
+| Kelly County | 5 | Big Pine, North Kelly County, Gullet Marsh | Northern black coyote, black fox, black panther |
+| Kelly County | 7 | Foothills, Kelly River | Albino raccoon (night), Canada goose, white river otter |
+| Gullet Marsh | 12 | Emerald River, Pelican River | Northern silver coyote, soot-spotted cottontail, albino caiman |
+| Coast and Keys | 9 | Tola Bay, North Bobcat Key | Gulf Coast box turtle, blue axanthic iguana, black bobcat |
+| Coast and Keys | 11 | Hamlet, Corsair Key, Abismo Key | Super red iguana, softshell turtle, piebald whitetail buck |
+| North | 8 | Millport, Gellhorn, Grayson | Gloriana opossum, spotted wild boar, black bear (photo the big two) |
+| One-offs | 13 | Belpoint Island, west of Capri | Unique panther |
+| One-offs | 14 | Farms north of Belville | Unique coyote |
+| One-offs | 15 | Howe Dairy, Emerald Springs | Unique white fox |
+
+Source: [KeenGamer](https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/)
+
+:::
+
+::: Flamingo day: cocaine flamingos
+
+Only the white-beaked lawn flamingos have cocaine in them. Shoot one and the notification tells you whether it counted. Guides are still mapping them; front yards and alleys in Port Gellhorn, Key Lento, Watson Bay, Belpoint and La Perle are the known clusters.
+
+Sources: [Push Square](https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations) · [Final Boss](https://finalboss.io/gta-6-cocaine-flamingo-locations)
+
+:::
+
+::: Card day plan (15 of 18 sets needed)
+
+Cards can’t be bought, and a duplicate adds nothing. They sit in containers, wall boxes, safes, fridges, desks, garages and on rooftops, some in back rooms or behind codes. Pull up each card’s spot in the [card checklist](https://game-checklists.com/gta6/card-sets-checklist/) before you go, so you only stop where a card is.
+
+**Which sets:** all 13 small sets (12 to 30 cards) plus two of the five 36-card sets. Skip Jack of Hearts and Nine1Nine, which are spread across the whole map, and one of Ratface or Ed Comics. Keep **Right Wing**: its cards are in only three areas (Grayson, Watson Bay, Bayside).
+
+**Why by region:** almost every small set keeps over half its cards in Vice City, so one Vice City sweep fills most sets at once. Then the Keys, then a loop of the rest.
+
+| Set | Cards | Vice City | Keys | Leonard Co. | Port Gellhorn | Kalaga | Ambrosia | Grassrivers |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Backyard Wrestling | 12 | 3 | 3 | – | 2 | 2 | 1 | 1 |
+| Delights Dancers | 18 | Spread across the map | | | | | | |
+| Vice City Flamingos | 24 | 8 | 6 | 3 | 5 | 1 | 1 | – |
+| Vice City Narcos | 24 | 15 | 5 | 2 | 2 | – | – | – |
+| Vice City Manatees | 24 | 12 | 4 | 2 | – | 2 | 3 | 1 |
+| Liberty City Swingers | 24 | 10 | 5 | 3 | 1 | 2 | 3 | – |
+| Liberty City Penetrators | 24 | 15 | 5 | 3 | 1 | – | – | – |
+| Liberty City Wrath | 24 | 15 | 4 | 2 | 1 | 2 | – | – |
+| Los Santos Corkers | 24 | 14 | 3 | 3 | 1 | 2 | – | 1 |
+| Los Santos Panic | 24 | 12 | 3 | 3 | 1 | 2 | 3 | – |
+| Los Santos Pounders | 24 | 13 | 2 | 4 | 2 | 1 | 1 | 1 |
+| America’s Next Top Hooker | 24 | Mostly Vice City and Kalaga | | | | | | |
+| Club De Futbol | 30 | 19 | 4 | 3 | 1 | 2 | 1 | – |
+| Right Wing | 36 | Grayson, Watson Bay, Bayside only | | | | | | |
+| Ratface or Ed Comics | 36 | Check the checklist | | | | | | |
+
+**Route:** Vice City (about 150 cards) → the Keys (about 45) → Leonard County → Port Gellhorn → Mount Kalaga and Grayson (with Right Wing) → Ambrosia and Grassrivers. Narcos, Penetrators and Wrath should be finished after the first two stops.
 
 Sources: [card checklist](https://game-checklists.com/gta6/card-sets-checklist/) · [GTADB](https://gtadb.net/articles/gta-6-collectible-cards-locations-guide/)
 
@@ -190,9 +290,9 @@ You did the hair magazines, so go for tattoo magazines (17) and luxury watches (
 - [ ] ^68h8tv Unique Races 30 of 40 · *you: 11*
 - [ ] ^9i5329 Race Challenge Gold Medals 10 of 13 · *you: 0*
 - [ ] ^63ks0j Shooting Range Gold Medals 42 of 42 · *you: 2*
-- [ ] ^hd7uqi Video Games: play all 4 · *you: 3*
+- [ ] ^hd7uqi Video Games: play all 4 · *you: 4*
 - [ ] ^8nhg61 Pool Opponents 5 of 7 · *you: 0*
-- [ ] ^5xdoua Mini Golf 2 of 3 locations · *you: 0*
+- [ ] ^5xdoua Mini Golf 2 of 3 locations · *you: 2*
 - [ ] ^lknhma Basketball Hoops 90 of 100 · *you: 0*
 - [ ] ^4dxs1b Drone Time Trials 42 of 42 · *you: 0*
 - [ ] ^6rknju Stunts 300 of 397 (the trophy only needs 250) · *you: 11*
