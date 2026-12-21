@@ -6,7 +6,7 @@ You finished the story at 80%. **Do 100% first:** the platinum includes it (“A
 
 Based on your Stats page on December 19. Each run bundles things you can do together.
 
-- [ ] ^r2lx04 **1. Quick wins:** Bang for Your Buck, King Gator and Frontier mini golf are done. Left: **Dino Golf** (abandoned course in the Kelly County farmland, just south of Frogswater; free, grab any putter lying on the course) and the **last unique playlist** (scan its posters with WAiNK; see below).
+- [ ] ^r2lx04 **1. Quick wins:** Bang for Your Buck, King Gator and Frontier mini golf are done. Left: **Dino Golf** (abandoned course in the Kelly County farmland, just south of Frogswater; free, grab any putter lying on the course) the **last unique playlist** (scan its posters with WAiNK; see below), and the **last Papa Audacity mission, The Audacity** (the launch party). Save first, and sell your DacityCoin after the helicopter ride, before the final jump, for $25,250 (see [Stats & quests](#stats)).
 - [ ] ^v9mygo **2. Road trip:** 32 more stick-ups (gang operations are all done). Do them as you come across them: convenience stores (most gas stations have one), liquor stores and fast food joints. **Check each one for collectibles** (magazines, cards, watches) before you leave. On the way, study animals with binoculars (79), sit at meditation spots (12) and take any stunt jump or bridge you pass (289).
 - [ ] ^9mlk50 **3. Race day:** 1 more race challenge gold (you have 9 of 10). Only the 13 race challenges below count; regular races don’t.
 - [ ] ^k961u0 **4. Boat day:** 27 underwater discoveries, plus Kenton’s sets until you have 5 of 7. Kenton’s wrecks alone won’t finish it (see below).
