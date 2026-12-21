@@ -133,6 +133,7 @@ input[type="checkbox"] {
 
 .done { color: var(--muted); }
 body.hide-done .task.done { display: none; }
+.ink-hidden { display: none !important; }
 body:not(.hate) .hate-only { display: none; }
 
 .table-wrap { overflow-x: auto; margin: 12px 0; }

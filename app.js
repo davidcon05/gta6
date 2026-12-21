@@ -13,6 +13,7 @@ const TABS = [
   { id: 'bank', label: 'Bank jobs' },
   { id: 'complete', label: '100%' },
   { id: 'platinum', label: 'Platinum' },
+  { id: 'tattoos', label: 'Tattoos' },
   { id: 'rules', label: 'Rules' },
 ];
 
@@ -43,6 +44,27 @@ const stored = (key, fallback) => {
 };
 
 let view = stored(VIEW, { playthrough: 'main', tab: 'start', hideDone: false });
+
+// The Tattoos tab's Ink filter. A design sold in outline, shaded and colored
+// versions shows under both Black & White and Colored.
+const INKS = {
+  all: { label: 'All', shows: null },
+  bw: { label: 'Black & White', shows: ['Black & White', 'Black & White or Colored'] },
+  col: { label: 'Colored', shows: ['Colored', 'Black & White or Colored'] },
+};
+
+function applyInk() {
+  const shows = (INKS[view.ink] || INKS.all).shows;
+  for (const cell of document.querySelectorAll('#content td[data-label="Ink"]')) {
+    cell.closest('tr').classList.toggle('ink-hidden', Boolean(shows) && !shows.includes(cell.textContent.trim()));
+  }
+  for (const block of document.querySelectorAll('#content details')) {
+    const rows = block.querySelectorAll('td[data-label="Ink"]');
+    if (!rows.length) continue;
+    const visible = [...rows].some((cell) => !cell.closest('tr').classList.contains('ink-hidden'));
+    block.classList.toggle('ink-hidden', !visible);
+  }
+}
 let latestRender = 0;
 
 const readTicks = () => stored(TICKS, {});
@@ -87,6 +109,8 @@ function renderTabs() {
     .map((tab) => `<a href="#${view.playthrough}/${tab.id}"${tab.id === view.tab ? ' aria-current="page"' : ''}>${tab.label.replace('&', '&amp;')}</a>`)
     .join('');
   $('#chapter-picker').hidden = !inStory;
+  $('#ink-picker').hidden = view.tab !== 'tattoos';
+  $('#ink').value = INKS[view.ink] ? view.ink : 'all';
   if (inStory) $('#chapter').value = view.tab;
   $('#tabs [aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
 }
@@ -106,6 +130,7 @@ async function show() {
     const texts = await Promise.all(paths.map(load));
     if (render !== latestRender) return;
     $('#content').innerHTML = texts.map(Markdown.render).join('<hr>');
+    applyInk();
   } catch (error) {
     if (render !== latestRender) return;
     $('#content').textContent = `${error.message}. Check your connection and reload.`;
@@ -139,6 +164,15 @@ $('#chapter').innerHTML = TABS
   .join('');
 $('#chapter').addEventListener('change', (event) => {
   location.hash = `${view.playthrough}/${event.target.value}`;
+});
+
+$('#ink').innerHTML = Object.entries(INKS)
+  .map(([id, { label }]) => `<option value="${id}">${label.replace('&', '&amp;')}</option>`)
+  .join('');
+$('#ink').addEventListener('change', (event) => {
+  view = { ...view, ink: event.target.value };
+  localStorage.setItem(VIEW, JSON.stringify(view));
+  applyInk();
 });
 
 $('#content').addEventListener('change', (event) => {
