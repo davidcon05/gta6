@@ -8,7 +8,7 @@ Based on your Stats page on December 19. Each run bundles things you can do toge
 
 - [ ] ^r2lx04 **1. Quick wins (done):** Bang for Your Buck, plus King Gator and Frontier mini golf. Confirm both courses show in Progress.
 - [ ] ^v9mygo **2. Road trip:** 32 more stick-ups (gang operations are all done). Do them as you come across them: convenience stores (most gas stations have one), liquor stores and fast food joints. **Check each one for collectibles** (magazines, cards, watches) before you leave. On the way, study animals with binoculars (79), sit at meditation spots (12) and take any stunt jump or bridge you pass (289).
-- [ ] ^9mlk50 **3. Race day:** 19 unique races and 10 race golds. See the races by location below for what to bring.
+- [ ] ^9mlk50 **3. Race day:** 1 more race challenge gold (you have 9 of 10). Only the 13 race challenges below count; regular races don’t.
 - [ ] ^8jes81 **4. Drones:** 42 time trials at 14 Top Fun vans, 3 each. Beat par on the first two; the third only needs finishing.
 - [ ] ^gndd3n **5. Shooting ranges:** 40 golds at Griffin and Rodgers Ranch. Few places, but a grind.
 - [ ] ^k961u0 **6. Boat day:** 27 underwater discoveries, plus Kenton’s sets until you have 5 of 7. Kenton’s wrecks alone won’t finish it (see below).
@@ -39,96 +39,25 @@ Finishing any one game also earns the Stick Fiddler trophy.
 
 :::
 
-::: Races by location (30 unique wins needed, you have 11)
+::: Race challenges (gold in 10 of 13 counts · you: 9)
 
-Do one location at a time. Each one says what vehicle to bring; the rating is the road rating band your vehicle must fit, and buy-ins are minimums.
+These 13 challenges are the only races that count for 100%. Regular races at the same tracks don’t. Get gold in any 10; you need 1 more. Your in-game Progress screen shows which ones already have gold.
 
-#### Vice City streets: Hit ’N Run VC
-
-**Bring:** a car (no bikes). A rating around 700 fits every race here; the Salton ones cap at 780.
-
-| Race | Area | Rating | Buy-in |
+| # | Race challenge | Location | Gold medal |
 | --- | --- | --- | --- |
-| Little Cuba Run | La Perle | 500–850 | Not stated |
-| Mural Tour | La Perle | 500–850 | Not stated |
-| Rialto Run | Ocean Beach | 500–999 | $500 |
-| Beach Blast | Ocean Beach | 500–999 | $500 |
-| Shoreline | Salton | 500–780 | $150 |
-| Freeway Run | Salton | 500–780 | $150 |
-| Airport Run | Salton | 500–780 | $150 |
-| Port Cruise | Gloriana Key | 500–850 | $250 |
-| The Tunnel | Gloriana Key | 500–850 | $250 |
-
-#### Mount Kalaga back roads: Animal Crackers (Lummox and Mariana counties)
-
-**Bring:** an off-road vehicle. Keep one at 780 or under for Big Pine and Grayson, and a faster one (up to 999) for Ranchers and Redshaw’s.
-
-| Race | Area | Rating | Buy-in |
-| --- | --- | --- | --- |
-| Wetlands Circuit, Landfill | Big Pine | 500–780 | $250 |
-| Red Canyon Run, Farm Tour | Grayson | 500–780 | $250 |
-| Golf Tour, Log Jam | Ranchers | 500–999 | $400 |
-| Strip Mine, Mountainside | Redshaw’s | 500–999 | $400 |
-
-#### Gellhorn International Raceway, south of Port Gellhorn
-
-**Bring:** three vehicles: a car at 780 or under, a superbike at 700–999 and a supercar at 700–999. Start with “Gellhorn Raceway - Introduction”.
-
-| Series | Races | Rating | Buy-in |
-| --- | --- | --- | --- |
-| Keep It PG | Basic Loop, Short Loop, Intermediate Loop CCW, Long Loop (one guide counts a fifth) | 500–780 | $250 |
-| Superbikes (bikes) | Short Loop CCW, Long Loop CCW, Full Loop CCW | 700–999 | $400 |
-| Supercars | Basic Loop CCW, Intermediate Loop, Full Loop | 700–999 | $400 |
-
-#### Boone Speedway, Hamlet
-
-**Bring:** a supercar at 700–999. Both races are eliminations.
-
-| Race | Rating | Buy-in |
-| --- | --- | --- |
-| Oval | 700–999 | $400 |
-| Figure 8 | 700–999 | $400 |
-
-#### Ambrosia Raceway, north of Ambrosia
-
-**Bring:** nothing. It’s demolition in rental cars only.
-
-| Race | Rating | Buy-in |
-| --- | --- | --- |
-| Oval | Not stated | $190 |
-| Figure 8 | Not stated | $190 |
-
-#### Thrillbilly Mud Club, north Kelly County
-
-**Bring:** an off-road vehicle up to 999, and a tuned Sanchez with Boost for the six challenge golds here.
-
-| Track | Races | Rating | Buy-in |
-| --- | --- | --- | --- |
-| Dirt | Trash Dash, Sludge Rush, Dirt Slam, Hog Hustle, Muck Scramble, Big Mud | 500–999 | $150 |
-| Oval | Skid Loop, Figure 8 Blitz | 500–999 | $190 |
-
-Sources: [TechWiser](https://techwiser.com/gta-6-racing-locations/) · [GTA 6 community wiki](https://gta6communitywiki.com/tips/races)
-
-:::
-
-::: Race challenge golds (the 10 to do)
-
-100% needs golds in 10 of the 13 race challenges, so these are the 10 to go for. Skip Gellhorn Raceway (a 3:15 lap, very hard), Kalaga Cycling and Boone Speedway (no confirmed gold target).
-
-| Trial | Gold | Use |
-| --- | --- | --- |
-| Mud Club Drag | Not stated (about 7.5 s is possible) | Tuned Sanchez with Boost |
-| Mud Club Hill Climb | 20 s | Tuned Sanchez with Boost |
-| Mud Club Dirt Track | 2:45 | Tuned Sanchez with Boost |
-| Mud Club Oval | 20 s lap | Tuned Sanchez with Boost |
-| Mud Club Air Time | 1,600 points in 30 s | Tuned Sanchez with Boost |
-| Mud Club Swamp Run | Finish 1st | On foot |
-| Ambrosia Raceway | One lap under 15 s | Nagasaki SFB 1000, even untuned |
-| Gellhorn Dragway | 12 s | Maxed SFB 1000 with Boost |
-| Waning Sands Motocross | 3,000 points | Sanchez at the start |
-| Hamlet BMX | 3,000 air-time points | Pink rings add time |
-
-Six are at the Mud Club, so do them in one visit. Source: [PowerPyx](https://www.powerpyx.com/gta-6-all-race-challenge-locations-gold-medals/)
+| 1 | Ambrosia Raceway Trial | North Kelly County | 1 lap under 15.000 s |
+| 2 | Hamlet BMX Stunt Run | North of Hamlet | 3,000 stunt points |
+| 3 | Boone Speedway Trial | Southwest of Hamlet | Under 21.000 s |
+| 4 | Gellhorn Raceway Trial | Port Gellhorn (South Kelly County) | 1 lap under 3:15.000 |
+| 5 | Gellhorn Dragway Trial | Port Gellhorn (South Kelly County) | Drag race under 11.000 s |
+| 6 | Kalaga Cycling Trial | Mount Kalaga (Lummox County) | Downhill run under 1:05.000 |
+| 7 | Mud Club Air Time Stunt Run | Thrillbilly Mud Club (Frogswater) | 1,600 stunt points in 30 s |
+| 8 | Mud Club Drag Trial | Thrillbilly Mud Club (Frogswater) | Under 8 s |
+| 9 | Mud Club Hill Climb Trial | Thrillbilly Mud Club (Frogswater) | Top under 20 s |
+| 10 | Mud Club Dirt Track Trial | Thrillbilly Mud Club (Frogswater) | Under 2:45 |
+| 11 | Mud Club Oval Trial | Thrillbilly Mud Club (Frogswater) | Under 20 s |
+| 12 | Mud Club Swamp Run Trial | Thrillbilly Mud Club (Frogswater) | Win the race on foot |
+| 13 | Waning Sands Motocross Stunt Run | Waning Sands | 3,000 stunt points |
 
 :::
 
@@ -287,8 +216,7 @@ You did the hair magazines, so go for tattoo magazines (17) and luxury watches (
 
 ### Activities
 
-- [ ] ^68h8tv Unique Races 30 of 40 · *you: 11*
-- [ ] ^9i5329 Race Challenge Gold Medals 10 of 13 · *you: 0*
+- [ ] ^9i5329 Race Challenge Gold Medals 10 of 13 · *you: 9*
 - [ ] ^63ks0j Shooting Range Gold Medals 42 of 42 · *you: 2*
 - [ ] ^hd7uqi Video Games: play all 4 · *you: 4*
 - [ ] ^8nhg61 Pool Opponents 5 of 7 · *you: 0*
