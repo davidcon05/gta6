@@ -41,23 +41,23 @@ Finishing any one game also earns the Stick Fiddler trophy.
 
 ::: Race challenges (gold in 10 of 13 counts · you: 9)
 
-These 13 challenges are the only races that count for 100%. Regular races at the same tracks don’t. Get gold in any 10; you need 1 more. Your in-game Progress screen shows which ones already have gold.
+These 13 challenges are the only races that count for 100%. Regular races at the same tracks don’t. Get gold in any 10; you need 1 more. **Any one of the three marked Left finishes it:** Waning Sands Motocross (Sanchez at the start, 3,000 stunt points), Kalaga Cycling (downhill under 1:05) or Gellhorn Raceway (one lap under 3:15, the hardest).
 
-| # | Race challenge | Location | Gold medal |
-| --- | --- | --- | --- |
-| 1 | Ambrosia Raceway Trial | North Kelly County | 1 lap under 15.000 s |
-| 2 | Hamlet BMX Stunt Run | North of Hamlet | 3,000 stunt points |
-| 3 | Boone Speedway Trial | Southwest of Hamlet | Under 21.000 s |
-| 4 | Gellhorn Raceway Trial | Port Gellhorn (South Kelly County) | 1 lap under 3:15.000 |
-| 5 | Gellhorn Dragway Trial | Port Gellhorn (South Kelly County) | Drag race under 11.000 s |
-| 6 | Kalaga Cycling Trial | Mount Kalaga (Lummox County) | Downhill run under 1:05.000 |
-| 7 | Mud Club Air Time Stunt Run | Thrillbilly Mud Club (Frogswater) | 1,600 stunt points in 30 s |
-| 8 | Mud Club Drag Trial | Thrillbilly Mud Club (Frogswater) | Under 8 s |
-| 9 | Mud Club Hill Climb Trial | Thrillbilly Mud Club (Frogswater) | Top under 20 s |
-| 10 | Mud Club Dirt Track Trial | Thrillbilly Mud Club (Frogswater) | Under 2:45 |
-| 11 | Mud Club Oval Trial | Thrillbilly Mud Club (Frogswater) | Under 20 s |
-| 12 | Mud Club Swamp Run Trial | Thrillbilly Mud Club (Frogswater) | Win the race on foot |
-| 13 | Waning Sands Motocross Stunt Run | Waning Sands | 3,000 stunt points |
+| # | Race challenge | Location | Gold medal | You |
+| --- | --- | --- | --- | --- |
+| 1 | Ambrosia Raceway Trial | North Kelly County | 1 lap under 15.000 s | ✓ Gold |
+| 2 | Hamlet BMX Stunt Run | North of Hamlet | 3,000 stunt points | ✓ Gold |
+| 3 | Boone Speedway Trial | Southwest of Hamlet | Under 21.000 s | ✓ Gold |
+| 4 | Gellhorn Raceway Trial | Port Gellhorn (South Kelly County) | 1 lap under 3:15.000 | **Left** |
+| 5 | Gellhorn Dragway Trial | Port Gellhorn (South Kelly County) | Drag race under 11.000 s | ✓ Gold |
+| 6 | Kalaga Cycling Trial | Mount Kalaga (Lummox County) | Downhill run under 1:05.000 | **Left** |
+| 7 | Mud Club Air Time Stunt Run | Thrillbilly Mud Club (Frogswater) | 1,600 stunt points in 30 s | ✓ Gold |
+| 8 | Mud Club Drag Trial | Thrillbilly Mud Club (Frogswater) | Under 8 s | ✓ Gold |
+| 9 | Mud Club Hill Climb Trial | Thrillbilly Mud Club (Frogswater) | Top under 20 s | ✓ Gold |
+| 10 | Mud Club Dirt Track Trial | Thrillbilly Mud Club (Frogswater) | Under 2:45 | ✓ Gold |
+| 11 | Mud Club Oval Trial | Thrillbilly Mud Club (Frogswater) | Under 20 s | ✓ Gold |
+| 12 | Mud Club Swamp Run Trial | Thrillbilly Mud Club (Frogswater) | Win the race on foot | ✓ Gold |
+| 13 | Waning Sands Motocross Stunt Run | Waning Sands | 3,000 stunt points | **Left** |
 
 :::
 
