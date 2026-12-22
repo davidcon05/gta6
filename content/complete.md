@@ -224,7 +224,7 @@ You did the hair magazines, so go for tattoo magazines (17) and luxury watches (
 - [ ] ^u8vp0a Magazines, Books and Comics 30 · *you: 13*
 - [ ] ^hu6qmg Meditations 15 · *you: 3*
 - [ ] ^cs89o5 Cocaine Flamingos 100 · *you: 0*
-- [ ] ^rcvffe Unique Playlists 2 of 2 · *you: 1*
+- [ ] ^rcvffe Unique Playlists 2 of 2 · *you: 1*. **The Vault:** red gas-mask poster at the top of the stairs in The Vault nightclub, NW 7th St, Downtown. **The Sniper of La Perle** (all 4): Aunt Zola’s pinboard left of the entrance and Twa Ponya Tattoo table on the right (La Perle), Drip Drops counter behind the clerk’s monitor (La Perle), and upstairs at Jack of Hearts, Crosstown, first door on the left in the studio corridor.
 - [ ] ^8e7c3v Discovered Styles 70 of 79 · *you: 28*
 - [ ] ^a9qbtj Base-Model Vehicles 200 of 277
 - [ ] ^8xb4sq Standard Issue Weapons 50 of 66
