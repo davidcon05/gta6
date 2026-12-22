@@ -1,6 +1,6 @@
 ## Platinum
 
-**You have 38 of 55 trophies** (1 gold, 1 silver, 36 bronze), as of December 21. That leaves 17: the platinum, A Long Road, 5 silvers and 10 bronzes. Six of those bronzes are visible in your list and four are hidden. Tips come mostly from [PowerPyx](https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap), so trust your trophy list where it differs.
+**You have 39 of 55 trophies** (1 gold, 2 silvers, 36 bronze), as of December 22. That leaves 16: the platinum, A Long Road, 4 silvers and 10 bronzes. Six of those bronzes are visible in your list and four are hidden. Tips come mostly from [PowerPyx](https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap), so trust your trophy list where it differs.
 
 **Cheats turn off trophies** for that session. Don’t use any while you’re hunting these.
 
@@ -33,31 +33,9 @@ Hidden trophies show their names once you earn them. There are 28 in total, and 
 
 :::
 
-### Visible trophies (13 left)
+### Visible trophies (12 left)
 
 Most of these come from the [100%](#complete) runs, so that tab has the details.
-
-#### Strangers & Freaks (silver, 4 of 8)
-- [ ] ^bz1n7a “Complete 8 mission strands for strangers across the state of Leonida.” You’re at 50%, so 4 more strands. Kenton, Andy, Billy, Tyrone, Randy, Bret, Moses, Yasmani and Eddie don’t count. Check the strands below against what you’ve finished.
-
-::: The 8 strands that count
-
-Check the trophy’s percentage before and after each strand’s last mission; that’s the only sure way to know it counted.
-
-- [ ] ^gez8n8 **Kirk (Skunk Ape)**, from Chapter 1. Find a Skunk Ape flyer (Skeeter’s bar in Hamlet has one) and call him, then meet at his truck near Pelican River after dark. Missions: Skunk Apeology 101, Search for Tree Effigies, Advanced Skunk Apeonomics (the last one). His encounters only happen at night.
-- [ ] ^at33tu **Kyle (McKittrick Farm)**, from Chapter 2. Read his flyer outside the Starlet Motel in Kelly County. Missions: Check Out McKittrick Farm, Collect Chemicals for Kyle, Buddy? (the last one).
-- [ ] ^4tz33r **Alvan West (Missing Persons)**, from Chapter 2. Read a missing person poster in Port Gellhorn. Missions: Gellhorn’s Missing Tourists, then Missing Person, where you go back to the trophy room once the marker shows up.
-- [ ] ^szcsv8 **Yago (street racing)**, from Chapter 3. After Dealer’s Choice, take Manuel’s invite to Salton. Missions: Join a Street Race, Bumper to Bumper (as Jason), Race Against Yago, Brother to Brother at El Rincón Notorio in Little Cuba (the last one). Race Against Yago is timed and can be missed; if it’s gone, finish the rest and check the count.
-- [ ] ^f48jc6 **Papa Audacity (the stuntman)**, from Chapter 3. Talk to the stuntman in white in the park at the south end of Ocean Beach. Missions: The Unknown Stuntman, Trial by Tire, Quit Your Job Sell Your House, AudaCity Stunts, Catching a Whale, The Audacity (the launch party, the last one).
-- [ ] ^jmvwkb **Pilot Pete (The Last Mile)**, from Chapter 4. After Pool Day, take Pete’s call as Jason and check the back room behind the red hangar door at Sundown Private Airfield, Leonard County. Missions: Passing the Torch, Backseat Pilot, Hostile Takeover, Stormy Weather, Over and Out.
-- [ ] ^9nqpcn **Dr. Merle (No Flushers)**, free roam. Scan a No Flusher poster in a public bathroom (the campground east of Watson Bay has one), reply TRUTH, then go alone to Frank’s Waffles in Tequesta. One mission: The Final Flush.
-- [ ] ^fkd0sk **Freddie (defenses)**, free roam. Go to his compound north of Lake Leonida, use the loader by the east containers, take the hidden stairs and talk on the bunker intercom. When he calls back, climb the northeast water tower and drop into the building to reach the bunker. One mission: Retest Freddie’s Defenses.
-
-**Backups if one doesn’t count for you:** Dodos Rising (Bring Out the Chimp, Sisters of the Sea, Twin Flames, Dodo, Rise!) and By Invitation Only, a hidden run-in with the corrupt Capri police.
-
-Sources: [KeenGamer](https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/) · [Nerd Burglars](https://nerdburglars.net/gameguides/gta-6-strangers-freaks-mission-guide/)
-
-:::
 
 #### Stick Fiddler (bronze)
 - [ ] ^mkdokj “Complete an arcade game.” Beat every level of one of the four games: the three on your home console, or Bang For Your Buck at an arcade cabinet. Starting them (done for 100%) isn’t enough; you have to finish one.
@@ -72,10 +50,10 @@ Sources: [KeenGamer](https://www.keengamer.com/articles/guides/gta-6-all-strange
 - [ ] ^w8c5mq “Complete 50 Challenges.” About 26 more. You need 70 for 100% anyway, and most fill in as you play; check Progress > Challenges after the drone run.
 
 #### Top Fun (bronze)
-- [ ] ^h2n6rd “Win a Top Fun Drone Race at every location.” All 14 Top Fun vans. Same as run 4 on the [100%](#complete) tab.
+- [ ] ^h2n6rd “Win a Top Fun Drone Race at every location.” All 14 Top Fun vans. Same as run 6 on the [100%](#complete) tab.
 
 #### Earn Cash, Not Kudos (bronze)
-- [ ] ^e4v1kp “Win 20 different races.” You had 11. Run 3 on the [100%](#complete) tab gets you 30.
+- [ ] ^e4v1kp “Win 20 different races.” You had 11. These are regular races, not the race challenges, so they don’t count for 100% and the 100% tab no longer lists them; you need 9 more wins for this trophy alone.
 
 #### The Shootist (silver)
 - [ ] ^s9j3tb “Earn a gold medal in all Shooting Range challenges.” All 42 golds. Run 5 on the [100%](#complete) tab.

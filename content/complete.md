@@ -6,9 +6,9 @@ You finished the story at 80%. **Do 100% first:** the platinum includes it (“A
 
 Based on your Stats page on December 19. Each run bundles things you can do together.
 
-- [ ] ^r2lx04 **1. Quick wins:** Bang for Your Buck, King Gator and Frontier mini golf are done. Left: **Dino Golf** (abandoned course in the Kelly County farmland, just south of Frogswater; free, grab any putter lying on the course) the **last unique playlist** (scan its posters with WAiNK; see below), and the **last Papa Audacity mission, The Audacity** (the launch party). Save first, and sell your DacityCoin after the helicopter ride, before the final jump, for $25,250 (see [Stats & quests](#stats)).
+- [ ] ^r2lx04 **1. Quick wins:** Bang for Your Buck and mini golf (2 of 2) are done. Left: the **last unique playlist** (scan its posters with WAiNK; see below), and the **last Papa Audacity mission, The Audacity** (the launch party). Save first, and sell your DacityCoin after the helicopter ride, before the final jump, for $25,250 (see [Stats & quests](#stats)).
 - [ ] ^v9mygo **2. Road trip:** 32 more stick-ups (gang operations are all done). Do them as you come across them: convenience stores (most gas stations have one), liquor stores and fast food joints. **Check each one for collectibles** (magazines, cards, watches) before you leave. On the way, study animals with binoculars (79), sit at meditation spots (12) and take any stunt jump or bridge you pass (289).
-- [ ] ^9mlk50 **3. Race day:** 1 more race challenge gold (you have 9 of 10). Only the 13 race challenges below count; regular races don’t.
+- [ ] ^9mlk50 **3. Race day (done):** 10 race challenge golds. Only the 13 race challenges below count; regular races don’t.
 - [ ] ^k961u0 **4. Boat day:** 27 underwater discoveries, plus Kenton’s sets until you have 5 of 7. Kenton’s wrecks alone won’t finish it (see below).
 - [ ] ^gndd3n **5. Shooting ranges:** 40 golds at Griffin and Rodgers Ranch. Few places, but a grind.
 - [ ] ^8jes81 **6. Drones:** 42 time trials at 14 Top Fun vans, 3 each. Beat par on the first two; the third only needs finishing.
@@ -55,25 +55,25 @@ You can’t tell whether a poster is already scanned, so rescan all four if the 
 
 :::
 
-::: Race challenges (gold in 10 of 13 counts · you: 9)
+::: Race challenges (gold in 10 of 13 counts · you: 10, done)
 
-These 13 challenges are the only races that count for 100%. Regular races at the same tracks don’t. Get gold in any 10; you need 1 more. **Any one of the three marked Left finishes it:** Waning Sands Motocross (Sanchez at the start, 3,000 stunt points), Kalaga Cycling (downhill under 1:05) or Gellhorn Raceway (one lap under 3:15, the hardest).
+These 13 challenges are the only races that count for 100%. Regular races at the same tracks don’t. You have all 10 golds, so this is done.
 
 | # | Race challenge | Location | Gold medal | You |
 | --- | --- | --- | --- | --- |
 | 1 | Ambrosia Raceway Trial | North Kelly County | 1 lap under 15.000 s | ✓ Gold |
 | 2 | Hamlet BMX Stunt Run | North of Hamlet | 3,000 stunt points | ✓ Gold |
 | 3 | Boone Speedway Trial | Southwest of Hamlet | Under 21.000 s | ✓ Gold |
-| 4 | Gellhorn Raceway Trial | Port Gellhorn (South Kelly County) | 1 lap under 3:15.000 | **Left** |
+| 4 | Gellhorn Raceway Trial | Port Gellhorn (South Kelly County) | 1 lap under 3:15.000 | – |
 | 5 | Gellhorn Dragway Trial | Port Gellhorn (South Kelly County) | Drag race under 11.000 s | ✓ Gold |
-| 6 | Kalaga Cycling Trial | Mount Kalaga (Lummox County) | Downhill run under 1:05.000 | **Left** |
+| 6 | Kalaga Cycling Trial | Mount Kalaga (Lummox County) | Downhill run under 1:05.000 | – |
 | 7 | Mud Club Air Time Stunt Run | Thrillbilly Mud Club (Frogswater) | 1,600 stunt points in 30 s | ✓ Gold |
 | 8 | Mud Club Drag Trial | Thrillbilly Mud Club (Frogswater) | Under 8 s | ✓ Gold |
 | 9 | Mud Club Hill Climb Trial | Thrillbilly Mud Club (Frogswater) | Top under 20 s | ✓ Gold |
 | 10 | Mud Club Dirt Track Trial | Thrillbilly Mud Club (Frogswater) | Under 2:45 | ✓ Gold |
 | 11 | Mud Club Oval Trial | Thrillbilly Mud Club (Frogswater) | Under 20 s | ✓ Gold |
 | 12 | Mud Club Swamp Run Trial | Thrillbilly Mud Club (Frogswater) | Win the race on foot | ✓ Gold |
-| 13 | Waning Sands Motocross Stunt Run | Waning Sands | 3,000 stunt points | **Left** |
+| 13 | Waning Sands Motocross Stunt Run | Waning Sands | 3,000 stunt points | – |
 
 :::
 
@@ -232,11 +232,11 @@ You did the hair magazines, so go for tattoo magazines (17) and luxury watches (
 
 ### Activities
 
-- [ ] ^9i5329 Race Challenge Gold Medals 10 of 13 · *you: 9*
+- [ ] ^9i5329 Race Challenge Gold Medals 10 of 13 · *you: 10, done*
 - [ ] ^63ks0j Shooting Range Gold Medals 42 of 42 · *you: 2*
 - [ ] ^hd7uqi Video Games: play all 4 · *you: 4*
 - [ ] ^8nhg61 Pool Opponents 5 of 7 · *you: 0*
-- [ ] ^5xdoua Mini Golf 2 of 3 locations · *you: 2*
+- [ ] ^5xdoua Mini Golf 2 of 3 locations · *you: 2, done*
 - [ ] ^lknhma Basketball Hoops 90 of 100 · *you: 0*
 - [ ] ^4dxs1b Drone Time Trials 42 of 42 · *you: 0*
 - [ ] ^6rknju Stunts 300 of 397 (the trophy only needs 250) · *you: 11*
@@ -246,4 +246,4 @@ You did the hair magazines, so go for tattoo magazines (17) and luxury watches (
 
 ## After 100%: the rest of the platinum
 
-The [Platinum](#platinum) tab has the 17 trophies you still need, with tips for each.
+The [Platinum](#platinum) tab has the 16 trophies you still need, with tips for each.
