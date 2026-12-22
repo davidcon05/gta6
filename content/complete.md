@@ -6,15 +6,15 @@ You finished the story at 80%. **Do 100% first:** the platinum includes it (“A
 
 Based on your Stats page on December 19. Each run bundles things you can do together.
 
-- [ ] ^r2lx04 **1. Quick wins:** Bang for Your Buck and mini golf (2 of 2) are done. Left: the **last unique playlist** (scan its posters with WAiNK; see below), and the **last Papa Audacity mission, The Audacity** (the launch party). Save first, and sell your DacityCoin after the helicopter ride, before the final jump, for $25,250 (see [Stats & quests](#stats)).
-- [ ] ^v9mygo **2. Road trip:** 32 more stick-ups (gang operations are all done). Do them as you come across them: convenience stores (most gas stations have one), liquor stores and fast food joints. **Check each one for collectibles** (magazines, cards, watches) before you leave. On the way, study animals with binoculars (79), sit at meditation spots (12) and take any stunt jump or bridge you pass (289).
-- [ ] ^9mlk50 **3. Race day (done):** 10 race challenge golds. Only the 13 race challenges below count; regular races don’t.
+- [ ] ^r2lx04 **1. Quick wins:** Mini golf (2 of 2) is done. Left: the **last video game** (3 of 4; see the table below), the **last unique playlist** (scan its posters with WAiNK; see below), and the **last Papa Audacity mission, The Audacity** (the launch party). Save first, and sell your DacityCoin after the helicopter ride, before the final jump, for $25,250 (see [Stats & quests](#stats)).
+- [ ] ^v9mygo **2. Road trip:** 28 more stick-ups (gang operations are all done). Do them as you come across them: convenience stores (most gas stations have one), liquor stores and fast food joints. **Check each one for collectibles** (magazines, cards, watches) before you leave. On the way, study animals with binoculars (79), sit at meditation spots (12) and take any stunt jump or bridge you pass (289).
+- [ ] ^9mlk50 **3. Race day:** 13 more unique race wins (17 of 30), each a different regular race. The 10 race challenge golds are done.
 - [ ] ^k961u0 **4. Boat day:** 27 underwater discoveries, plus Kenton’s sets until you have 5 of 7. Kenton’s wrecks alone won’t finish it (see below).
 - [ ] ^gndd3n **5. Shooting ranges:** 40 golds at Griffin and Rodgers Ranch. Few places, but a grind.
 - [ ] ^8jes81 **6. Drones:** 42 time trials at 14 Top Fun vans, 3 each. Beat par on the first two; the third only needs finishing.
 - [ ] ^h7kt2d **7. Killtelligence day (Jason):** Bret’s 14 remaining target decks. Required for 100%.
 - [ ] ^f3lm9w **8. Flamingo day:** shoot 100 cocaine flamingos, the white-beaked lawn ones.
-- [ ] ^w4nk8p **9. WAiNK day:** scan the 94 WAiNK locations you have left.
+- [ ] ^w4nk8p **9. WAiNK day:** scan the 91 WAiNK locations you have left.
 - [ ] ^9uu3ie **10. Hangouts:** 5 pool opponents, 90 basketball hoops.
 - [ ] ^qq66n9 **11. Card day:** 15 card sets. Sweep by region, not by set (see the card plan below).
 - [ ] ^c4rd2m **12. Magazine day:** 17 more magazines, books and comics.
@@ -26,7 +26,7 @@ Challenges (48 left) mostly fill in as you play; check them after the drones (ru
 
 ::: Video games (4)
 
-Start each one once; you don’t need to finish. All 4 done.
+Start each one once; you don’t need to finish. You have 3 of 4: Bang For Your Buck and two of the three home-console games. The missing one is on the same JoySystem console at home; start each of the three there and the count will go up when you hit the new one.
 
 | Game | Where to play |
 | --- | --- |
@@ -43,9 +43,9 @@ Finishing any one game also earns the Stick Fiddler trophy.
 
 Scan each poster with WAiNK (hold Up, press R1). Do whichever one isn’t done; Progress > Collections > Exploration > Unique Playlists shows which.
 
-**The Vault (1 poster):** The Vault nightclub, NW 7th St, Downtown Vice City. Go up the stairs and scan the red “Vault” poster with the gas mask at the top.
+**[The Vault](https://www.pushsquare.com/guides/gta-6-unique-playlist-locations) (1 poster):** The Vault nightclub, NW 7th St, Downtown Vice City. Go up the stairs and scan the red “Vault” poster with the gas mask at the top.
 
-**The Sniper of La Perle (4 posters, all needed):**
+**[The Sniper of La Perle](https://powerpyx.com/gta-6-all-unique-playlist-collectible-locations) (4 posters, all needed):**
 - Aunt Zola’s Soul Food, NW 11th St, La Perle: flyer on the pinboard just left of the entrance, by the cashier.
 - Twa Ponya Tattoo, Del Rio Blvd, La Perle: flyer on the table just inside on the right.
 - Drip Drops, Del Rio Blvd, La Perle: flyer on the counter behind the clerk’s monitor.
@@ -54,6 +54,81 @@ Scan each poster with WAiNK (hold Up, press R1). Do whichever one isn’t done; 
 You can’t tell whether a poster is already scanned, so rescan all four if the set isn’t done. Sources: [PowerPyx](https://powerpyx.com/gta-6-all-unique-playlist-collectible-locations) · [Push Square](https://www.pushsquare.com/guides/gta-6-unique-playlist-locations)
 
 :::
+
+::: Unique races (30 different wins needed · you: 17)
+
+**Not the same as the race challenges.** Unique Races (Progress > Activities) counts each *different* regular race you win: street, off-road and track races. Winning the same race twice adds nothing. You need 13 more wins, and 20 also gets the Earn Cash, Not Kudos trophy.
+
+Do one location at a time. Each one says what vehicle to bring; the rating is the road rating band your vehicle must fit, and buy-ins are minimums.
+
+#### Vice City streets: Hit ’N Run VC
+
+**Bring:** a car (no bikes). A rating around 700 fits every race here; the Salton ones cap at 780.
+
+| Race | Area | Rating | Buy-in |
+| --- | --- | --- | --- |
+| Little Cuba Run | La Perle | 500–850 | Not stated |
+| Mural Tour | La Perle | 500–850 | Not stated |
+| Rialto Run | Ocean Beach | 500–999 | $500 |
+| Beach Blast | Ocean Beach | 500–999 | $500 |
+| Shoreline | Salton | 500–780 | $150 |
+| Freeway Run | Salton | 500–780 | $150 |
+| Airport Run | Salton | 500–780 | $150 |
+| Port Cruise | Gloriana Key | 500–850 | $250 |
+| The Tunnel | Gloriana Key | 500–850 | $250 |
+
+#### Mount Kalaga back roads: Animal Crackers (Lummox and Mariana counties)
+
+**Bring:** an off-road vehicle. Keep one at 780 or under for Big Pine and Grayson, and a faster one (up to 999) for Ranchers and Redshaw’s.
+
+| Race | Area | Rating | Buy-in |
+| --- | --- | --- | --- |
+| Wetlands Circuit, Landfill | Big Pine | 500–780 | $250 |
+| Red Canyon Run, Farm Tour | Grayson | 500–780 | $250 |
+| Golf Tour, Log Jam | Ranchers | 500–999 | $400 |
+| Strip Mine, Mountainside | Redshaw’s | 500–999 | $400 |
+
+#### Gellhorn International Raceway, south of Port Gellhorn
+
+**Bring:** three vehicles: a car at 780 or under, a superbike at 700–999 and a supercar at 700–999. Start with “Gellhorn Raceway - Introduction”.
+
+| Series | Races | Rating | Buy-in |
+| --- | --- | --- | --- |
+| Keep It PG | Basic Loop, Short Loop, Intermediate Loop CCW, Long Loop (one guide counts a fifth) | 500–780 | $250 |
+| Superbikes (bikes) | Short Loop CCW, Long Loop CCW, Full Loop CCW | 700–999 | $400 |
+| Supercars | Basic Loop CCW, Intermediate Loop, Full Loop | 700–999 | $400 |
+
+#### Boone Speedway, Hamlet
+
+**Bring:** a supercar at 700–999. Both races are eliminations.
+
+| Race | Rating | Buy-in |
+| --- | --- | --- |
+| Oval | 700–999 | $400 |
+| Figure 8 | 700–999 | $400 |
+
+#### Ambrosia Raceway, north of Ambrosia
+
+**Bring:** nothing. It’s demolition in rental cars only.
+
+| Race | Rating | Buy-in |
+| --- | --- | --- |
+| Oval | Not stated | $190 |
+| Figure 8 | Not stated | $190 |
+
+#### Thrillbilly Mud Club, north Kelly County
+
+**Bring:** an off-road vehicle up to 999, and a tuned Sanchez with Boost for the six challenge golds here.
+
+| Track | Races | Rating | Buy-in |
+| --- | --- | --- | --- |
+| Dirt | Trash Dash, Sludge Rush, Dirt Slam, Hog Hustle, Muck Scramble, Big Mud | 500–999 | $150 |
+| Oval | Skid Loop, Figure 8 Blitz | 500–999 | $190 |
+
+Sources: [TechWiser](https://techwiser.com/gta-6-racing-locations/) · [GTA 6 community wiki](https://gta6communitywiki.com/tips/races)
+
+:::
+
 
 ::: Race challenges (gold in 10 of 13 counts · you: 10, done)
 
@@ -209,7 +284,7 @@ You did the hair magazines, so go for tattoo magazines (17) and luxury watches (
 - [ ] ^c89iwj Bank Vaults 8 of 8 (see [Bank jobs](#bank))
 - [ ] ^e3446t Payday Loan Jobs 7 of 7
 - [ ] ^g3d7eq Smash ’N’ Grabs 34 of 35
-- [ ] ^clxqs0 Stick Ups 50 of 91 · *you: 18*
+- [ ] ^clxqs0 Stick Ups 50 of 91 · *you: 22*
 - [ ] ^vo5tou Fence $100,000 of narcotics
 - [ ] ^h6sflc Fence $100,000 of jewelry
 - [ ] ^4iwnlc Fence $250,000 of marked bills
@@ -219,12 +294,12 @@ You did the hair magazines, so go for tattoo magazines (17) and luxury watches (
 
 - [ ] ^7s5q1p Kenton’s Treasure Sets 5 of 7
 - [ ] ^lp66zq Collectible Card Sets 15 · *you: 0*
-- [ ] ^m85snu WAiNK Locations 100 · *you: 6*
+- [ ] ^m85snu WAiNK Locations 100 · *you: 9*
 - [ ] ^3q5ezp Underwater Discoveries 33 of 33 · *you: 6*
 - [ ] ^u8vp0a Magazines, Books and Comics 30 · *you: 13*
 - [ ] ^hu6qmg Meditations 15 · *you: 3*
 - [ ] ^cs89o5 Cocaine Flamingos 100 · *you: 0*
-- [ ] ^rcvffe Unique Playlists 2 of 2 · *you: 1*. **The Vault:** red gas-mask poster at the top of the stairs in The Vault nightclub, NW 7th St, Downtown. **The Sniper of La Perle** (all 4): Aunt Zola’s pinboard left of the entrance and Twa Ponya Tattoo table on the right (La Perle), Drip Drops counter behind the clerk’s monitor (La Perle), and upstairs at Jack of Hearts, Crosstown, first door on the left in the studio corridor.
+- [ ] ^rcvffe Unique Playlists 2 of 2 · *you: 1*. **[The Vault](https://www.pushsquare.com/guides/gta-6-unique-playlist-locations):** red gas-mask poster at the top of the stairs in The Vault nightclub, NW 7th St, Downtown. **[The Sniper of La Perle](https://powerpyx.com/gta-6-all-unique-playlist-collectible-locations)** (all 4): Aunt Zola’s pinboard left of the entrance and Twa Ponya Tattoo table on the right (La Perle), Drip Drops counter behind the clerk’s monitor (La Perle), and upstairs at Jack of Hearts, Crosstown, first door on the left in the studio corridor.
 - [ ] ^8e7c3v Discovered Styles 70 of 79 · *you: 28*
 - [ ] ^a9qbtj Base-Model Vehicles 200 of 277
 - [ ] ^8xb4sq Standard Issue Weapons 50 of 66
@@ -232,9 +307,10 @@ You did the hair magazines, so go for tattoo magazines (17) and luxury watches (
 
 ### Activities
 
+- [ ] ^68h8tv Unique Races 30 of 40 · *you: 17*. Different regular races won, not the challenges (see Unique races above).
 - [ ] ^9i5329 Race Challenge Gold Medals 10 of 13 · *you: 10, done*
 - [ ] ^63ks0j Shooting Range Gold Medals 42 of 42 · *you: 2*
-- [ ] ^hd7uqi Video Games: play all 4 · *you: 4*
+- [ ] ^hd7uqi Video Games: play all 4 · *you: 3*
 - [ ] ^8nhg61 Pool Opponents 5 of 7 · *you: 0*
 - [ ] ^5xdoua Mini Golf 2 of 3 locations · *you: 2, done*
 - [ ] ^lknhma Basketball Hoops 90 of 100 · *you: 0*
