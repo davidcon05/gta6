@@ -13,12 +13,12 @@ Based on your Progress screen on December 25. Each run bundles things you can do
 - [ ] ^k961u0 **5. Boat day:** 27 underwater discoveries, plus Kenton’s sets until you have 5 of 7. Kenton’s wrecks alone won’t finish it (see below). While you’re in the water, swim near fish: each new species counts toward Animals Studied.
 - [ ] ^gndd3n **6. Shooting ranges:** 40 more golds (2 of 42) at Griffin and Rodgers Ranch. Few places, but a grind.
 - [ ] ^8jes81 **7. Drones:** 41 more time trials (1 of 42) at 14 Top Fun vans, 3 each. Beat par on the first two; the third only needs finishing.
-- [ ] ^h7kt2d **8. Killtelligence and animals day (Jason):** Bret’s 13 remaining target decks (2 of 15), studying every animal you see with binoculars on the way: 54 more (46 of 100). See the plan below.
+- [ ] ^h7kt2d **8. Killtelligence and animals day (Jason):** Bret’s 13 remaining target decks (2 of 15), studying every animal you see with binoculars on the way: 40 more (60 of 100; the zoo is done). See the plan below.
 - [ ] ^f3lm9w **9. Flamingo day:** shoot 100 of the 125 cocaine flamingos (0 of 100). Full list by region below.
 - [ ] ^9uu3ie **10. Basketball day:** sink a shot at 90 of the 100 hoops (0 of 90). Full list by region below.
-- [ ] ^w4nk8p **11. WAiNK day:** scan the 91 WAiNK locations you have left.
+- [ ] ^w4nk8p **11. WAiNK day:** scan 91 more WAiNK locations (9 of 100). Full list by county below.
 - [ ] ^qq66n9 **12. Card day:** 15 card sets. Sweep by region, not by set (see the card plan below).
-- [ ] ^st7l3x **13. Style day:** 40 more styles (30 of 70), mostly tattoo magazines and watches.
+- [ ] ^st7l3x **13. Style day:** 40 more styles (30 of 70): Jason’s 13 magazines, 15 tattoo magazines and 21 watches, minus 9 you can skip. Full lists below.
 
 Challenges (25 of 70, so 45 left) mostly fill in as you play; check them after the drones (run 7).
 
@@ -180,7 +180,7 @@ Sources: [Nerd Burglars](https://nerdburglars.net/gameguides/gta-6-underwater-di
 
 :::
 
-::: Killtelligence and animals day: Bret’s decks (13 left) and Animals Studied (54 more)
+::: Killtelligence and animals day: Bret’s decks (13 left) and Animals Studied (40 more)
 
 All 15 decks count for 100%. Play as Jason, alone; Bret texts each deck after the last one is handed in at Killtelligence Provisions, his cabin near Mount Kalaga. Use the W-22 for small animals, the Hawk & Little or Mediator for medium ones and the SM-69 for big game. Grouped by region so you can chain them; decks still come one at a time.
 
@@ -348,9 +348,155 @@ Numbers match the [basketball hoops checklist](https://game-checklists.com/gta6/
 
 :::
 
+::: WAiNK day: all 108 locations by county (100 needed · you: 9)
+
+Open WAiNK (hold Up) and press R1 at each spot. 108 count and you need 100, so you can skip 8. Your 9 are among these; Progress > Collections > Exploration > WAiNK Locations shows which. The 15 No Flusher tags are all within a few blocks of Ocean Beach and Washington Beach, so that’s the quickest stretch.
+
+#### Vice City (Vice-Dale County) (38)
+
+| # | Type | Area | Scan |
+| --- | --- | --- | --- |
+| 2 | Landmark | Vice City | Vice City Sign, city sign between the lake and the airport |
+| 7 | Landmark | Vice City | IAA's Friends of Freedom, curved memorial wall in a small park |
+| 12 | Landmark | Vice City | Downtown Periscope, lookout tower at Mariner's Highway and Catalan Boulevard |
+| 21 | Landmark | Vice City | Dock Ring, big wheel over the bay where the pier ends |
+| 26 | Landmark | Gloriana Key | Aqua Stadium, long stadium on the bay shore |
+| 28 | Landmark | Vice City | Sahara Arena, name sign at the entrance (the building doesn't scan) |
+| 29 | Landmark | Vice City | Fleeca Field, name sign by the main gate (the building doesn't scan) |
+| 31 | Landmark | Catalan Key | Courtland Park Stadium, name sign at the tennis stadium entrance (the building doesn't scan) |
+| 41 | Curiosity | Catalan Key | Mermaid Display, tank in the Oceanarium's loading yard warehouse |
+| 52 | Curiosity | Ocean Beach | Promotional Sand Vehicles, cars built of sand on the beach |
+| 60 | Curiosity | Dalton Island | Big Entrance, information plaque below the large sculpture |
+| 67 | Sculpture | Vice City | Leonida Snow, black crossed beams in the park at Mariner's Highway and Catalan Boulevard |
+| 68 | Sculpture | Vice City | Gimme All Your Oil, giant red pistol pointing at a painting on the ground |
+| 69 | Sculpture | Vice City | Flam Gummies, giant gummy bears in the water off Panos Plaza |
+| 77 | Sculpture | Vice Beach | Large Lure, huge fishing lure at the south tip of the park |
+| 78 | Sculpture | Vice City | Catalan Blvd Garden, large hand holding a bird in the waterfront park |
+| 79 | Sculpture | Vice City | Colossus, bronze pile-of-rocks statue at Marina Vista Circle |
+| 80 | Sculpture | Vice-Dale County | Blanco Memorial, tall monument in the middle of the island |
+| 82 | Sculpture | Vice City | Pixel Fountain, cube fountain at Catalan Boulevard and South Vice Avenue |
+| 85 | Sculpture | Vice Beach | Neptune Rises, big Neptune under the Flamingo Parkway bridge |
+| 86 | Sculpture | Vice Beach | Vice Museum of Art Sculpture, stack of smiley faces outside the museum |
+| 88 | Sculpture | Vice Beach | Princess Robot Bubblegum Statue, three figures at the Y Hotel |
+| 91 | Billboard | Vice-Dale County | Peewees Billboard, south of the highway by the ramp |
+| 94 | No Flusher tag | Ocean Beach | Positano Towers, sidewalk in front |
+| 95 | No Flusher tag | Ocean Beach | Hathaway Apartments, faint paint by the parked bicycles |
+| 96 | No Flusher tag | Ocean Beach | The Banana Hole bar, sidewalk east of the bar |
+| 97 | No Flusher tag | Ocean Beach | Bean Machine Coffee, round manhole cover |
+| 98 | No Flusher tag | Ocean Beach | Jollies, sidewalk by the corner pole |
+| 99 | No Flusher tag | Ocean Beach | Luxx Artemis Heights, around a manhole cover |
+| 100 | No Flusher tag | Ocean Beach | Portside Lane bend, on the road by the blue and white apartments |
+| 101 | No Flusher tag | Ocean Beach | Maritime Court apartments, sidewalk by the entrance |
+| 102 | No Flusher tag | Ocean Beach | Tootsie Katz Shrimp House, square cover by the outdoor tables |
+| 103 | No Flusher tag | Ocean Beach | Fuji Kitchen, sidewalk by the restaurant |
+| 104 | No Flusher tag | Washington Beach | Sea Scoop Cafe, pavement by the entrance |
+| 105 | No Flusher tag | Oldby Island | Hotel Sapphire, pavement in front |
+| 106 | No Flusher tag | Washington Beach | High Tide Hotel, sidewalk by the hotel |
+| 107 | No Flusher tag | Washington Beach | Wash Haus, manhole cover by the grass |
+| 108 | No Flusher tag | Washington Beach | Tan and teal apartments, sidewalk in front |
+
+#### Leonida Keys (Mariana County) (24)
+
+| # | Type | Area | Scan |
+| --- | --- | --- | --- |
+| 4 | Landmark | Bobcat Key | Bobcat Key Experimental Home, concrete dome house in the sea |
+| 8 | Landmark | Sharktooth Island | Unidentified Building, tunnel door on the southernmost island |
+| 9 | Landmark | Abismo Key | Thicc Herbie, tethered blimp over Maroon Key |
+| 10 | Landmark | Riquezas Keys | Riquezas Keys Radome, radar ball at the small base |
+| 17 | Landmark | Belpoint | Belpoint Lighthouse, metal lighthouse at the south tip |
+| 23 | Landmark | Wild Hog Point | Wild Hog Point Radar Base, white ball atop the radar tower |
+| 25 | Landmark | Key Lento | Badger R&D Tower, tall concrete tower on the west side of the island |
+| 32 | Curiosity | Sandbars | Hovercraft Crash, broken hovercraft on the sandbar |
+| 35 | Curiosity | Permit Keys | Derelict Spy Vessel, stranded boat on the south beach |
+| 39 | Curiosity | Permit Keys | Beach Party Site, wooden platform by the small dock on the middle island |
+| 44 | Curiosity | Capri | Halloween House, giant skeleton on the roof |
+| 45 | Curiosity | Key Lento | Christmas House, covered in lights and figures |
+| 51 | Curiosity | Shoeless Keys | Desert Island Piano, piano on a tiny far-west island |
+| 54 | Curiosity | Abismo Key | Abismo Key Carcass, strange bones on the south shore |
+| 56 | Curiosity | Mile Zero Air Station | Goose Key Carcass, strange bones on the north shore |
+| 61 | Curiosity | Permit Keys | Fingerpost, signpost on the large middle island |
+| 64 | Curiosity | Watson Bay | Unidentified Animal Pen (UAP), flying-saucer animal shed in a yard on Kingston Road |
+| 66 | Curiosity | Key Lento | Plunge Masters Deep Sea Chalet, painting on the dive center's outside wall |
+| 70 | Sculpture | Shoeless Keys | Grassrivers Visitor Center Statue, animal statue on Old Fort Road |
+| 72 | Sculpture | Key Lento | Fatal Incursion Plaque, metal figures by the two plaques at the water |
+| 73 | Sculpture | Corsair Key | Triangler Sculpture, leaping fish in the water |
+| 84 | Sculpture | Capri | The Grand Turkey of Capri, turkey statue in the waterfront park |
+| 87 | Sculpture | Key Lento | The Wonder Whale, big whale at Sunbelt Highway and Lemon Street |
+| 90 | Billboard | Mariana County | Peewees Billboard, beside US-82 (scan from the west side) |
+
+#### Grassrivers (5)
+
+| # | Type | Area | Scan |
+| --- | --- | --- | --- |
+| 15 | Landmark | Pelican Valley | Pelican Valley Observation Tower, lookout off Sweetbay Road |
+| 37 | Curiosity | Wetman Bay | Dead Sharks, on the beach of the long island |
+| 47 | Curiosity | Wetman Bay | NoFlusher Homestead, main house on the Y-shaped island |
+| 55 | Curiosity | Wetman Bay | Wetman Bay Carcass, strange bones on a middle island |
+| 63 | Curiosity | Cottonmouth Lake | Vibrant Pond, warning sign on the shore where dead fish float |
+
+#### Kelly County (Port Gellhorn and Ambrosia) (17)
+
+| # | Type | Area | Scan |
+| --- | --- | --- | --- |
+| 1 | Landmark | Ambrosia | Old Goliath, giant old tree at Magnolia Road and Sycamore Avenue |
+| 6 | Landmark | Kelly County | Farmer Scrumpy's Apple Orchard, barn on the hill among apple trees |
+| 11 | Landmark | Port Gellhorn | Gellhorn Fun Fair, Ferris wheel of the closed fair |
+| 14 | Landmark | Emerald Springs | Sky Ride, top of the old ride by the Emerald River |
+| 20 | Landmark | Kelly County | Hoffman Observatory, abandoned observatory on a dirt road |
+| 24 | Landmark | Emerald Springs | Howe Dairy Farm's Big Udder, cow-painted silo next to CR 62 |
+| 27 | Landmark | Kelly County | Tucker's Citrus Farms Water Tower, aim up from the ground |
+| 34 | Curiosity | Ambrosia | Anti Sugar Residence, lone house at the west construction site |
+| 36 | Curiosity | Emerald Springs | Camp Moonflower, camp sign on Emerald Springs Drive |
+| 46 | Curiosity | Frogswater | Dino Golf, sign of the closed Dino Adventure Golf |
+| 48 | Curiosity | Emerald Springs | Deserted Home, abandoned house beside the swamp |
+| 62 | Curiosity | Ambrosia | Spaceship House, home-made lander on the roof |
+| 65 | Curiosity | Emerald Springs | Selkie Hole, beam of light seen from the dock inside the sinkhole |
+| 75 | Sculpture | Gellhorn | Monument of Leonida, pillar at the cliff edge north of town |
+| 81 | Sculpture | Buckskin Swamp | Buckskin Swamp Totem, totem pole behind the plaque on a small island |
+| 83 | Sculpture | Frogswater | Thrillbilly Mascot, tire figure beside the Thrillbilly track |
+| 89 | Sculpture | Kelly County | Monument of Leonidan Supremacy, column with globe and horses near SR-73 |
+
+#### Leonard County (3)
+
+| # | Type | Area | Scan |
+| --- | --- | --- | --- |
+| 13 | Landmark | Little Hardin Island | St. Lucia Lighthouse, striped lighthouse in the north of the island |
+| 53 | Curiosity | Belville | Belville Topiary, snake-shaped hedge behind a house on Harmony Drive |
+| 92 | Billboard | Leonard County | Peewees Billboard, east side of SR-27 south of the junction |
+
+#### Lummox County (Mount Kalaga) (21)
+
+| # | Type | Area | Scan |
+| --- | --- | --- | --- |
+| 3 | Landmark | Lummox County | Bonanza Giant, large wooden figure on a wooded hill |
+| 5 | Landmark | Lummox County | Lawton Co. Paper Mill, ruined mill by the river |
+| 16 | Landmark | Lummox County | Outlaw's Cabin, collapsing cabin off Rockledge Road |
+| 18 | Landmark | Lummox County | Kalaga Lookout, painted rock on a ledge below the peak ruins |
+| 19 | Landmark | Lummox County | Grayson Cairns, stacked stones on a hilltop between four side roads |
+| 22 | Landmark | Grayson | Grayson Assembly, church front door in the middle of town |
+| 30 | Landmark | Lummox County | Tallaloko Amphitheater, bell house at the center of the ruins |
+| 33 | Curiosity | Lummox County | Wreck of the Meerwunder, cargo ship on its side among containers |
+| 38 | Curiosity | Lummox County | Fossilized Prints, footprints in rock under the bridge |
+| 40 | Curiosity | Lummox County | Fairy Lane, small red house on the forest path between two arches |
+| 42 | Curiosity | Lummox County | Imperial Spanish Ruins, inside the ruined tower's foot, aiming up |
+| 43 | Curiosity | Lummox County | Intriguing Substance, green slime on the wall under the sewer stairs |
+| 49 | Curiosity | Mount Kalaga | Lovers Lookout, wooden arch over the drop |
+| 50 | Curiosity | Grayson | Pet Cemetery, small gravestones south of town on SR-73 |
+| 57 | Curiosity | Moreau | C0-B8 Engine, rocket engine stuck in the ground near the gold mine |
+| 58 | Curiosity | Featherstone Islands | C0-B8 Debris, rocket parts on a small island |
+| 59 | Curiosity | Featherstone Islands | C0-B8 Fairing, rocket nose shell on the west shore of the eastern island |
+| 71 | Sculpture | Lummox County | Junkyard T-Rex, dinosaur made of hubcaps on a side road |
+| 74 | Sculpture | Lummox County | Chariot to Valhalla, rusty motorcycle memorial beside Rockledge Road |
+| 76 | Sculpture | Millport | Mother Rushwood, wooden statue at the shipping yard corner |
+| 93 | Billboard | Lummox County | Peewees Billboard, west side of US-628 |
+
+Numbers match the [WAiNK checklist](https://pindrop.gg/gta-6/checklists/waink-scans). Counts by type: [PowerPyx](https://powerpyx.com/gta-6-all-waink-scan-locations)
+
+:::
+
 ::: Card day plan (15 of 18 sets needed)
 
-Cards can’t be bought, and a duplicate adds nothing. They sit in containers, wall boxes, safes, fridges, desks, garages and on rooftops, some in back rooms or behind codes. Pull up each card’s spot in the [card checklist](https://game-checklists.com/gta6/card-sets-checklist/) before you go, so you only stop where a card is.
+Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sell them:** a card counts once you pick it up, and if you do sell one at a pawn shop it stays in your Progress list ([AllThingsHow](https://allthings.how/gta-6-should-you-sell-collectible-cards/)). One checklist says the opposite in a single entry, so if a set looks stuck, check Progress before selling. They sit in containers, wall boxes, safes, fridges, desks, garages and on rooftops, some in back rooms or behind codes. Pull up each card’s spot in the [card checklist](https://game-checklists.com/gta6/card-sets-checklist/) before you go, so you only stop where a card is.
 
 **Which sets:** all 13 small sets (12 to 30 cards) plus two of the five 36-card sets. Skip Jack of Hearts and Nine1Nine, which are spread across the whole map, and one of Ratface or Ed Comics. Keep **Right Wing**: its cards are in only three areas (Grayson, Watson Bay, Bayside).
 
@@ -447,16 +593,85 @@ Source: [PowerPyx](https://powerpyx.com/gta-6-all-pool-opponent-locations)
 
 :::
 
-::: Easiest styles (40 more needed)
+::: Style day: 40 more styles (you: 30 of 70)
 
-You did the hair magazines, so go for tattoo magazines (17) and luxury watches (34). Scan each magazine with WAiNK.
+Your split: Lucia’s magazines 15 of 15 (done), Jason’s magazines 0 of 13, tattoo magazines 2 of 17, luxury watches 13 of 34. That leaves 49 to find and you need 40, so you can skip 9. Scan every magazine with WAiNK.
 
-- **Tattoos in Port Gellhorn, on foot:** Bridge to Enlightenment, Home Street Home, Tee’d Off Dino, Circles of Hell.
-- **Other easy tattoos:** Monster Sculpture (northwest Washington Beach); Backyard Wrestler Belt and Luchadora (couch at B.A.M., Hamlet); Graffiti Point (fire tower, Mount Kalaga); Forest Gnome (camper roof, Grayson); Wandering Cowboy (Bonanza harbor).
-- **Easiest watches:** Dalton Island beach dog (morning); Capri house bedrooms; Neptune Circle villa; Waning Sands dresser; Key Lento party house.
-- **Watches in gang sites (do them on your road trip):** Kingpin Bowling, Saber Shipping Facility, Kamar Devon Center, Watson Bay Safehouse, Casa Guardia, Leonida Carrier Warehouse, Southside Trap House.
+**Watches:** you already have all 7 that come from gang operations, so only the 27 below are left to check. You have 6 of them; skip any your Progress screen already shows.
 
-10 watches also unlock the Move Time Forward cheat. Source: [styles checklist](https://game-checklists.com/gta6/styles-checklist/)
+#### Jason’s magazines (13, play as Jason)
+
+| Style | Area | Where |
+| --- | --- | --- |
+| Red Braided Cornrows Top Knot | Key Lento | Roof of the tall round building across from the 247 gas station, northeast edge; take the spiral stairs |
+| Square Goatee | Key Lento | Mobile home opposite The Rusty Anchor, left bedroom |
+| Mutton Chops | Watson Bay | Motel opposite Jim’s Mini Mart, reception desk |
+| Cowboy Horseshoe Mustache | Watson Bay | Stilt house on the north edge of the upper island, top of the stairs on the left, chair by a flamingo statue |
+| Green and Red Shards Buzz Cut | Southside | Left of Phil’s Ammu-Nation, up the stairs, on the floor by a white chair |
+| Light Blonde Wavy Spikes | Catalan Key | Pool area behind a mansion on the south side, left seat at the table |
+| Hipster Mustache | Tequesta | Eternity Apartments, elevator to the terrace, seats on the right |
+| Rose Buzz Cut | Balsero | Small blue-grey trailer, southern trailer area, table on the left |
+| Lumberjack | Balsero | White trailer just north of that one, door on the right, on the couch |
+| Rainbow Leopard Buzz Cut | Bayside | Park north of Panos Plaza, chess table in the top-right corner under the green awnings |
+| Van Dyke | Decor District | By the staircase at the domed fountain, opposite Nola |
+| Blonde-Brown Side Part Curtains | Ocean Beach | The Emerald building opposite Casa De Empeño, elevator to the pool, seats across the pool |
+| Platinum Undercut Mullet | Port Gellhorn | House with a big balcony south of La Cascara Motel, up the stairs, left twice, by the seats |
+
+#### Tattoo magazines (17, you have 2)
+
+| Style | Area | Where |
+| --- | --- | --- |
+| Graffiti Point | Mount Kalaga | Cabin at the top of the fire watch tower |
+| The Tower & High Priestess Tarot | Kelly County | Ground floor of the Hoffman Observatory |
+| Humanatee & Seductive Mermaid | Vice City | Small warehouse room northeast of Catalan Key |
+| Glide or Die Hovercraft | Sandbars | Deck chairs by the hovercraft wreck, southernmost island |
+| Backyard Wrestler Belt & Luchadora | Hamlet | Couch at the B.A.M. wrestling ring |
+| Beached Cargo | Featherstone Islands | Beach by a container near the Meerwunder wreck |
+| Circles of Hell Skull | Port Gellhorn | Back of the yellow house on Gellhorn Ave, by the barred door |
+| Even Death Can’t Part Us & One Life, One Love | Lummox County | Red tent at the top of a steep trail |
+| Freedom Raft | Permit Keys | Beach party area, north side of the largest island |
+| Home Street Home | Port Gellhorn | Shack camp in the woods near the Starlet Motel |
+| Bridge to Enlightenment | Port Gellhorn | Under the graffiti railway bridge northeast of the Starlet Motel |
+| Tee’d Off Dino | Frogswater | Patio table behind Dino Golf |
+| Wandering Cowboy & Cowgirl | Bonanza | Harbor, near the stunt jump |
+| Vice City Monster Sculpture | Washington Beach | At the statue’s feet by a white table, northwest Washington Beach |
+| Zombie Deer (Jason only) | Grayson | Under a table in a locked building northeast of the bait shop |
+| Men From Mars & Women From Venus | Ambrosia | Back yard of the Spaceship House, by the garden chairs |
+| Fairyland Forest Gnome | Grayson | Roof of an abandoned camper near Fairy Lane |
+
+#### Luxury watches still to check (27, you have 6 of these)
+
+| Watch | Area | Where |
+| --- | --- | --- |
+| Novak Laurent Alcazar | Key Lento | Party house on Dolphin Dr, bedroom table by the window |
+| Crowex Octane Elite | Watson Bay | Palmer Fisheries office (or from a Chapter 3 mission) |
+| Novak Laurent Argonaut Steel | Capri | Yellow house on Clovis Way, master bedroom bed |
+| B&G Ark Royal Ashore | Capri | Capri mansion, upstairs bedroom |
+| Crowex Ambassador Diamonds & Platinum | Capri | Last house on Coconut Cove Ct, TV stand |
+| B&G Ark Royal Ashore White Gold & Emerald Pavé | Capri | Villa on Coconut Cove Ct, bedside table |
+| B&G Ark Royal Ashore Navy | Belpoint | Floor safe in the capsized yacht |
+| Crowex Ambassador ‘Breakfast’ | Crosstown | Marbelle Hotel safe |
+| Novak Laurent Haute Grandeur Platinum & Lacquered Red | Ocean Beach | Random event reward |
+| Crowex Submerge ‘Ratface’ | Ocean Beach | Luxx Artemis Heights penthouse terrace |
+| Novak Laurent Haute Grandeur Platinum & Lacquered Green | Ocean Beach | Condatis building rooftop couch |
+| Crowex Octane ‘Kaleidoscope’ | Casanova Island | Mansion, upstairs bedroom |
+| Crowex Submerge | Salton | Inside a broken Domestobot, warehouse south of Ammu-Nation |
+| Crowex Octane ‘Plutus’ | Salton | Third floor of a purple house to the southeast |
+| Novak Laurent Argonaut Haute Fantaisie | Catalan Key | Second floor of a waterfront home to the south |
+| B&G Ark Royal Ashore Chronograph Rose | Vespucci Island | Villa on Neptune Circle, upstairs bedroom table |
+| Crowex Ambassador Diamonds & Gold | Vespucci Island | House on Neptune Circle, north side, bedroom table |
+| Novak Laurent Haute Grandeur Yellow Gold & Opaline White | Little Cuba | Room beside the bathroom in a Little Cuba building |
+| Crowex Ambassador Rose Gold | Port Vice City | Terminal E baggage room, central table |
+| B&G Ark Royal Quantum | Leaf Links | Villa on Delamore Dr, garage corner |
+| Novak Laurent Argonaut Rose Gold | Rockridge | Safe in Augie’s Accounting Solutions |
+| B&G Ark Royal Ashore Chrono Platinum & White | Dalton Island | Random beach encounter, morning |
+| B&G Ark Royal Ashore Black Ceramic | VCIA airport | Lost and found room |
+| B&G Ark Royal Ashore ‘Titanic’ Black Rose | Waning Sands | House to the south, bedroom dresser |
+| B&G Ark Royal Quantum (VR gamer) | Ambrosia | VR gamer’s house, safe on a hallway table |
+| Crowex Ambassador ‘Sprunk’ | Lake Tallaloko | Cabin, by the safe |
+| Novak Laurent Haute Grandeur Platinum & Lacquered Blue | Millport | Inside a yellow SCOOP container in the yard |
+
+10 watches also unlock the Move Time Forward cheat. Sources: [Beebom](https://beebom.com/gta-6-jason-magazine-styles-locations/) · [styles checklist](https://game-checklists.com/gta6/styles-checklist/)
 
 :::
 
@@ -487,10 +702,10 @@ You did the hair magazines, so go for tattoo magazines (17) and luxury watches (
 - [ ] ^hu6qmg Meditations 15 · *you: 3*
 - [ ] ^cs89o5 Cocaine Flamingos 100 · *you: 0*
 - [ ] ^rcvffe Unique Playlists 2 of 2 · *you: 1*. **[The Vault](https://www.pushsquare.com/guides/gta-6-unique-playlist-locations):** red gas-mask poster at the top of the stairs in The Vault nightclub, NW 7th St, Downtown. **[The Sniper of La Perle](https://powerpyx.com/gta-6-all-unique-playlist-collectible-locations)** (all 4): Aunt Zola’s pinboard left of the entrance and Twa Ponya Tattoo table on the right (La Perle), Drip Drops counter behind the clerk’s monitor (La Perle), and upstairs at Jack of Hearts, Crosstown, first door on the left in the studio corridor.
-- [ ] ^8e7c3v Discovered Styles 70 of 79 · *you: 30*
-- [ ] ^a9qbtj Base-Model Vehicles 200 of 277
-- [ ] ^8xb4sq Standard Issue Weapons 50 of 66
-- [ ] ^mipnv5 Animals Studied 100 of 255 · *you: 46*
+- [ ] ^8e7c3v Discovered Styles 70 of 79 · *you: 30* (Lucia’s magazines 15/15, Jason’s 0/13, tattoos 2/17, watches 13/34)
+- [ ] ^a9qbtj Base-Model Vehicles 200 of 277 · *robbery cars: all done*
+- [ ] ^8xb4sq Standard Issue Weapons 50 of 66 · *robbery weapons: all done*
+- [ ] ^mipnv5 Animals Studied 100 of 255 · *you: 60*
 
 ### Activities
 
