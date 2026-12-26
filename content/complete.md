@@ -28,89 +28,91 @@ One section per county with everything you can tick off there: cards, Jason’s 
 
 ::: 📍 Mariana County (the Keys and Grassrivers): 75 cards, 4 Jason styles, 2 tattoos, 7 watches, 9 magazines, 29 WAiNK spots, 37 flamingo spots, 25 dives, 5 challenges
 
+⌚ A watch box on an item’s row means a luxury watch is in the same room or building. It’s the same box as in the watches table.
+
 Every list here is sorted by area (Key Lento, Southwind, Mile Zero Air Station, Abismo Key, Maroon Key, Corsair Key…), so everything in one place sits together. “Unclear” means the directions don’t name the area.
 
 #### Cards (75)
 
 **Sets you finish here** (if you go in the order of these sections): none yet. Each card’s set is in its set chart on card day.
 
-| Got | Area | Map # | Card | Where |
-| --- | --- | --- | --- | --- |
-| [ ] ^hl0ji8 | Key Lento | 297 | Thelma | Key Lento, Mariana County: climb the tall Badger tower beside the Badger warehouse in the middle of the island, northeast of Donnie's Trailer. In the control room at the top, the card is on the desk next to a TV showing No Signal. |
-| [ ] ^0bgkdt | Key Lento | 470 | Rightwing (Bronze) | Found in northern Key Lento at the 247 gas station on Sunbelt Hwy, east of the Rusty Anchor, the one with a giant slushy cup over the pumps. Climb the ladder at the side to reach the roof, jump over to the cup and grab the card from the wooden boards underneath it. |
-| [ ] ^xepu0i | Key Lento | 140 | Remy Herbert (Bright Orange) | Key Lento, on Surfside Dr behind the Crastenburg resort, west of its poolside bar. Inside the small fenced basketball court, check the ground in the corner by the chain-link fence next to a white backpack. |
-| [ ] ^jqond6 | Key Lento | 173 | Dartanyon Pearson | Key Lento, Mariana County: on the fireplace of the break-in house in north-central Key Lento, the same house that holds Trigger Happy (Issue 99) . |
-| [ ] ^22av5f | Key Lento | 209 | Marquise Bernard | Found in Key Lento on the dock by Kenton's Island Dreams Boat Charters on Dolphin Dr. The card is on top of the barrel just left of the shop entrance. |
-| [ ] ^r0wf3n | Key Lento | 243 | Lionel Taber | Key Lento, Mariana County: the party house on Dolphin Dr, up the outside stairs. The card sits on the toilet in the bathroom to the left of the entrance. |
-| [ ] ^n0vpbo | Key Lento | 375 | Death of Swallow (Blue) | Key Lento, crime scene house in the southeast, on the kitchen floor under a bookshelf. The Blue version is separate from the Maroon and Purple Death of Swallow cards, and every one counts toward The Legends of Ratface, a set of 36 cards. |
-| [ ] ^n1lb77 | Key Lento | 403 | Wokester (Blue) | Key Lento, outside The Wonder Whale clothing shop in the south. The card sits at the end of the bench on the northeast corner of the shop. |
-| [ ] ^fji0hw | Key Lento | 276 | Drake (Silver) ❓ | Mariana County: beside a tent on the small island east of the Key Lento Pay 'n' Spray. Take a boat across and walk to the north end of the beach, where the card lies on the ground near a deck chair and a magazine. The Silver version sells for $300. |
-| [ ] ^fg19rx | Key Lento | 8 | Jude Flores | Key Lento, Bugners Getaways, on the first-floor patio outside Apartment 13. You can walk straight up to the patio. |
-| [ ] ^dfhct9 | Key Lento | 67 | George Macklerath (Silver) | Yellow waterfront house on Surfside Dr, Key Lento, at the kitchen fridge (reported on its side). Walking in triggers a crime report, so grab it and get out fast. Pawn value is about $500. |
-| [ ] ^ty3npy | Key Lento | 46 | Carl Kasey | Key Lento, Mariana County: in Key Lento Public Park by the basketball court on Surfside Dr. The card is on the ground among some bags under the bench next to the court, close to a picnic table. |
-| [ ] ^hojbmq | Southwind | 230 | Maximus Goldbart (Silver) | Southwind, the stilted house at the waterside end of Cangrejo St. Go underneath it beside the built-in shed; the card lies by the TV in the furnished space under the house. |
-| [ ] ^rf1xh5 | Abismo Key | 2 | Angel Cienfuegos (Pink) ❓ | Abismo Key, on the wooden decking behind the beach houses by the southern beachfront restroom. The card sits on a fence post at the back of the deck. |
-| [ ] ^ywkuhw | Maroon Key | 454 | Femi-Nemesis (Bronze) | Found at the entrance to Maroon Key on Aerostat Rd, Kelly County. Climb the small rusted lookout tower; the card is on or beside the blue plastic chair next to the railing. |
-| [ ] ^sdj4s3 | Corsair Key | 408 | Captain Kreuks (Maroon) | Found on the central coast of Corsair Key, Mariana County, between the boat launch and Ocean Sound Rd. Enter the beachfront women's restroom and check the top of the soap dispenser. |
-| [ ] ^jvshb1 | Corsair Key | 65 | George Macklerath (Bronze) | Corsair Key: a house built out over the water on the docks in the northeastern bay. Climb to its upper patio and look between the two lawn chairs. |
-| [ ] ^2x1j7g | Riquezas Keys | 149 | Noah Marcus (Gold) | Mariana County, Riquezas Keys: in the northern watchtower on the large southwestern island. Climb to the upper platform of the metal tower and look next to the blue plastic chair. |
-| [ ] ^i2gba8 | Riquezas Keys | 280 | Beverly (Gold) | Mariana County, Riquezas Keys: on the sand beside a single deck chair on the large southwestern island, the one with the radome scan. The Gold version is separate from the Bronze and Silver Beverly cards, and every one counts toward America's Next Top Hooker, a set of 24 cards. |
-| [ ] ^i3fbn0 | Shoeless Keys | 106 | Christian Delgado | Head to the Shoeless Keys recreation area by the docks and find the stack of green lockers. The card is lying flat on top of them, above eye level. |
-| [ ] ^mfpp71 | Sandbars | 282 | Angel (Bronze) | The Sandbars: on the pier of the northernmost island, resting on the ledge in front of the Blue Shell Oyster Farms kiosk. A meteorite sits under the same pier. |
-| [ ] ^tijx3z | Bobcat Key | 159 | B'ryan Barnett (Silver) | Perry's Famous Wide Burgers food truck by the beach parking lot on Loggerhead Rd, Bobcat Key. The card sits on the exterior window ledge, so there is no need to get inside. |
-| [ ] ^qx8prv | Bobcat Key | 393 | Silver Age Betrayal (Maroon) | Bobcat Key, the small seaside parking lot by Bobcat Bight on the north edge of the key, reached by a side road off Loggerhead Rd. The card is in the women's restroom there. |
-| [ ] ^zfv0lu | Watson Bay | 250 | Danny McLean | Watson Bay, the red house raised over a small outdoor workout area on the east side of the northern island. Duck underneath; the card lies by a magazine below the punching bag. |
-| [ ] ^jsx15x | Watson Bay | 253 | L.Heavy | Watson Bay, northwestern waterfront. Look under the crane that overhangs the water, on the ledge beside a ladder. |
-| [ ] ^ybplpl | Watson Bay | 299 | Chip | Mariana County, Watson Bay: in a bedroom of the house on the west side of the north end. A cocaine flamingo stands behind the house next door. |
-| [ ] ^4h1ruk | Watson Bay | 146 | Wenyen Deng | On Longship Dr in southwestern Watson Bay, step out onto the waterfront platform between the Yellow Jack Sports Bar and the small shed behind its ATM. The card sits on top of the electrical box in the corner and sells for only about $20. |
-| [ ] ^q0m0yu | Watson Bay | 108 | Christian Freeman (Navy Blue) | Watson Bay, behind a blue apartment on Longship Dr, on a ledge under the back wall. Card sets only become available after the Chapter 1 mission " Gone Fishing ". |
-| [ ] ^w4dj5l | Watson Bay | 113 | Garth Buxton | Watson Bay, Mariana County: under a chair on the porch of a red and white mobile home on the waterfront just off Seabell Ave. Standard card. |
-| [ ] ^j1nd1e | Watson Bay | 171 | Thien Trinh (Gold) | Watson Bay, Mariana County: find the Bitehouse restaurant on Longship Drive and climb the tower on its roof. The card rests on the glass ledge at the very top and fetches about $3,150 at a pawn shop, one of the priciest in the set. |
-| [ ] ^z8w22m | Watson Bay | 189 | Samuel Buono (Navy Blue) | Wooden house with a red banner and a garden gnome on Seabell Ave, Watson Bay. The card is on top of the outdoor patio bench beside the gnome. Pawn value is around $660. |
-| [ ] ^clh12o | Watson Bay | 198 | Jonah Clemmons (Silver) | Found in Watson Bay, Mariana County, at a small riverfront house on the northern island, southwest of the safehouse and south of the T-shaped dock. Check the table against the wall in the back bedroom. |
-| [ ] ^wa0cgj | Watson Bay | 211 | Nikkander Orlov (Silver) | Found on the eastern edge of Watson Bay at a green house off Seabell Ave. Walk under the covered overhang beside the house and check the second shelf from the bottom of the storage cabinet. |
-| [ ] ^zey9ug | Watson Bay | 245 | Granian Beach | Mariana County, at the north end of Watson Bay on Kingston Rd near the bridge leading out of town, just west of the Chip card house. Walk into the cluttered white house packed with hoarded junk and look on the bedroom floor. |
-| [ ] ^7szetu | Watson Bay | 385 | iFred (Maroon) | Watson Bay, white house in the north, on the windowsill of the backyard rabbit castle. You also need the Blue and Purple iFred cards to finish The Legends of Ratface, a set of 36 cards. |
-| [ ] ^c2kclx | Watson Bay | 404 | Wokester (Maroon) | Southern Watson Bay, inside Randy's Big Gas Mart . Break through the staff-only door at the back, follow the employee hallway and look in the open filing cabinet. |
-| [ ] ^ggfn8x | Watson Bay | 407 | Silver Age Betrayal (Purple) | Mariana County, Watson Bay: break into the garage of the rectangular house west of Top Fun Drones. The card sits on top of a chest freezer inside. |
-| [ ] ^rh5oyz | Watson Bay | 11 | Julian Cruz (Silver) | Watson Bay, on the balcony at the back of the commercial building on Sweetbay Rd. Climb the scaffolding stairs to reach the top-floor left apartment balcony. |
-| [ ] ^qpy7yy | Watson Bay | 14 | Mateo Caballero (Gold) ❓ | Watson Bay water tower. Climb a long ladder followed by a shorter one to reach the eagle's nest at the top, where the card is. |
-| [ ] ^lzcoqm | Watson Bay | 22 | Elias Delgado (Silver) | Mariana County, Watson Bay: break into the detached garage along Beaumont Avenue, next to the JD's Fabrication warehouse across the river near Soaring Phoenix. The card lies on the workbench inside, and opening the garage sets off an alarm. It sells for about $1,200 at a pawn shop. |
-| [ ] ^9vwc7f | Watson Bay | 39 | Leroy Rook (Bronze) | Royal Bay Marina warehouse in Watson Bay, back office on the second floor. The card is locked in the safe there: the code is the last four digits of the marina company's phone number, or blow the safe with sticky bombs. Sells for around $4,800 at a pawn shop. |
-| [ ] ^8amt7w | Watson Bay | 47 | Nicky McVee (Silver) | Mariana County, Watson Bay: small blue house on Seabell Ave, south of the main road just outside downtown and southwest of Top Fun Drones. The card is on the side of the kitchen fridge. The door is alarmed, so breaking in sets off a crime alert. |
-| [ ] ^rbyaur | Capri | 93 | Oskar Wolff (Dusty Pink) | Capri, waterfront warehouse in the north, on the corkboard in the second-floor office. Collecting any 3 full sets unlocks the " Don't Touch My Deck " achievement or trophy. |
-| [ ] ^o766mw | Capri | 101 | Leon Correo (Gold) | Mariana County: Mansion on Ravella Dr in southeast Capri. Go up to the second floor and take the card off the marble TV stand. |
-| [ ] ^h3uzo0 | Capri | 477 | Vaccerine (Orange) | Behind the Elegance hair salon on South Cunningham Dr in central Capri. Climb onto the small roof of the yellow building right behind it; the card is in a corner. |
-| [ ] ^i234rj | Capri | 138 | Lev Volkov (Silver) | Peninsula northwest of Capri, large villa with a detached garage. The garage is set up as a home gym; the card is on the corner of the counter. |
-| [ ] ^37leqm | Capri | 148 | Remy Herbert (Navy Blue) | Northwestern Capri, tan villa on Clovis Way just west of Volcano Coffee Co. Enter the garage, which is set up as a home gym, and check on top of the counter. |
-| [ ] ^y37xxn | Capri | 105 | Blake Balls (Silver) | Capri, garage attached to a pink house on Clovis Way in the northwest of town. Look in the wall-mounted cabinet; the card is on the second shelf. |
-| [ ] ^ktjtpb | Capri | 115 | Lalo Velasco (Gold) | Lalo Velasco's Gold card is in Capri, in the villa on Ravella Dr, the first house east of the beach. Go into its garage and check the second shelf of the back storage area. |
-| [ ] ^xbv78b | Capri | 163 | Christian Yee (Silver) | Jackals football field off US-183 in Capri. Climb to the top tier of the eastern bleachers to find the card. |
-| [ ] ^yjfuxp | Capri | 196 | Franklin Turner (Gold) ❓ | Mariana County, Capri: upstairs in the mansion on Coconut Cove Ct at the start of the southeast finger, on top of the dresser beside the staircase. The High Bun and Mymy Clip hair magazine is in the same house. |
-| [ ] ^e0kcaw | Capri | 379 | Diddler (Maroon) | East of Capri, Mariana County, in the cornfield just north of the Nehrling River: take Terrapin Rd to the corn maze and climb its watchtower. The card sits on the tower wall at a corner of the railing. |
-| [ ] ^eqjcdg | Capri | 390 | Ratface (Maroon) | Found in Capri at the yellow villa on Coconut Cove Ct. Go into the backyard and look on the dog bed sitting on the roof of the dog house. |
-| [ ] ^5k92v3 | Capri | 275 | Kalisha (Gold) | Capri, the water tower in the southeast of the island. Climb the ladder all the way up; the card waits on the top platform. |
-| [ ] ^mflwd5 | Capri | 17 | Ulysses Whitlock (Bronze) | Capri, behind Nola and Oscar's Seafood on Beacon Cir. The card is in a small storage building squeezed between two others, on the side of the corkboard. |
-| [ ] ^4xji5w | Capri | 55 | Gouwan Marcus | Water tank beside the Capri City Jackals stadium in Capri. Climb to the top of the tank; the card is tucked under the safety railing along the top edge. |
-| [ ] ^pd1q7k | Capri | 35 | Dylan Ezequiel Mack Jr. (Silver) | Capri, house on Azalea St that is being fumigated, on the TV stand. Collecting any 3 full sets unlocks the " Don't Touch My Deck " achievement or trophy. |
-| [ ] ^zve9pv | Capri | 36 | Kyle Lewicki (Orange) | Capri, back corner between This Grace Boutique and the Antheia building. Take the stairs up behind the Hair by Clair salon; the card lies on a table wedged into the corner. |
-| [ ] ^yubjrm | Wild Hog Point | 255 | Shovel | Kelly County: Mobile home at the beachfront tip of Wild Hog Point, Port Gellhorn. Go inside; the card is on the side table between two chairs. |
-| [ ] ^iujwtm | Pelican Valley | 251 | J.D. Wild | One copy sits in Pelican Valley, Grassrivers, in a shack where the card rests in the jaws of an alligator head, northeast of the Manatee Motel Kingfishers spot. Another can be found in Grayson, in a yellow box on the back deck of a house north of the Pay 'n' Spray. |
-| [ ] ^rc3tsc | Pelican Valley | 50 | Anthony Ross (Green) | Drive into western Pelican Valley and look for a small swamp outpost with an outdoor toilet. The Green card is tucked into a magazine sitting beside that toilet. |
-| [ ] ^vtezh6 | Grassrivers | 449 | Diagnosis (Orange) | Climb all the way up to the upper roof of the Grassrivers Visitor Center. A large bird's nest sits in a corner of the roof with the Orange card tucked inside. |
-| [ ] ^311tcr | Grassrivers | 478 | Vaccerine (Pink) | In northwestern Grassrivers, drive US-82 to the Lost Mines Souvenirs store and walk around the back to a small shed. The Pink card is on the second shelf of the shelving unit inside. |
-| [ ] ^sblbrs | Grassrivers | 190 | Samuel Buono (Silver) | Grassrivers, Mariana County Sheriff's Office on US-82. Climb the radio tower outside the station to the top and check on top of the electrical box. |
-| [ ] ^5mv7ch | Grassrivers | 193 | Terrence Jackson (Navy Blue) | Train station on the border of Grassrivers and North Mariana County. The card lies on the ground between a bench and a red gym bag. |
-| [ ] ^y2eg2y | Grassrivers | 271 | Sapphire (Gold) | Grassrivers has a stone tower in its central west, and this card rests on a narrow ledge at the very top. The tower's ladder is broken and starts out of reach, so park a vehicle against the base and stand on its roof to grab it. |
-| [ ] ^kapkxr | Grassrivers | 274 | Boris (Gold) | North-east of Grassrivers, Mariana County: in the large abandoned dock area, find the small white building by the perimeter fence. The card is on the ledge at the top of the short steps by its entrance. |
-| [ ] ^zmiw9a | Big Pine | 260 | Angel (Silver) | Behind the Dome Depot buildings in Big Pine, Mariana County, find the small walled electrical enclosure close to the road. Step inside the enclosure and look under the chair for the Silver card. |
-| [ ] ^hixqyr | Gullet Marsh | 389 | Ratface (Blue) | Marshland Animal Park in northern Gullet Marsh, Mariana County: on the ledge behind the coin-operated feed dispenser near the Burmese Python enclosure. |
-| [ ] ^zab7lq | Breakwater Quarry | 248 | Cherry O'Glade | Breakwater Quarry in North Mariana County, at the southern corner along the rail tracks. The card is inside the derelict train car parked there, and is worth about $75. |
-| [ ] ^coyn14 | North Mariana County | 98 | Renata Vasquez (Teal) | North Mariana County, rundown shed on the Pigeon Plum Rd farm, in the corner by a folding chair. |
-| [ ] ^uvy2vk | North Mariana County | 112 | Duke King (Silver) | North Mariana County, Breakwater Quarry. Head to the center of the quarry, enter the modular office building and look on top of a filing cabinet. |
-| [ ] ^wj801m | North Mariana County | 383 | Disastrous Duo (Purple) | North Mariana County: turn off Terrapin Rd into the campground in the northwest, north of the Nehrling River. Walk round behind Building #2 and check the top of the rear balcony railing. |
-| [ ] ^20al72 | North Mariana County | 54 | Dominic Brizzolato (Silver) | North Mariana County, at the construction site by the Nehrling River. Go into the modular site building, walk the hallway to its far end and pick the card up from the desk there. |
-| [ ] ^u839a8 | US-82 | 161 | Christian Yee (Deep Red) | 247 store at Emory Ave and US-82 in Hamlet. The card is on the corner of the corkboard in the rear storage room, and going into the back triggers a crime alert. Worth about $125. |
+| Got | Area | Map # | Card | Where | ⌚ Watch here too |
+| --- | --- | --- | --- | --- | --- |
+| [ ] ^hl0ji8 | Key Lento | 297 | Thelma | Key Lento, Mariana County: climb the tall Badger tower beside the Badger warehouse in the middle of the island, northeast of Donnie's Trailer. In the control room at the top, the card is on the desk next to a TV showing No Signal. | – |
+| [ ] ^0bgkdt | Key Lento | 470 | Rightwing (Bronze) | Found in northern Key Lento at the 247 gas station on Sunbelt Hwy, east of the Rusty Anchor, the one with a giant slushy cup over the pumps. Climb the ladder at the side to reach the roof, jump over to the cup and grab the card from the wooden boards underneath it. | – |
+| [ ] ^xepu0i | Key Lento | 140 | Remy Herbert (Bright Orange) | Key Lento, on Surfside Dr behind the Crastenburg resort, west of its poolside bar. Inside the small fenced basketball court, check the ground in the corner by the chain-link fence next to a white backpack. | – |
+| [ ] ^jqond6 | Key Lento | 173 | Dartanyon Pearson | Key Lento, Mariana County: on the fireplace of the break-in house in north-central Key Lento, the same house that holds Trigger Happy (Issue 99) . | – |
+| [ ] ^22av5f | Key Lento | 209 | Marquise Bernard | Found in Key Lento on the dock by Kenton's Island Dreams Boat Charters on Dolphin Dr. The card is on top of the barrel just left of the shop entrance. | – |
+| [ ] ^r0wf3n | Key Lento | 243 | Lionel Taber | Key Lento, Mariana County: the party house on Dolphin Dr, up the outside stairs. The card sits on the toilet in the bathroom to the left of the entrance. | [ ] ^wd737o Novak Laurent Alcazar |
+| [ ] ^n0vpbo | Key Lento | 375 | Death of Swallow (Blue) | Key Lento, crime scene house in the southeast, on the kitchen floor under a bookshelf. The Blue version is separate from the Maroon and Purple Death of Swallow cards, and every one counts toward The Legends of Ratface, a set of 36 cards. | – |
+| [ ] ^n1lb77 | Key Lento | 403 | Wokester (Blue) | Key Lento, outside The Wonder Whale clothing shop in the south. The card sits at the end of the bench on the northeast corner of the shop. | – |
+| [ ] ^fji0hw | Key Lento | 276 | Drake (Silver) ❓ | Mariana County: beside a tent on the small island east of the Key Lento Pay 'n' Spray. Take a boat across and walk to the north end of the beach, where the card lies on the ground near a deck chair and a magazine. The Silver version sells for $300. | – |
+| [ ] ^fg19rx | Key Lento | 8 | Jude Flores | Key Lento, Bugners Getaways, on the first-floor patio outside Apartment 13. You can walk straight up to the patio. | – |
+| [ ] ^dfhct9 | Key Lento | 67 | George Macklerath (Silver) | Yellow waterfront house on Surfside Dr, Key Lento, at the kitchen fridge (reported on its side). Walking in triggers a crime report, so grab it and get out fast. Pawn value is about $500. | – |
+| [ ] ^ty3npy | Key Lento | 46 | Carl Kasey | Key Lento, Mariana County: in Key Lento Public Park by the basketball court on Surfside Dr. The card is on the ground among some bags under the bench next to the court, close to a picnic table. | – |
+| [ ] ^hojbmq | Southwind | 230 | Maximus Goldbart (Silver) | Southwind, the stilted house at the waterside end of Cangrejo St. Go underneath it beside the built-in shed; the card lies by the TV in the furnished space under the house. | – |
+| [ ] ^rf1xh5 | Abismo Key | 2 | Angel Cienfuegos (Pink) ❓ | Abismo Key, on the wooden decking behind the beach houses by the southern beachfront restroom. The card sits on a fence post at the back of the deck. | – |
+| [ ] ^ywkuhw | Maroon Key | 454 | Femi-Nemesis (Bronze) | Found at the entrance to Maroon Key on Aerostat Rd, Kelly County. Climb the small rusted lookout tower; the card is on or beside the blue plastic chair next to the railing. | – |
+| [ ] ^sdj4s3 | Corsair Key | 408 | Captain Kreuks (Maroon) | Found on the central coast of Corsair Key, Mariana County, between the boat launch and Ocean Sound Rd. Enter the beachfront women's restroom and check the top of the soap dispenser. | – |
+| [ ] ^jvshb1 | Corsair Key | 65 | George Macklerath (Bronze) | Corsair Key: a house built out over the water on the docks in the northeastern bay. Climb to its upper patio and look between the two lawn chairs. | – |
+| [ ] ^2x1j7g | Riquezas Keys | 149 | Noah Marcus (Gold) | Mariana County, Riquezas Keys: in the northern watchtower on the large southwestern island. Climb to the upper platform of the metal tower and look next to the blue plastic chair. | – |
+| [ ] ^i2gba8 | Riquezas Keys | 280 | Beverly (Gold) | Mariana County, Riquezas Keys: on the sand beside a single deck chair on the large southwestern island, the one with the radome scan. The Gold version is separate from the Bronze and Silver Beverly cards, and every one counts toward America's Next Top Hooker, a set of 24 cards. | – |
+| [ ] ^i3fbn0 | Shoeless Keys | 106 | Christian Delgado | Head to the Shoeless Keys recreation area by the docks and find the stack of green lockers. The card is lying flat on top of them, above eye level. | – |
+| [ ] ^mfpp71 | Sandbars | 282 | Angel (Bronze) | The Sandbars: on the pier of the northernmost island, resting on the ledge in front of the Blue Shell Oyster Farms kiosk. A meteorite sits under the same pier. | – |
+| [ ] ^tijx3z | Bobcat Key | 159 | B'ryan Barnett (Silver) | Perry's Famous Wide Burgers food truck by the beach parking lot on Loggerhead Rd, Bobcat Key. The card sits on the exterior window ledge, so there is no need to get inside. | – |
+| [ ] ^qx8prv | Bobcat Key | 393 | Silver Age Betrayal (Maroon) | Bobcat Key, the small seaside parking lot by Bobcat Bight on the north edge of the key, reached by a side road off Loggerhead Rd. The card is in the women's restroom there. | – |
+| [ ] ^zfv0lu | Watson Bay | 250 | Danny McLean | Watson Bay, the red house raised over a small outdoor workout area on the east side of the northern island. Duck underneath; the card lies by a magazine below the punching bag. | – |
+| [ ] ^jsx15x | Watson Bay | 253 | L.Heavy | Watson Bay, northwestern waterfront. Look under the crane that overhangs the water, on the ledge beside a ladder. | – |
+| [ ] ^ybplpl | Watson Bay | 299 | Chip | Mariana County, Watson Bay: in a bedroom of the house on the west side of the north end. A cocaine flamingo stands behind the house next door. | – |
+| [ ] ^4h1ruk | Watson Bay | 146 | Wenyen Deng | On Longship Dr in southwestern Watson Bay, step out onto the waterfront platform between the Yellow Jack Sports Bar and the small shed behind its ATM. The card sits on top of the electrical box in the corner and sells for only about $20. | – |
+| [ ] ^q0m0yu | Watson Bay | 108 | Christian Freeman (Navy Blue) | Watson Bay, behind a blue apartment on Longship Dr, on a ledge under the back wall. Card sets only become available after the Chapter 1 mission " Gone Fishing ". | – |
+| [ ] ^w4dj5l | Watson Bay | 113 | Garth Buxton | Watson Bay, Mariana County: under a chair on the porch of a red and white mobile home on the waterfront just off Seabell Ave. Standard card. | – |
+| [ ] ^j1nd1e | Watson Bay | 171 | Thien Trinh (Gold) | Watson Bay, Mariana County: find the Bitehouse restaurant on Longship Drive and climb the tower on its roof. The card rests on the glass ledge at the very top and fetches about $3,150 at a pawn shop, one of the priciest in the set. | – |
+| [ ] ^z8w22m | Watson Bay | 189 | Samuel Buono (Navy Blue) | Wooden house with a red banner and a garden gnome on Seabell Ave, Watson Bay. The card is on top of the outdoor patio bench beside the gnome. Pawn value is around $660. | – |
+| [ ] ^clh12o | Watson Bay | 198 | Jonah Clemmons (Silver) | Found in Watson Bay, Mariana County, at a small riverfront house on the northern island, southwest of the safehouse and south of the T-shaped dock. Check the table against the wall in the back bedroom. | – |
+| [ ] ^wa0cgj | Watson Bay | 211 | Nikkander Orlov (Silver) | Found on the eastern edge of Watson Bay at a green house off Seabell Ave. Walk under the covered overhang beside the house and check the second shelf from the bottom of the storage cabinet. | – |
+| [ ] ^zey9ug | Watson Bay | 245 | Granian Beach | Mariana County, at the north end of Watson Bay on Kingston Rd near the bridge leading out of town, just west of the Chip card house. Walk into the cluttered white house packed with hoarded junk and look on the bedroom floor. | – |
+| [ ] ^7szetu | Watson Bay | 385 | iFred (Maroon) | Watson Bay, white house in the north, on the windowsill of the backyard rabbit castle. You also need the Blue and Purple iFred cards to finish The Legends of Ratface, a set of 36 cards. | – |
+| [ ] ^c2kclx | Watson Bay | 404 | Wokester (Maroon) | Southern Watson Bay, inside Randy's Big Gas Mart . Break through the staff-only door at the back, follow the employee hallway and look in the open filing cabinet. | – |
+| [ ] ^ggfn8x | Watson Bay | 407 | Silver Age Betrayal (Purple) | Mariana County, Watson Bay: break into the garage of the rectangular house west of Top Fun Drones. The card sits on top of a chest freezer inside. | – |
+| [ ] ^rh5oyz | Watson Bay | 11 | Julian Cruz (Silver) | Watson Bay, on the balcony at the back of the commercial building on Sweetbay Rd. Climb the scaffolding stairs to reach the top-floor left apartment balcony. | – |
+| [ ] ^qpy7yy | Watson Bay | 14 | Mateo Caballero (Gold) ❓ | Watson Bay water tower. Climb a long ladder followed by a shorter one to reach the eagle's nest at the top, where the card is. | – |
+| [ ] ^lzcoqm | Watson Bay | 22 | Elias Delgado (Silver) | Mariana County, Watson Bay: break into the detached garage along Beaumont Avenue, next to the JD's Fabrication warehouse across the river near Soaring Phoenix. The card lies on the workbench inside, and opening the garage sets off an alarm. It sells for about $1,200 at a pawn shop. | – |
+| [ ] ^9vwc7f | Watson Bay | 39 | Leroy Rook (Bronze) | Royal Bay Marina warehouse in Watson Bay, back office on the second floor. The card is locked in the safe there: the code is the last four digits of the marina company's phone number, or blow the safe with sticky bombs. Sells for around $4,800 at a pawn shop. | – |
+| [ ] ^8amt7w | Watson Bay | 47 | Nicky McVee (Silver) | Mariana County, Watson Bay: small blue house on Seabell Ave, south of the main road just outside downtown and southwest of Top Fun Drones. The card is on the side of the kitchen fridge. The door is alarmed, so breaking in sets off a crime alert. | – |
+| [ ] ^rbyaur | Capri | 93 | Oskar Wolff (Dusty Pink) | Capri, waterfront warehouse in the north, on the corkboard in the second-floor office. Collecting any 3 full sets unlocks the " Don't Touch My Deck " achievement or trophy. | – |
+| [ ] ^o766mw | Capri | 101 | Leon Correo (Gold) | Mariana County: Mansion on Ravella Dr in southeast Capri. Go up to the second floor and take the card off the marble TV stand. | – |
+| [ ] ^h3uzo0 | Capri | 477 | Vaccerine (Orange) | Behind the Elegance hair salon on South Cunningham Dr in central Capri. Climb onto the small roof of the yellow building right behind it; the card is in a corner. | – |
+| [ ] ^i234rj | Capri | 138 | Lev Volkov (Silver) | Peninsula northwest of Capri, large villa with a detached garage. The garage is set up as a home gym; the card is on the corner of the counter. | – |
+| [ ] ^37leqm | Capri | 148 | Remy Herbert (Navy Blue) | Northwestern Capri, tan villa on Clovis Way just west of Volcano Coffee Co. Enter the garage, which is set up as a home gym, and check on top of the counter. | – |
+| [ ] ^y37xxn | Capri | 105 | Blake Balls (Silver) | Capri, garage attached to a pink house on Clovis Way in the northwest of town. Look in the wall-mounted cabinet; the card is on the second shelf. | – |
+| [ ] ^ktjtpb | Capri | 115 | Lalo Velasco (Gold) | Lalo Velasco's Gold card is in Capri, in the villa on Ravella Dr, the first house east of the beach. Go into its garage and check the second shelf of the back storage area. | – |
+| [ ] ^xbv78b | Capri | 163 | Christian Yee (Silver) | Jackals football field off US-183 in Capri. Climb to the top tier of the eastern bleachers to find the card. | – |
+| [ ] ^yjfuxp | Capri | 196 | Franklin Turner (Gold) ❓ | Mariana County, Capri: upstairs in the mansion on Coconut Cove Ct at the start of the southeast finger, on top of the dresser beside the staircase. The High Bun and Mymy Clip hair magazine is in the same house. | – |
+| [ ] ^e0kcaw | Capri | 379 | Diddler (Maroon) | East of Capri, Mariana County, in the cornfield just north of the Nehrling River: take Terrapin Rd to the corn maze and climb its watchtower. The card sits on the tower wall at a corner of the railing. | – |
+| [ ] ^eqjcdg | Capri | 390 | Ratface (Maroon) | Found in Capri at the yellow villa on Coconut Cove Ct. Go into the backyard and look on the dog bed sitting on the roof of the dog house. | – |
+| [ ] ^5k92v3 | Capri | 275 | Kalisha (Gold) | Capri, the water tower in the southeast of the island. Climb the ladder all the way up; the card waits on the top platform. | – |
+| [ ] ^mflwd5 | Capri | 17 | Ulysses Whitlock (Bronze) | Capri, behind Nola and Oscar's Seafood on Beacon Cir. The card is in a small storage building squeezed between two others, on the side of the corkboard. | – |
+| [ ] ^4xji5w | Capri | 55 | Gouwan Marcus | Water tank beside the Capri City Jackals stadium in Capri. Climb to the top of the tank; the card is tucked under the safety railing along the top edge. | – |
+| [ ] ^pd1q7k | Capri | 35 | Dylan Ezequiel Mack Jr. (Silver) | Capri, house on Azalea St that is being fumigated, on the TV stand. Collecting any 3 full sets unlocks the " Don't Touch My Deck " achievement or trophy. | – |
+| [ ] ^zve9pv | Capri | 36 | Kyle Lewicki (Orange) | Capri, back corner between This Grace Boutique and the Antheia building. Take the stairs up behind the Hair by Clair salon; the card lies on a table wedged into the corner. | – |
+| [ ] ^yubjrm | Wild Hog Point | 255 | Shovel | Kelly County: Mobile home at the beachfront tip of Wild Hog Point, Port Gellhorn. Go inside; the card is on the side table between two chairs. | – |
+| [ ] ^iujwtm | Pelican Valley | 251 | J.D. Wild | One copy sits in Pelican Valley, Grassrivers, in a shack where the card rests in the jaws of an alligator head, northeast of the Manatee Motel Kingfishers spot. Another can be found in Grayson, in a yellow box on the back deck of a house north of the Pay 'n' Spray. | – |
+| [ ] ^rc3tsc | Pelican Valley | 50 | Anthony Ross (Green) | Drive into western Pelican Valley and look for a small swamp outpost with an outdoor toilet. The Green card is tucked into a magazine sitting beside that toilet. | – |
+| [ ] ^vtezh6 | Grassrivers | 449 | Diagnosis (Orange) | Climb all the way up to the upper roof of the Grassrivers Visitor Center. A large bird's nest sits in a corner of the roof with the Orange card tucked inside. | – |
+| [ ] ^311tcr | Grassrivers | 478 | Vaccerine (Pink) | In northwestern Grassrivers, drive US-82 to the Lost Mines Souvenirs store and walk around the back to a small shed. The Pink card is on the second shelf of the shelving unit inside. | – |
+| [ ] ^sblbrs | Grassrivers | 190 | Samuel Buono (Silver) | Grassrivers, Mariana County Sheriff's Office on US-82. Climb the radio tower outside the station to the top and check on top of the electrical box. | – |
+| [ ] ^5mv7ch | Grassrivers | 193 | Terrence Jackson (Navy Blue) | Train station on the border of Grassrivers and North Mariana County. The card lies on the ground between a bench and a red gym bag. | – |
+| [ ] ^y2eg2y | Grassrivers | 271 | Sapphire (Gold) | Grassrivers has a stone tower in its central west, and this card rests on a narrow ledge at the very top. The tower's ladder is broken and starts out of reach, so park a vehicle against the base and stand on its roof to grab it. | – |
+| [ ] ^kapkxr | Grassrivers | 274 | Boris (Gold) | North-east of Grassrivers, Mariana County: in the large abandoned dock area, find the small white building by the perimeter fence. The card is on the ledge at the top of the short steps by its entrance. | – |
+| [ ] ^zmiw9a | Big Pine | 260 | Angel (Silver) | Behind the Dome Depot buildings in Big Pine, Mariana County, find the small walled electrical enclosure close to the road. Step inside the enclosure and look under the chair for the Silver card. | – |
+| [ ] ^hixqyr | Gullet Marsh | 389 | Ratface (Blue) | Marshland Animal Park in northern Gullet Marsh, Mariana County: on the ledge behind the coin-operated feed dispenser near the Burmese Python enclosure. | – |
+| [ ] ^zab7lq | Breakwater Quarry | 248 | Cherry O'Glade | Breakwater Quarry in North Mariana County, at the southern corner along the rail tracks. The card is inside the derelict train car parked there, and is worth about $75. | – |
+| [ ] ^coyn14 | North Mariana County | 98 | Renata Vasquez (Teal) | North Mariana County, rundown shed on the Pigeon Plum Rd farm, in the corner by a folding chair. | – |
+| [ ] ^uvy2vk | North Mariana County | 112 | Duke King (Silver) | North Mariana County, Breakwater Quarry. Head to the center of the quarry, enter the modular office building and look on top of a filing cabinet. | – |
+| [ ] ^wj801m | North Mariana County | 383 | Disastrous Duo (Purple) | North Mariana County: turn off Terrapin Rd into the campground in the northwest, north of the Nehrling River. Walk round behind Building #2 and check the top of the rear balcony railing. | – |
+| [ ] ^20al72 | North Mariana County | 54 | Dominic Brizzolato (Silver) | North Mariana County, at the construction site by the Nehrling River. Go into the modular site building, walk the hallway to its far end and pick the card up from the desk there. | – |
+| [ ] ^u839a8 | US-82 | 161 | Christian Yee (Deep Red) | 247 store at Emory Ave and US-82 in Hamlet. The card is on the corner of the corkboard in the rear storage room, and going into the back triggers a crime alert. Worth about $125. | – |
 
 #### Jason’s magazine styles (play as Jason)
 
@@ -142,17 +144,17 @@ Every list here is sorted by area (Key Lento, Southwind, Mile Zero Air Station, 
 
 #### Magazines, books and comics
 
-| Got | Area | Item | Where |
-| --- | --- | --- | --- |
-| [ ] ^ugvc0w | Key Lento | RX Men | On the magazine stand in the 247 convenience store on Key Lento. It is not tied to Jason's house, so it can still be read after Chapter 1 if you missed it early on. |
-| [ ] ^ejxlp3 | Key Lento | Trigger Happy (Issue 99) | Lies on a corner of the dining table in a waterfront beach house on Sunset Dr, Key Lento, near the Christmas House ; climb the outside stairs to get in, and grab the Dartanyon Pearson card from the fireplace… |
-| [ ] ^zgf1az | Key Lento | Pêche (Issue 69) | Location: Southeast Party House, Key Lento. Inside the party house in the southeast corner of Key Lento… |
-| [ ] ^w0qewx | Key Lento | Killer Prom Book Swap | Book swap in northeastern Key Lento, Mariana County. Look for the turtle-shaped little library by the road on Dolphin Dr, in front of a blue house two doors down from the home with swordfish decorations. |
-| [ ] ^ljrax8 | Southwind | Orca A Whole Different Animal | Chicky’s Tiki Bar, south of Southwind |
-| [ ] ^saoffp | Southwind | Remote Strike | Dock building northeast of Chicky’s Tiki Bar |
-| [ ] ^wdrg4n | Watson Bay | The Wizard's Ruin: Loud Clap of the Night Book Swap | Book swap in Watson Bay, Mariana County. The book box stands outside a white house with a flag and a sign in front, at the corner of Beaumont Ave and Longship Dr, with the book left in the box out front. |
-| [ ] ^nslyzb | Capri | Two Pricks in the Bush | Capri house on the northwest road |
-| [ ] ^y73s8c | Capri | Badlands Revenge: Ride Like Hell Book Swap | Book swap in downtown Capri, Mariana County. The casket-shaped bookcase is in front of the Halloween House at the corner of Fortuna St and Viola St. |
+| Got | Area | Item | Where | ⌚ Watch here too |
+| --- | --- | --- | --- | --- |
+| [ ] ^ugvc0w | Key Lento | RX Men | On the magazine stand in the 247 convenience store on Key Lento. It is not tied to Jason's house, so it can still be read after Chapter 1 if you missed it early on. | – |
+| [ ] ^ejxlp3 | Key Lento | Trigger Happy (Issue 99) | Lies on a corner of the dining table in a waterfront beach house on Sunset Dr, Key Lento, near the Christmas House ; climb the outside stairs to get in, and grab the Dartanyon Pearson card from the fireplace… | – |
+| [ ] ^zgf1az | Key Lento | Pêche (Issue 69) | Location: Southeast Party House, Key Lento. Inside the party house in the southeast corner of Key Lento… | [ ] ^wd737o Novak Laurent Alcazar |
+| [ ] ^w0qewx | Key Lento | Killer Prom Book Swap | Book swap in northeastern Key Lento, Mariana County. Look for the turtle-shaped little library by the road on Dolphin Dr, in front of a blue house two doors down from the home with swordfish decorations. | – |
+| [ ] ^ljrax8 | Southwind | Orca A Whole Different Animal | Chicky’s Tiki Bar, south of Southwind | – |
+| [ ] ^saoffp | Southwind | Remote Strike | Dock building northeast of Chicky’s Tiki Bar | – |
+| [ ] ^wdrg4n | Watson Bay | The Wizard's Ruin: Loud Clap of the Night Book Swap | Book swap in Watson Bay, Mariana County. The book box stands outside a white house with a flag and a sign in front, at the corner of Beaumont Ave and Longship Dr, with the book left in the box out front. | – |
+| [ ] ^nslyzb | Capri | Two Pricks in the Bush | Capri house on the northwest road | – |
+| [ ] ^y73s8c | Capri | Badlands Revenge: Ride Like Hell Book Swap | Book swap in downtown Capri, Mariana County. The casket-shaped bookcase is in front of the Halloween House at the corner of Fortuna St and Viola St. | – |
 
 #### WAiNK spots (29)
 
@@ -276,6 +278,8 @@ Not Kenton’s wrecks (you have those). Dive close to each one and it counts.
 
 ::: 📍 Port Gellhorn (Kelly County): 28 cards, 1 Jason style, 5 tattoos, 5 magazines, 14 WAiNK spots, 15 flamingo spots, 7 challenges
 
+⌚ A watch box on an item’s row means a luxury watch is in the same room or building. It’s the same box as in the watches table.
+
 Every list here is sorted by area (Port Gellhorn, Draper Island, Gellhorn, Manifest Canyon, Frogswater, Buckskin Swamp…), so everything in one place sits together. “Unclear” means the directions don’t name the area.
 
 #### Cards (28)
@@ -394,6 +398,8 @@ White-beaked lawn flamingos; shoot one and the notification says if it counted.
 
 ::: 📍 Ambrosia (Kelly County): 16 cards, 1 tattoo, 1 watch, 1 magazine, 3 WAiNK spots, 6 flamingo spots
 
+⌚ A watch box on an item’s row means a luxury watch is in the same room or building. It’s the same box as in the watches table.
+
 Every list here is sorted by area (Port Gellhorn, Draper Island, Gellhorn, Manifest Canyon, Frogswater, Buckskin Swamp…), so everything in one place sits together. “Unclear” means the directions don’t name the area.
 
 #### Cards (16)
@@ -462,185 +468,187 @@ White-beaked lawn flamingos; shoot one and the notification says if it counted.
 
 ::: 📍 Vice City (Vice-Dale County): 171 cards, 8 Jason styles, 3 tattoos, 16 watches, 15 magazines, 38 WAiNK spots, 37 flamingo spots, 1 dive, 6 challenges
 
+⌚ A watch box on an item’s row means a luxury watch is in the same room or building. It’s the same box as in the watches table.
+
 Every list here is sorted by area (Downtown, Little Cuba, La Perle, Stockyard, Rockridge, Balsero…), so everything in one place sits together. “Unclear” means the directions don’t name the area.
 
 #### Cards (171)
 
 **Sets you finish here** (if you go in the order of these sections): none yet. Each card’s set is in its set chart on card day.
 
-| Got | Area | Map # | Card | Where |
-| --- | --- | --- | --- | --- |
-| [ ] ^szf37y | Downtown | 73 | Anne Florence (Dusty Pink) | Downtown, Shoreline Market on the east side, sitting on top of the water taxi kiosk. Walk out to the kiosk at the market's waterfront edge and look on its roof. |
-| [ ] ^krvm8x | Downtown | 75 | Anne Florence (Teal) | Downtown, Zenith Gym on the south side. Go inside, enter the women's locker room and check the corner of a bench. |
-| [ ] ^mcagvc | Downtown | 86 | Emma Croydon (Gold) | Downtown, on the roof of the Badger building along NW 6th St in the north of the district. Walk under the giant white sphere up top and check the base of the roof access door. |
-| [ ] ^w2spxi | Downtown | 289 | Crystal | Under a chair on a stone balcony in Downtown Vice City. Reach it from the alleys that branch off East Royale St. |
-| [ ] ^yepc0i | Downtown | 465 | MR.I (Orange) | Downtown, the Snakepit at NE 1st Ave and NE 6th St in the north of the district. Climb onto the roof and check the ledge behind a chair. |
-| [ ] ^l7e4xu | Downtown | 107 | Christian Freeman (Deep Red) | Downtown, Vice Civic Center train station on the west side. Walk along the station's southern side and check the edge of a bench. |
-| [ ] ^vxm2j3 | Downtown | 126 | Juan Carlos Garcia | Downtown Vice City: on the ground beside the bench at the North Vice Avenue bus stop. |
-| [ ] ^490udy | Downtown | 384 | iFred (Blue) | Downtown, docks on the east side, along the roofline of the maintenance building. The Blue version is separate from the Maroon and Purple iFred cards, and every one counts toward The Legends of Ratface, a set of 36 cards. |
-| [ ] ^8tlsgi | Downtown | 29 | Beck R. Heffer (Teal) | Downtown, Courthouse train station, at the end of the bench on the western platform. This is the Teal version of Beck R. Heffer, and the same set also lists the Orange and Silver versions. |
-| [ ] ^3n9t2t | Downtown | 32 | Christoph Schulz | Eris store inside Sahara Arena , Downtown. Head through to the staff room behind the fitting counter; the card is on the middle shelf of the storage cabinet. |
-| [ ] ^8g9ru7 | Downtown | 33 | Dylan Ezequiel Mack Jr. (Bronze) | Northeastern Downtown, at Sahara Arena . Walk to the middle of the plaza where the giant basketball hoop sculpture stands and grab the card from its base. |
-| [ ] ^pbh988 | Downtown | 44 | Otis Adams (Silver) | Downtown, CBA Independent construction site at the corner of NE 1st St and SW 1st St on the west side. Walk through to the back storage room and open locker 13. |
-| [ ] ^yqjpls | Little Cuba | 84 | Ellie Burke (Teal) | Little Cuba, red apartment on NW 4th Ave, on the side of the kitchen fridge. |
-| [ ] ^0236c1 | Little Cuba | 292 | Kandi | Second floor above Farmacia Tu Salud at Northbrook Dr and NW 4th Ave in Little Cuba. Go into the bathroom of the first apartment and check the toilet. |
-| [ ] ^pe3m5e | Little Cuba | 135 | Lamont Berry | Little Cuba, blue-and-white house on Northbrook Dr, on the side of the fridge. |
-| [ ] ^vfb601 | Little Cuba | 200 | Chibuike Bello (Silver) | Payday Loans store on NW 4th Ave, Little Cuba. Climb the ladder to the roof; the card is on the roofline edge right beside it. |
-| [ ] ^jurkmr | Little Cuba | 204 | Jackson Belton | Walk up NW 3rd Ave in Little Cuba to the white brick house and climb to its second-floor balcony. The card rests on top of the metal balcony railing. |
-| [ ] ^fpm5zq | Little Cuba | 206 | Jakob Markic (Silver) | Found in Little Cuba at the red-and-white apartment complex on Northbrook Dr. Look under the central staircase, where the card rests on a dirty washing machine. |
-| [ ] ^dni56s | Little Cuba | 10 | Julian Cruz (Gold) | Little Cuba, inside the Spire Theater. Go to the small back office on the north side of the long hallway, directly south of Yasmani's shop, and look at the corkboard corner. |
-| [ ] ^u80qre | Little Cuba | 21 | Charlie Spears | Little Cuba, Vice City: in the kitchen of the blue house, stuck to the front of the fridge. |
-| [ ] ^zypoc0 | La Perle | 81 | Badge (Teal) | La Perle, white house on NW 10th Ave. Step inside, go to the bedroom and look on the top shelf of the bookshelf. |
-| [ ] ^r6xixk | La Perle | 294 | Lucky | Inside the mobile home on the corner of Caldonia Blvd and NW 9th Ave in La Perle, on the bedroom dresser. |
-| [ ] ^07nf7g | La Perle | 295 | Daisy | In the employee kitchenette at the back of the Xero gas station in northern La Perle, on the side of the corkboard mounted on the wall. |
-| [ ] ^uayp89 | La Perle | 451 | Dr. Placebo (Light Blue) | Found in La Perle at the La Perle Coin Laundry, the building southwest of the La Perle Pay 'n' Spray. Head through the big ground-floor room to the rear storage area; the card sits on the second shelf up from the bottom of the rack. |
-| [ ] ^t53iam | La Perle | 455 | Femi-Nemesis (Gold) | La Perle, the strip of shops on NW 11th St in the south of the district. Climb onto the roof and check the top of a metal vent. |
-| [ ] ^kz9n5h | La Perle | 467 | Ratface (Bronze) | Found in La Perle inside the Jeff's Discount Center warehouse, directly west of the La Perle Pay 'n' Spray. The card lies on the blue couch pushed against the south wall. |
-| [ ] ^0tjmj7 | La Perle | 136 | Lev Volkov (Bronze) | La Perle, Imperial Plaza apartments on NW 9th Ave. Go to the third floor, enter the fourth apartment facing southeast and check the second-lowest shelf beside the TV. |
-| [ ] ^zcjdoc | La Perle | 151 | Alvin Orlowski | In La Perle, Vice City, find the yellow apartment off Mirimar Dr. It is a top-floor unit directly east of the Drip Drops clothing store. The card sits on the third shelf of the bookshelf inside. |
-| [ ] ^oumaao | La Perle | 217 | Terrance Ericks (Bronze) ❓ | Found in La Perle in the locked storage building behind Tropical Thrift, northwest of Aunt Zola's Soul Food. Get inside and check the shelf at the back. |
-| [ ] ^kpwdlq | La Perle | 373 | Captain Kreuks (Blue) | Top floor of the half-built construction building in La Perle, directly north of TWA Ponya Tattoo. Vagrants occupy the lower floors, so climb past them to the top level. The Purple Captain Kreuks cards also count toward The Legends of Ratface (36 cards). |
-| [ ] ^14ylh2 | La Perle | 374 | Captain Kreuks (Purple) | Southwestern La Perle on NW 11th Pl, at a blue-and-teal house. Walk around to the back of the house and pick the card up from the step in front of the rear door. |
-| [ ] ^emswl8 | La Perle | 405 | Wokester (Purple) | Ruth & Tamar's Market on Del Rio Blvd in La Perle. Walk through the shop to the storage room at the back and look under a shelf that sits on a wooden pallet. |
-| [ ] ^rfyfgh | La Perle | 15 | Mateo Caballero (Silver) ❓ | La Perle, in the green-and-white house directly north of Zenon's Pawn Shop (the Ammu-Nation). The card is on the windowsill of the bedroom. |
-| [ ] ^cxdqhn | La Perle | 49 | Ali Zeidan | La Perle, yellow house on NW 12th St. Break in through the front; the card hangs on the living room wall next to the calendar and a clock. |
-| [ ] ^v6qk6g | La Perle | 30 | Branko Roncevic | Southern La Perle on NW 9th Ave. Find the red house directly across the street from the bus stop; the card sits on top of the front porch railing. |
-| [ ] ^oo6s39 | Stockyard | 387 | Illuminaughty (Maroon) ❓ | Found in Stockyard on the mural building at NE 5th Ave and Coral Ave. Get onto the roof; the card is on the ledge next to a garden gnome. |
-| [ ] ^uihzqk | Stockyard | 265 | Chastity | Neon-lit garage full of robots northeast of the Stockyard Speedshop, Decor District. The card is on the table at the back of the garage. |
-| [ ] ^n5nf6s | Rockridge | 252 | Katie K | In Rockridge, get onto the roof of the Harper Simmons Legal Services building, the section directly above the front entrance. The card is in the corner of that rooftop ledge. |
-| [ ] ^djcid1 | Rockridge | 474 | Side Effect (Orange) | Rockridge, the Xero gas station on Northbrook Dr. Head through the rear employee area into the staff bathroom. |
-| [ ] ^f73p64 | Rockridge | 158 | B'ryan Barnett (Gold) | Rockridge, the billboard above the corner of NW 9th St and NW 5th St in the center of the district. Climb up to the catwalk around the sign and check its corner. |
-| [ ] ^y3g09z | Rockridge | 180 | Carlos Larios (Gold) | Found in eastern Rockridge on the yellow apartment complex on NW 9th St. Climb to the roof and check under the lawn chair. |
-| [ ] ^b4kpei | Rockridge | 213 | Oluwa Mohammed | Rockridge, yellow apartment complex on NW 5th St. Enter the middle ground-floor apartment, go into the small interior room and check the top of the desk. |
-| [ ] ^omoaer | Rockridge | 239 | Sione Apa (Silver) | Rockridge, the colorful apartment block on Rialto Cswy. Take it to the top floor, enter Apartment 21 and check the table in the back room. |
-| [ ] ^cg5d8u | Rockridge | 56 | Jacob Schneeman | Rockridge, in the parking garage next to Fleeca Field , home of the Manatees. Drive up the ramps to the open roof and check the railing in the south-west corner. |
-| [ ] ^e2g31k | Balsero | 78 | Badge (Dusty Pink) | Southern Balsero, blue house at the corner of NW 25th Pl and NW 26th St. Go into the bedroom and check the nightstand by the bed. |
-| [ ] ^9i4pn1 | Balsero | 293 | Perla | On top of an electrical box at the control building that overlooks the trainyard in northern Balsero. |
-| [ ] ^y716cd | Balsero | 460 | Funny Bones (Light Blue) | Found in Balsero inside the white mobile home on NW 24th Pl in the south. Open the bottom drawer of the kitchen cabinet to find it. |
-| [ ] ^qtmr84 | Balsero | 120 | Ricardo Zamudio | Head into the Tisha-Wocka Flea Market in southwestern Balsero and keep going to its east end. The card rests on a wooden table pushed up against the wall, so no climbing or break-in is needed. |
-| [ ] ^iy7vns | Balsero | 181 | Carlos Larios (Silver) | Found in Balsero at the U.S. National Mail warehouse on NW 17th St. The card sits on the desk next to the entrance. |
-| [ ] ^r960m6 | Balsero | 235 | Rider Butler (Bronze) | Balsero, the red mobile home on NW 22nd Pl. Go inside and check the middle shelf of the bookshelf in the living room. |
-| [ ] ^vb743u | Balsero | 386 | iFred (Purple) | Balsero, red mobile home in the southwest, on the bedroom bookshelf. Each iFred version is its own card, so this Purple copy does not cover the Blue and Maroon ones. |
-| [ ] ^imzdte | Hamlet | 257 | Chico Bonez | Hamlet, Vice-Dale County: in the backyard of the green-and-white house on Grisette Avenue with the wrestling ring. The card is on the wooden bleachers beside the ring. |
-| [ ] ^lp1suv | Hamlet | 461 | Funny Bones (Pink) | Hamlet, the Globe Oil gas station. Go into the back employee area and check the floor of the staff bathroom. |
-| [ ] ^ov0cjc | Hamlet | 469 | Ratface (Silver) | Found on Hamlet Town Hall in Vice-Dale County. Get onto the roof section above the main entrance; the card is tucked behind the half wall along the roofline. |
-| [ ] ^ayb7jd | Hamlet | 476 | Vaccerine (Light Blue) | East of Hamlet, find the highway billboard that spans the I-97 and climb up to its maintenance catwalk. The Light Blue card is in the corner. |
-| [ ] ^lh84b5 | Hamlet | 111 | Duke King (Navy Blue) | Hamlet, Pollo Diablo building off Palmetto Ave on the east side of the neighborhood. Get up to the rooftop, where the card sits on top of an electrical box. |
-| [ ] ^mikwt1 | Hamlet | 184 | Jesus De Fuente | Found in Hamlet at the yellow apartment complex on Galerina St. Go up to the second-floor balcony and check the far end of the railing. It can also drop at random from a yellow loot box in the Key Lento control room. |
-| [ ] ^llogm6 | Hamlet | 224 | Dravy Mease (Deep Red) | Hamlet, Skeeter's bar on Aminita Rd in the south of town. The card is on the front patio railing next to a table. |
-| [ ] ^yojwdl | Hamlet | 28 | Beck R. Heffer (Silver) | Hamlet, Te Invito building, on the arched ledge of the tower above the entrance. The Silver tag is the card's rarity colour, and the Orange and Teal versions of Beck R. Heffer are separate cards in the Vice City Narcos set. |
-| [ ] ^86ojmw | Southside | 145 | Taylor Blanc | Xero gas station on SW 3rd Ave, Southside. Go into the back office; the card is on the desk facing the computer with the purple screen. |
-| [ ] ^oyh38g | Southside | 164 | James Bowery (Deep Red) | Southside, the small pond off El Joven Blvd in the northeast of the district. Look under the park bench on the pond's northwest bank. |
-| [ ] ^cgbznd | Southside | 186 | Jonah Clemmons (Navy Blue) | Found in Southside on Sloppy Joe's Steakhouse, SW 10th Ave. Reach the roof and look beside the access door, next to a folding chair. |
-| [ ] ^3udxuw | Southside | 212 | Nikkander Orlov (Yellow) | Southside, the pink house on SW 12th St. Go around to the rear patio; the card is on the wooden railing that borders it. |
-| [ ] ^acurwx | Southside | 376 | Death of Swallow (Maroon) | Southside, green residence in the north, on a folder atop a cabinet. You also need the Blue and Purple Death of Swallow cards to finish The Legends of Ratface, a set of 36 cards. |
-| [ ] ^zy463g | Southside | 3 | Bill Norton | Southside, on the second-floor balcony of the E-Z Kwik. The card is placed on the brick archway, on the ledge of the arched opening. |
-| [ ] ^xlnx76 | Crosstown | 129 | Alexander Avain (Silver) | Crosstown, orange-and-white complex on Mirimar Dr, on the closet floor of Apartment 204. The building stands just west of the Jack of Hearts club, and the flat sits directly above the Kitty Litter lab that Tyrone later has you destroy. |
-| [ ] ^nldrsj | Crosstown | 157 | B'ryan Barnett (Bronze) | Climb to the roof of the Cappa Appliance building on NE 4th Ave in northern Crosstown. Look under the chair beside the roof access door for the Bronze card. |
-| [ ] ^4kv21q | Crosstown | 167 | Robbie Stine (Gold) | Under the I-97 bridge on the Crosstown and La Perle border, inside a brown-and-tan camper. Go to the corner of the bedroom and crack the safe sitting on top of the dresser to get the card. |
-| [ ] ^pskstq | Crosstown | 377 | Death of Swallow (Purple) | Crosstown, Marbelle Hotel in the south, on a cabinet at the top landing. Each Death of Swallow version is its own card, so this Purple copy does not cover the Blue and Maroon ones. |
-| [ ] ^rmdk92 | Crosstown | 380 | Diddler (Purple) | Found in Crosstown on the billboard at NE 2nd Ave and NE 9th St. Climb onto the maintenance catwalk and check the corner. |
-| [ ] ^srujvv | Crosstown | 269 | Kalvyn | Crosstown, on the Big House Storage rooftop, inside the small phone box next to the stairwell door. Another copy sits in Decor District in a yellow box on the north wall of the enterable building just west of Roval Jewelry ; either one counts. |
-| [ ] ^teierk | Crosstown | 51 | Anthony Ross (Silver) | Crosstown, New Avalon Apartments, on the side of the fridge in the central unit. Completing at least 15 of the 18 sets is required for 100% completion and the " A Long Road " achievement or trophy. |
-| [ ] ^1p0y48 | Decor District | 96 | Renata Vasquez (Dusty Pink) | Decor District, on NE 19th St. Climb onto the grassy rooftop above the Vangelico store and check along the top of the roof ledge. |
-| [ ] ^8c20qo | Decor District | 466 | MR.I (Pink) | Found in the Decor District on the damaged black-and-white building. Climb to the top of its catwalk and look on the ledge behind the broken section of wall. |
-| [ ] ^h9dkoq | Decor District | 219 | Terrance Ericks (Silver) ❓ | Found in the Decor District at Brock's Antiques, the empty building directly west of Roval Jewelry . Head to the staff-only office in the southeast corner; the card is on the clipboard hanging on the wall. |
-| [ ] ^0e6h2r | Bayside | 448 | Diagnosis (Light Blue) | Under the I-97 overpass on the Bayside and La Perle border. Enter the mobile home parked there and check the kitchen counter. |
-| [ ] ^8xj15z | Bayside | 453 | Dr. Placebo (Pink) | Bayside, RON station in the north, on a wall shelf in the back storage room. You also need the Light Blue and Orange Dr. Placebo cards to finish Ed Comics Universe, a set of 36 cards. |
-| [ ] ^fnlf0y | Bayside | 38 | Kyle Lewicki (Teal) | Bayside, Vice City: enter Dynamix Fitness and head to the back hallway near the showers. The card sits on a purple bench there and is worth about $115 at a pawn shop. |
-| [ ] ^g9074b | Tequesta | 77 | Badge (Bronze) | Tequesta, in the north of the district, on the rooftop soccer pitch of The Place building. The card is along the pitch next to a bench and backpack. |
-| [ ] ^xe1pmx | Tequesta | 445 | Capsule (Light Blue) | Small courtyard beside an apartment complex on SW 4th Ave, western Tequesta. The card sits in the holder next to the chessboard table. |
-| [ ] ^98wo7u | Tequesta | 130 | Asher Rodriguez | Tequesta, Vice Seven Condominiums garage, on the ledge by the parking kiosk. Card values run from about $20 to over $1000, with the card colour showing its rarity. |
-| [ ] ^frzpnd | Tequesta | 139 | Noah Marcus (Silver) | Northern corner of Tequesta Retreat along Bayside Dr. Near the roundabout into the Lotus Two building, check the corner of an outdoor table under the gazebo on the next-door patio. |
-| [ ] ^67yqk4 | Tequesta | 176 | Anthony Herndon (Gold) ❓ | Found in Tequesta at the Sunrise Motel on Bayside Dr. Enter the southern garage and crack the safe to get the card. |
-| [ ] ^2j6vfi | Tequesta | 188 | Samuel Buono (Deep Red) | Tequesta, the train station in the north of the district. Go to the western platform and check the top of the northernmost bench. |
-| [ ] ^xcp9ds | Tequesta | 205 | Jakob Markic (Purple) | The Tequesta train station spans South Vice Ave. Go to the northern bench on the platform and check its far end for the Purple card. |
-| [ ] ^7g4jzv | Tequesta | 233 | Randolph Topolski (Gold) | Tequesta, the Fenestra Plaza tower on SE 2nd Ave. Get up to the roof level below the helipad; the card is inside a magazine next to the rooftop access door. |
-| [ ] ^ibz792 | Tequesta | 238 | Sione Apa (Deep Red) | Head to the gym inside the Vice Seven Condominiums in Tequesta, Vice City. The card sits on the locker room bench, in the southern changing room. This is card 8 of the set and the Deep Red variant of Sione Apa. |
-| [ ] ^ozz7ze | Tequesta | 266 | Diego | Bridge control tower by the river on South Vice Ave in northern Tequesta. Enter the ground floor; the card is lying on a magazine. |
-| [ ] ^ixpo0v | Tequesta | 273 | Skyla | Tequesta, the Velvet Palm Executive Motel on SW 4th Ave. At the reception entrance, the card is under a pink chair. |
-| [ ] ^zwvyi3 | Tequesta | 19 | Ulysses Whitlock (Silver) | Tequesta, on the Penny Haus rooftop with the helipad, east of Grand Majestic Gym . Take the elevator inside the building to the roof, then climb the spiral staircase to the ledge. |
-| [ ] ^35t0rp | Tequesta | 59 | Tusi Taufua (Dusty Pink) ❓ | Grand Majestic Aparthotel in Tequesta. Take the lobby elevator to the Fitness Room floor, cross to the kitchenette on the opposite side and check the bookshelf next to it. |
-| [ ] ^4gmqlq | Salton | 290 | Tracy | Salton, Vice-Dale Water Dept. facility on Westbrook Dr, upper storage room of the riverside building reached by the rear ladder, on the floor by a folding chair. |
-| [ ] ^oe4m4n | Salton | 131 | Demario Richardson (Bronze) | Southern Salton, row of storage containers just off SW 7th Ave. Enter the easternmost container and check the middle shelf on the side wall. |
-| [ ] ^zoz8h3 | Salton | 169 | Tayson Briggs | Partytown U.S.A. liquor store in Salton. Head up to the rear patio on the second floor; the card is on its stone railing. |
-| [ ] ^1lr75x | Salton | 185 | Jonah Clemmons (Deep Red) | Southern Salton on SW 4th St, at the blue recreation area beside an apartment complex. The card leans in the holder next to the chess board. |
-| [ ] ^mukhpv | Salton | 218 | Terrance Ericks (Gold) ❓ | Go to the Aguilar Apartments on SW 6th Ave in Salton and get up to the high roof of the eastern tower. The Gold card is along the perimeter ledge. |
-| [ ] ^ddkvn0 | Salton | 229 | Maximus Goldbart (Deep Red) | Vice City Parking Department garage in Salton, at the chess table out front. The card sits in the table's card holder, so it can be taken without going inside. Sells for about $125. |
-| [ ] ^mg5z2o | Salton | 394 | Swallow (Blue) | Salton, the Juliet Terrance Apartments on SW 6th St in the south. Check the picnic table on the front patio along the south side of the building. |
-| [ ] ^n31xvl | Salton | 395 | Swallow (Maroon) | Vice City Airport Village train station in western Salton. Head inside to the elevator; the card is tucked behind the fire alarm mounted on the wall next to it. |
-| [ ] ^0k6grm | Salton | 26 | Antoine Bello | Salton, beneath the I-97 overpass in the southeast where two basketball courts sit side by side. Between the courts, look for a green bench with a white backpack leaning on it; the card lies next to the bag. |
-| [ ] ^20p9gx | Port Vice City | 125 | Ichiro Yamada (Silver) | Vice City, Port Vice City: in the Terminal E baggage and storage room at Port VC Terminal on Gulf St, on the big wooden table just inside the Storage doors. Get in through the open warehouse shutter during the Chapter 5 Doggie Bag mission. |
-| [ ] ^vddsqw | Port Vice City | 160 | Bruce Goosen | Fire Rescue Station No. 35 in Port Vice City. Go through the staff hallway behind reception; the card is on top of the uniform shelving in the corner. |
-| [ ] ^9arwyr | VCIA | 286 | Cyrus | Top floor of Park Apartments in eastern VCIA. Enter the second-to-last apartment on the right; the card is on the side of the kitchen fridge. |
-| [ ] ^baqmun | VCIA | 471 | Rightwing (Gold) | Found east of VCIA at the Park Apartments. Enter the first-floor unit behind the bench with the teddy bear and look on the table right by the doorway. |
-| [ ] ^ne15m2 | VCIA | 177 | Anthony Herndon (Silver) ❓ | Found in the VCIA airport terminal, Vice-Dale County. Go into the room behind the Lost & Found desk and lift the folder on the middle tables. |
-| [ ] ^5ayam9 | VCIA | 45 | Otis Adams (Teal) | Inside the central terminal at VCIA in Vice-Dale County, walk along the wall until you reach a black chair; the Teal card lies on the seat. |
-| [ ] ^j3bsle | Catalan Key | 174 | Robbie Stine (Bronze) | Vice City: in the garage of a modern white mansion in the gated community on Ocean Sound Rd, south of Catalan Key, lying on top of the workbench. The house with the Light Blonde Wavy Spikes hair magazine is nearby. |
-| [ ] ^roktbo | Catalan Key | 259 | Angel (Gold) | Catalan Island, central mansion, on the rooftop railing. The Gold version is separate from the Silver Angel cards, and every one counts toward America's Next Top Hooker, a set of 24 cards. |
-| [ ] ^thjviv | Catalan Key | 69 | Dominic Brizzolato (Gold) | Vice City Oceanarium on the northeast side of Catalan Key. Enter the main domed exhibit room and go to the giant shark mouth display; the card sits just below the turtle sign on the wall. |
-| [ ] ^92vrog | Gloriana Key | 258 | Judas Sterling | Abandoned bayfront stadium on the south side of Gloriana Key. Climb up onto the stone awning; the card is on a ledge beside a garden gnome. |
-| [ ] ^qnhe4t | Gloriana Key | 74 | Anne Florence (Silver) | Gloriana Key, on the top shelf inside a lifeguard boat parked on the eastern beach. Card values run from about $20 to over $1000, with the card colour showing its rarity. |
-| [ ] ^wcpm83 | Gloriana Key | 155 | Armando Ibarra Jr. | Gloriana Key, southern lifeguard station, on the desk next to a laptop. counts toward the Liberty City Wrath set (24 cards) and is found here in the Vice City part of the map. |
-| [ ] ^hstpx7 | Gloriana Key | 378 | Diddler (Blue) | Gloriana Key, under the bayfront bleachers. Crouch beneath the stands and look on the ground right in front of the storage locker. |
-| [ ] ^hzhdr0 | Ocean Beach | 89 | Ian Harris (Dusty Pink) | Ocean Beach, in the Adella Whittaker Condominium, a square apartment block southwest of the WHS shoe store. Go to the top floor and the fifth-floor storage closet, where the card lies on the desk. |
-| [ ] ^jvnf6r | Ocean Beach | 90 | Ian Harris (Silver) | On Ocean Beach, find the orange lifeguard stand in the middle of the beach, east of the Ocean View Rooftop Bar. Go inside and check the top wall shelf to pick up the card. |
-| [ ] ^hhfnvp | Ocean Beach | 468 | Ratface (Gold) | Vice Beach Police station on Harborside Ave, Ocean Beach. Get onto the roof, then climb the radio tower to its peak to reach the card. |
-| [ ] ^ieh8bq | Ocean Beach | 127 | Alexander Avain (Bright Orange) | Ocean Beach, blue-and-white apartment complex at Harborside Ave and Huevo St. Go up to the second-floor balcony outside Apartment 16 and look under the outdoor couch. |
-| [ ] ^vp9g1o | Ocean Beach | 133 | Demario Richardson (Silver) | Ocean Beach, large commercial building on Thompson Ave. Climb to the roof and look under a folding chair beside the roof access door. |
-| [ ] ^859nmx | Ocean Beach | 116 | Lalo Velasco (Silver) | Ocean Beach, Atlantis Hotel on Shore Dr. Climb to the second-floor exterior walkway between the guest rooms and check the corner of the half wall. |
-| [ ] ^pf8wp4 | Ocean Beach | 121 | Seo-Jun Kim | Seo-Jun Kim's card is in Ocean Beach, in the baseball stands of Hummingbird Park, in the north-west corner of the park area. Climb the tall staircase to the top catwalk and look inside the magazine under a chair. |
-| [ ] ^yts3w1 | Ocean Beach | 122 | Steven Kendricks | Find the Wheeler Apartments on Atlantic Ave in Ocean Beach and climb up to the highest overlook tower on the building. The card is on the windowsill inside that tower room. |
-| [ ] ^n7ub29 | Ocean Beach | 162 | Christian Yee (Navy Blue) | Ocean Beach, red-and-white apartment building on Spirea Ln. Go around to the rear stairwell and check underneath the stairs between the two landings leading to the second floor. |
-| [ ] ^aebz1a | Ocean Beach | 166 | James Bowery (Silver) | At Greenwood Tower South in Ocean Beach, take the stairs up a few flights to reach the balcony. The card sits on a chair right beside the glass door. |
-| [ ] ^w0kd8t | Ocean Beach | 179 | Carlos Larios (Bronze) | Ocean Beach, baseball diamond in the northwestern corner of the large park. Go into the western dugout and pick the card off the ground next to a gym bag. |
-| [ ] ^2czfzl | Ocean Beach | 201 | Damarion Carter (Purple) | On Grape St in Ocean Beach, find the yellow-and-teal apartment building. Go up to the second-floor balcony on the right-hand side; the Purple card sits on top of the railing. |
-| [ ] ^0hodtk | Ocean Beach | 226 | Dravy Mease (Yellow) | Ocean Beach, the shipping container on the sand next to the beachfront gym. Walk to the back of the container and look in the top opening of a locker. |
-| [ ] ^z7r7hn | Ocean Beach | 228 | Laki Maivia (Silver) | Ocean Beach, light blue apartment rooftop, next to a gym bag. Only the Silver card is here, so look elsewhere for the Bronze versions of Laki Maivia. |
-| [ ] ^ubkiij | Ocean Beach | 236 | Rider Butler (Gold) | Inside Hummingbird Park in Ocean Beach, walk to the Hummingbird Park Pool. The Gold card lies at the concrete base of a palm tree right beside the water. |
-| [ ] ^mj32ou | Ocean Beach | 392 | Silver Age Betrayal (Blue) | Ocean Beach, the LTD gas station on Seaview Blvd. Enter the employee breakroom at the back; the card is on top of the microwave. |
-| [ ] ^7myvdn | Ocean Beach | 261 | Bambi | Western Ocean Beach along Harborside Ave, in the alley behind Ciao Mangione!. Climb the exterior staircase and check the ledge at the very top. |
-| [ ] ^rh5ga8 | Ocean Beach | 5 | Elias Delgado (Pink) | Ocean Beach, in the back alley of the yellow condo on Spirea Ln. The card lies on the ground under the side awning, tucked beneath a couch. |
-| [ ] ^0rr9ef | Ocean Beach | 53 | Dominic Brizzolato (Bronze) | Ocean Beach, inside the 247 store at Indigo St and Atlantic Ave. Head into the back room and open the safe; the combination comes from robbing the store first. |
-| [ ] ^ky8cs7 | Ocean Beach | 72 | Maleek Rivers (Gold) | Vice Beach, at the southern tip of Ocean Beach in the last storage garage by the shoreline. Shove the wooden pallets away from the shutter with a car, open it, then crack or blow the safe sitting on a filing cabinet. |
-| [ ] ^tmkyrw | Ocean Beach | 42 | Nicky McVee (Gold) | Ocean Beach, rooftop court of the Beach Rose Apartments. The card sits under the middle basketball hoop, next to a red bag. |
-| [ ] ^9s7yz2 | Washington Beach | 154 | Anthony Poke II (Silver) | Washington Beach, the beachfront lifeguard building on the northeast shoreline. The card sits on the outside counter, reachable on foot from the sand. |
-| [ ] ^81u45d | Washington Beach | 191 | Si-Woo Choo | Washington Beach, the closed Sandy Snacks kiosk on the sand. Walk around the kiosk and check the ledge that runs along its outside. |
-| [ ] ^ckbgrk | Washington Beach | 202 | Damarion Carter (Silver) | Found in Washington Beach at Avast Apartments on Atlantic Ave. Go up to the rooftop courtyard, open the cabinet and take the card from the folder on top. |
-| [ ] ^njrpx7 | Washington Beach | 225 | Dravy Mease (Silver) | Washington Beach, yellow-and-teal apartment building on the waterfront off Cubera Ln. Go around to the southern rear side, climb to the second-floor balcony and check the floor in its corner. |
-| [ ] ^decxzv | Washington Beach | 263 | Boris (Bronze) | Washington Beach, the 247 store and Xero gas station on Atlantic Ave in the north of the district. Walk into the rear employee breakroom and check the dirty mattress. |
-| [ ] ^7akrin | Washington Beach | 34 | Dylan Ezequiel Mack Jr. (Gold) | Washington Beach, highest rooftop of the Amphitrite Apartments, on a book beside an electrical box. appears in this set in several colours, and Gold is the one found here, alongside Bronze and Silver. |
-| [ ] ^ntwbzs | Oldby Island | 94 | Oskar Wolff (Silver) | Oldby Island, The Hadley apartments on Oleander Blvd. Find the patio outside a first-floor unit; the card is on its second step. |
-| [ ] ^lgnqdb | Oldby Island | 117 | Mario Rugama (Deep Red) ❓ | Rooftops behind the Sole Bros store on Vineyard Dr, Oldby Island. Get onto the middle rooftop and look under the chair beside the roof door. |
-| [ ] ^u8gvbl | Oldby Island | 152 | Anthony Poke II (Deep Red) | Ajax Gym on Oldby Island, near Washington Beach. The card is pinned to the corkboard in the upper hallway on the third floor. Reach it through the stairs behind the treadmills off the main weights area, or from the roof, which Lucia can enter during the story. |
-| [ ] ^g5zvrf | Vespucci Island | 150 | Noah Marcus (Bronze) | Garage of the yellow mansion on the eastern coast of Vespucci Island. The card is on a folder lying on the pool table. |
-| [ ] ^plmryv | Vespucci Island | 124 | Ichiro Yamada (Bronze) | Vespucci Island, cream villa on the south shore of Neptune Cir, in a plastic drawer unit in the messy garage. |
-| [ ] ^jm2uee | Vespucci Island | 71 | Anthony Ross (Dusty Pink) | Vice City, Vespucci Island: in the garage of the house just south of the southwest mansion. The card rests on a garage shelf, and the Bubblegum Growler Girlypop standout car can be parked inside as well. |
-| [ ] ^z3vkrw | Leaf Links | 102 | Ian Harris (Gold) | Mansion garage on the western side of Delamore Dr in Leaf Links. The card is on the second shelf of the shelving unit inside. |
-| [ ] ^3okl59 | Leaf Links | 137 | Lev Volkov (Gold) | Southeastern stretch of Delamore Dr across from Leaf Links. Find the mansion with a basketball court on its front lawn and look under a folding chair on the court. |
-| [ ] ^byrs8h | Peacock Bay | 92 | Leon Correo (Silver) | Peacock Bay, at the back of the suites on Emory Ave. Walk up to Room 017; the card is on the corkboard tucked into the corner out front. |
-| [ ] ^rvxcdy | Peacock Bay | 472 | Rightwing (Silver) | Found in Peacock Bay in the narrow alley behind Totemica. Follow it to the dead end and take the card off the wooden crate. |
-| [ ] ^v309x1 | Peacock Bay | 153 | Anthony Poke II (Navy Blue) | Peacock Bay, a villa on the U-shaped drive that branches off Emory Ave in the southwest. Walk up the driveway; the card lies at the top of the front entrance steps, no entry needed. |
-| [ ] ^vsl800 | Peacock Bay | 178 | Aoi Watanabe | Found in Peacock Bay at the mall that holds Nola and the Aurora Theaters. Get to the rooftop tower at the northwest corner and take the card from the top railing. |
-| [ ] ^hsynnu | Peacock Bay | 6 | Harold Toye (Light Blue) | Peacock Bay, behind Open Door Immigration Services, next to a garage marked Keep Clear. The card is on the ground under a folding chair. |
-| [ ] ^7iblpi | Peacock Bay | 41 | Nicky McVee (Bronze) | The Ortega Rooms hotel on SW 9th St in Peacock Bay. Use the ladder to climb onto the rear rooftop, then look under the white folding chair. |
-| [ ] ^5rzl7j | Washington Island | 91 | Leon Correo (Dusty Pink) | Washington Island, Waterfront Suites in the north of the island. Enter the first-floor corner room and look on the middle shelf beside the TV. |
-| [ ] ^97qmzb | Washington Island | 43 | Otis Adams (Orange) | Washington Island, at the pink apartment complex on Bonita Ct. Take the outside stairs up to the second floor; the card rests on a balcony railing. |
-| [ ] ^cmd5nb | Bluegrass | 97 | Renata Vasquez (Silver) | Bluegrass, cemetery off Cicada Ave. Find the grave marked for Strall Randy; the card rests on top of it beside a potted plant and a soccer ball. |
-| [ ] ^1rnpet | Bluegrass | 450 | Diagnosis (Pink) | Billboard over the I-97 in southeastern Bluegrass. Climb up to the maintenance catwalk and walk to the corner. |
-| [ ] ^f7oynr | Bluegrass | 232 | Randolph Topolski (Bronze) | Bluegrass, the farm maintenance shed on Farmers Walk in the south. Step inside and look under the folding chair in the corner. |
-| [ ] ^y8xjht | Penmarch Isle | 143 | Rion Yapa (Navy Blue) | Penmarch Isle, rear entrance of the Hawthorne Wing at St. Vitus Medical Center, under a blue chair. |
-| [ ] ^mxdxtq | Vice-Dale County | 284 | Mario | On the roof of the Vice-Dale Water and Sewage building, where VCIA meets Southside. Climb up and walk along the edge of the roofline to find it. |
-| [ ] ^cq41uj | Vice-Dale County | 298 | Nicole | Vice-Dale County, Hamlet, in the top right apartment of the middle row of buildings south of the prison. |
-| [ ] ^4rmdsk | Vice-Dale County | 452 | Dr. Placebo (Orange) | West Vice-Dale County, abandoned garage, on a shelf in the storage unit. The Orange version is separate from the Light Blue and Pink Dr. Placebo cards, and every one counts toward Ed Comics Universe, a set of 36 cards. |
-| [ ] ^8pavel | Vice-Dale County | 456 | Femi-Nemesis (Silver) | Found in Vice-Dale County east of VCIA, inside the green-and-white mobile home on SW 19th St just southwest of the Pawn City pawn shop. The trailer can be entered; look on the washing machine or the bedroom dresser. |
-| [ ] ^2kgttw | Vice-Dale County | 462 | General Surgeon (Light Blue) | Go to the 247 gas station in West Vice-Dale County and walk into the storage garage attached to it. The Light Blue card hangs on the wall-mounted corkboard. |
-| [ ] ^pkploz | Vice-Dale County | 197 | Xavier Gomez | Vice-Dale County: Hamlet Car Wash on Vine St in western Hamlet, near Boone Speedway. Go into the staff office; the card is on the side of the fridge. |
-| [ ] ^emw3ew | Vice-Dale County | 406 | Illuminaughty (Blue) ❓ | Vice-Dale County, Hamlet: in the leftmost row of two-storey apartment buildings south of the prison. Go up to the top-floor apartment and check the fridge door. |
-| [ ] ^je1d62 | Vice-Dale County | 281 | Beverly (Silver) | Vice-Dale County, in a small garage in the northwest of South Vice-Dale County. The Silver version is separate from the Bronze Beverly cards, and every one counts toward America's Next Top Hooker, a set of 24 cards. |
-| [ ] ^723jrs | Vice-Dale County | 64 | Manniken Stills | West Vice-Dale County, construction site on Riverbend Rd. Go into the modular reception cabin and check the corkboard in its kitchen area. |
-| [ ] ^7jrqft | Vice-Dale County | 68 | Reggie Pierce | Vice-Dale County, Rockridge: on the elevated pedestrian skybridge linking Fleeca Field , the Manatees stadium and the train station, tucked under one of the walkway benches. |
-| [ ] ^p9cvwu | Vice-Dale County | 40 | Leroy Rook (Silver) | South Vice-Dale County, Apollo Aggregates warehouse east of Hamlet. Go to the back office of the warehouse; the card is inside the safe on top of the filing cabinets. |
+| Got | Area | Map # | Card | Where | ⌚ Watch here too |
+| --- | --- | --- | --- | --- | --- |
+| [ ] ^szf37y | Downtown | 73 | Anne Florence (Dusty Pink) | Downtown, Shoreline Market on the east side, sitting on top of the water taxi kiosk. Walk out to the kiosk at the market's waterfront edge and look on its roof. | – |
+| [ ] ^krvm8x | Downtown | 75 | Anne Florence (Teal) | Downtown, Zenith Gym on the south side. Go inside, enter the women's locker room and check the corner of a bench. | – |
+| [ ] ^mcagvc | Downtown | 86 | Emma Croydon (Gold) | Downtown, on the roof of the Badger building along NW 6th St in the north of the district. Walk under the giant white sphere up top and check the base of the roof access door. | – |
+| [ ] ^w2spxi | Downtown | 289 | Crystal | Under a chair on a stone balcony in Downtown Vice City. Reach it from the alleys that branch off East Royale St. | – |
+| [ ] ^yepc0i | Downtown | 465 | MR.I (Orange) | Downtown, the Snakepit at NE 1st Ave and NE 6th St in the north of the district. Climb onto the roof and check the ledge behind a chair. | – |
+| [ ] ^l7e4xu | Downtown | 107 | Christian Freeman (Deep Red) | Downtown, Vice Civic Center train station on the west side. Walk along the station's southern side and check the edge of a bench. | – |
+| [ ] ^vxm2j3 | Downtown | 126 | Juan Carlos Garcia | Downtown Vice City: on the ground beside the bench at the North Vice Avenue bus stop. | – |
+| [ ] ^490udy | Downtown | 384 | iFred (Blue) | Downtown, docks on the east side, along the roofline of the maintenance building. The Blue version is separate from the Maroon and Purple iFred cards, and every one counts toward The Legends of Ratface, a set of 36 cards. | – |
+| [ ] ^8tlsgi | Downtown | 29 | Beck R. Heffer (Teal) | Downtown, Courthouse train station, at the end of the bench on the western platform. This is the Teal version of Beck R. Heffer, and the same set also lists the Orange and Silver versions. | – |
+| [ ] ^3n9t2t | Downtown | 32 | Christoph Schulz | Eris store inside Sahara Arena , Downtown. Head through to the staff room behind the fitting counter; the card is on the middle shelf of the storage cabinet. | – |
+| [ ] ^8g9ru7 | Downtown | 33 | Dylan Ezequiel Mack Jr. (Bronze) | Northeastern Downtown, at Sahara Arena . Walk to the middle of the plaza where the giant basketball hoop sculpture stands and grab the card from its base. | – |
+| [ ] ^pbh988 | Downtown | 44 | Otis Adams (Silver) | Downtown, CBA Independent construction site at the corner of NE 1st St and SW 1st St on the west side. Walk through to the back storage room and open locker 13. | – |
+| [ ] ^yqjpls | Little Cuba | 84 | Ellie Burke (Teal) | Little Cuba, red apartment on NW 4th Ave, on the side of the kitchen fridge. | – |
+| [ ] ^0236c1 | Little Cuba | 292 | Kandi | Second floor above Farmacia Tu Salud at Northbrook Dr and NW 4th Ave in Little Cuba. Go into the bathroom of the first apartment and check the toilet. | – |
+| [ ] ^pe3m5e | Little Cuba | 135 | Lamont Berry | Little Cuba, blue-and-white house on Northbrook Dr, on the side of the fridge. | – |
+| [ ] ^vfb601 | Little Cuba | 200 | Chibuike Bello (Silver) | Payday Loans store on NW 4th Ave, Little Cuba. Climb the ladder to the roof; the card is on the roofline edge right beside it. | – |
+| [ ] ^jurkmr | Little Cuba | 204 | Jackson Belton | Walk up NW 3rd Ave in Little Cuba to the white brick house and climb to its second-floor balcony. The card rests on top of the metal balcony railing. | – |
+| [ ] ^fpm5zq | Little Cuba | 206 | Jakob Markic (Silver) | Found in Little Cuba at the red-and-white apartment complex on Northbrook Dr. Look under the central staircase, where the card rests on a dirty washing machine. | – |
+| [ ] ^dni56s | Little Cuba | 10 | Julian Cruz (Gold) | Little Cuba, inside the Spire Theater. Go to the small back office on the north side of the long hallway, directly south of Yasmani's shop, and look at the corkboard corner. | – |
+| [ ] ^u80qre | Little Cuba | 21 | Charlie Spears | Little Cuba, Vice City: in the kitchen of the blue house, stuck to the front of the fridge. | – |
+| [ ] ^zypoc0 | La Perle | 81 | Badge (Teal) | La Perle, white house on NW 10th Ave. Step inside, go to the bedroom and look on the top shelf of the bookshelf. | – |
+| [ ] ^r6xixk | La Perle | 294 | Lucky | Inside the mobile home on the corner of Caldonia Blvd and NW 9th Ave in La Perle, on the bedroom dresser. | – |
+| [ ] ^07nf7g | La Perle | 295 | Daisy | In the employee kitchenette at the back of the Xero gas station in northern La Perle, on the side of the corkboard mounted on the wall. | – |
+| [ ] ^uayp89 | La Perle | 451 | Dr. Placebo (Light Blue) | Found in La Perle at the La Perle Coin Laundry, the building southwest of the La Perle Pay 'n' Spray. Head through the big ground-floor room to the rear storage area; the card sits on the second shelf up from the bottom of the rack. | – |
+| [ ] ^t53iam | La Perle | 455 | Femi-Nemesis (Gold) | La Perle, the strip of shops on NW 11th St in the south of the district. Climb onto the roof and check the top of a metal vent. | – |
+| [ ] ^kz9n5h | La Perle | 467 | Ratface (Bronze) | Found in La Perle inside the Jeff's Discount Center warehouse, directly west of the La Perle Pay 'n' Spray. The card lies on the blue couch pushed against the south wall. | – |
+| [ ] ^0tjmj7 | La Perle | 136 | Lev Volkov (Bronze) | La Perle, Imperial Plaza apartments on NW 9th Ave. Go to the third floor, enter the fourth apartment facing southeast and check the second-lowest shelf beside the TV. | – |
+| [ ] ^zcjdoc | La Perle | 151 | Alvin Orlowski | In La Perle, Vice City, find the yellow apartment off Mirimar Dr. It is a top-floor unit directly east of the Drip Drops clothing store. The card sits on the third shelf of the bookshelf inside. | – |
+| [ ] ^oumaao | La Perle | 217 | Terrance Ericks (Bronze) ❓ | Found in La Perle in the locked storage building behind Tropical Thrift, northwest of Aunt Zola's Soul Food. Get inside and check the shelf at the back. | – |
+| [ ] ^kpwdlq | La Perle | 373 | Captain Kreuks (Blue) | Top floor of the half-built construction building in La Perle, directly north of TWA Ponya Tattoo. Vagrants occupy the lower floors, so climb past them to the top level. The Purple Captain Kreuks cards also count toward The Legends of Ratface (36 cards). | – |
+| [ ] ^14ylh2 | La Perle | 374 | Captain Kreuks (Purple) | Southwestern La Perle on NW 11th Pl, at a blue-and-teal house. Walk around to the back of the house and pick the card up from the step in front of the rear door. | – |
+| [ ] ^emswl8 | La Perle | 405 | Wokester (Purple) | Ruth & Tamar's Market on Del Rio Blvd in La Perle. Walk through the shop to the storage room at the back and look under a shelf that sits on a wooden pallet. | – |
+| [ ] ^rfyfgh | La Perle | 15 | Mateo Caballero (Silver) ❓ | La Perle, in the green-and-white house directly north of Zenon's Pawn Shop (the Ammu-Nation). The card is on the windowsill of the bedroom. | – |
+| [ ] ^cxdqhn | La Perle | 49 | Ali Zeidan | La Perle, yellow house on NW 12th St. Break in through the front; the card hangs on the living room wall next to the calendar and a clock. | – |
+| [ ] ^v6qk6g | La Perle | 30 | Branko Roncevic | Southern La Perle on NW 9th Ave. Find the red house directly across the street from the bus stop; the card sits on top of the front porch railing. | – |
+| [ ] ^oo6s39 | Stockyard | 387 | Illuminaughty (Maroon) ❓ | Found in Stockyard on the mural building at NE 5th Ave and Coral Ave. Get onto the roof; the card is on the ledge next to a garden gnome. | – |
+| [ ] ^uihzqk | Stockyard | 265 | Chastity | Neon-lit garage full of robots northeast of the Stockyard Speedshop, Decor District. The card is on the table at the back of the garage. | – |
+| [ ] ^n5nf6s | Rockridge | 252 | Katie K | In Rockridge, get onto the roof of the Harper Simmons Legal Services building, the section directly above the front entrance. The card is in the corner of that rooftop ledge. | – |
+| [ ] ^djcid1 | Rockridge | 474 | Side Effect (Orange) | Rockridge, the Xero gas station on Northbrook Dr. Head through the rear employee area into the staff bathroom. | – |
+| [ ] ^f73p64 | Rockridge | 158 | B'ryan Barnett (Gold) | Rockridge, the billboard above the corner of NW 9th St and NW 5th St in the center of the district. Climb up to the catwalk around the sign and check its corner. | – |
+| [ ] ^y3g09z | Rockridge | 180 | Carlos Larios (Gold) | Found in eastern Rockridge on the yellow apartment complex on NW 9th St. Climb to the roof and check under the lawn chair. | – |
+| [ ] ^b4kpei | Rockridge | 213 | Oluwa Mohammed | Rockridge, yellow apartment complex on NW 5th St. Enter the middle ground-floor apartment, go into the small interior room and check the top of the desk. | – |
+| [ ] ^omoaer | Rockridge | 239 | Sione Apa (Silver) | Rockridge, the colorful apartment block on Rialto Cswy. Take it to the top floor, enter Apartment 21 and check the table in the back room. | – |
+| [ ] ^cg5d8u | Rockridge | 56 | Jacob Schneeman | Rockridge, in the parking garage next to Fleeca Field , home of the Manatees. Drive up the ramps to the open roof and check the railing in the south-west corner. | – |
+| [ ] ^e2g31k | Balsero | 78 | Badge (Dusty Pink) | Southern Balsero, blue house at the corner of NW 25th Pl and NW 26th St. Go into the bedroom and check the nightstand by the bed. | – |
+| [ ] ^9i4pn1 | Balsero | 293 | Perla | On top of an electrical box at the control building that overlooks the trainyard in northern Balsero. | – |
+| [ ] ^y716cd | Balsero | 460 | Funny Bones (Light Blue) | Found in Balsero inside the white mobile home on NW 24th Pl in the south. Open the bottom drawer of the kitchen cabinet to find it. | – |
+| [ ] ^qtmr84 | Balsero | 120 | Ricardo Zamudio | Head into the Tisha-Wocka Flea Market in southwestern Balsero and keep going to its east end. The card rests on a wooden table pushed up against the wall, so no climbing or break-in is needed. | – |
+| [ ] ^iy7vns | Balsero | 181 | Carlos Larios (Silver) | Found in Balsero at the U.S. National Mail warehouse on NW 17th St. The card sits on the desk next to the entrance. | – |
+| [ ] ^r960m6 | Balsero | 235 | Rider Butler (Bronze) | Balsero, the red mobile home on NW 22nd Pl. Go inside and check the middle shelf of the bookshelf in the living room. | – |
+| [ ] ^vb743u | Balsero | 386 | iFred (Purple) | Balsero, red mobile home in the southwest, on the bedroom bookshelf. Each iFred version is its own card, so this Purple copy does not cover the Blue and Maroon ones. | – |
+| [ ] ^imzdte | Hamlet | 257 | Chico Bonez | Hamlet, Vice-Dale County: in the backyard of the green-and-white house on Grisette Avenue with the wrestling ring. The card is on the wooden bleachers beside the ring. | – |
+| [ ] ^lp1suv | Hamlet | 461 | Funny Bones (Pink) | Hamlet, the Globe Oil gas station. Go into the back employee area and check the floor of the staff bathroom. | – |
+| [ ] ^ov0cjc | Hamlet | 469 | Ratface (Silver) | Found on Hamlet Town Hall in Vice-Dale County. Get onto the roof section above the main entrance; the card is tucked behind the half wall along the roofline. | – |
+| [ ] ^ayb7jd | Hamlet | 476 | Vaccerine (Light Blue) | East of Hamlet, find the highway billboard that spans the I-97 and climb up to its maintenance catwalk. The Light Blue card is in the corner. | – |
+| [ ] ^lh84b5 | Hamlet | 111 | Duke King (Navy Blue) | Hamlet, Pollo Diablo building off Palmetto Ave on the east side of the neighborhood. Get up to the rooftop, where the card sits on top of an electrical box. | – |
+| [ ] ^mikwt1 | Hamlet | 184 | Jesus De Fuente | Found in Hamlet at the yellow apartment complex on Galerina St. Go up to the second-floor balcony and check the far end of the railing. It can also drop at random from a yellow loot box in the Key Lento control room. | – |
+| [ ] ^llogm6 | Hamlet | 224 | Dravy Mease (Deep Red) | Hamlet, Skeeter's bar on Aminita Rd in the south of town. The card is on the front patio railing next to a table. | – |
+| [ ] ^yojwdl | Hamlet | 28 | Beck R. Heffer (Silver) | Hamlet, Te Invito building, on the arched ledge of the tower above the entrance. The Silver tag is the card's rarity colour, and the Orange and Teal versions of Beck R. Heffer are separate cards in the Vice City Narcos set. | – |
+| [ ] ^86ojmw | Southside | 145 | Taylor Blanc | Xero gas station on SW 3rd Ave, Southside. Go into the back office; the card is on the desk facing the computer with the purple screen. | – |
+| [ ] ^oyh38g | Southside | 164 | James Bowery (Deep Red) | Southside, the small pond off El Joven Blvd in the northeast of the district. Look under the park bench on the pond's northwest bank. | – |
+| [ ] ^cgbznd | Southside | 186 | Jonah Clemmons (Navy Blue) | Found in Southside on Sloppy Joe's Steakhouse, SW 10th Ave. Reach the roof and look beside the access door, next to a folding chair. | – |
+| [ ] ^3udxuw | Southside | 212 | Nikkander Orlov (Yellow) | Southside, the pink house on SW 12th St. Go around to the rear patio; the card is on the wooden railing that borders it. | – |
+| [ ] ^acurwx | Southside | 376 | Death of Swallow (Maroon) | Southside, green residence in the north, on a folder atop a cabinet. You also need the Blue and Purple Death of Swallow cards to finish The Legends of Ratface, a set of 36 cards. | – |
+| [ ] ^zy463g | Southside | 3 | Bill Norton | Southside, on the second-floor balcony of the E-Z Kwik. The card is placed on the brick archway, on the ledge of the arched opening. | – |
+| [ ] ^xlnx76 | Crosstown | 129 | Alexander Avain (Silver) | Crosstown, orange-and-white complex on Mirimar Dr, on the closet floor of Apartment 204. The building stands just west of the Jack of Hearts club, and the flat sits directly above the Kitty Litter lab that Tyrone later has you destroy. | – |
+| [ ] ^nldrsj | Crosstown | 157 | B'ryan Barnett (Bronze) | Climb to the roof of the Cappa Appliance building on NE 4th Ave in northern Crosstown. Look under the chair beside the roof access door for the Bronze card. | – |
+| [ ] ^4kv21q | Crosstown | 167 | Robbie Stine (Gold) | Under the I-97 bridge on the Crosstown and La Perle border, inside a brown-and-tan camper. Go to the corner of the bedroom and crack the safe sitting on top of the dresser to get the card. | – |
+| [ ] ^pskstq | Crosstown | 377 | Death of Swallow (Purple) | Crosstown, Marbelle Hotel in the south, on a cabinet at the top landing. Each Death of Swallow version is its own card, so this Purple copy does not cover the Blue and Maroon ones. | [ ] ^pdjhiq Crowex Ambassador 'Breakfast' |
+| [ ] ^rmdk92 | Crosstown | 380 | Diddler (Purple) | Found in Crosstown on the billboard at NE 2nd Ave and NE 9th St. Climb onto the maintenance catwalk and check the corner. | – |
+| [ ] ^srujvv | Crosstown | 269 | Kalvyn | Crosstown, on the Big House Storage rooftop, inside the small phone box next to the stairwell door. Another copy sits in Decor District in a yellow box on the north wall of the enterable building just west of Roval Jewelry ; either one counts. | – |
+| [ ] ^teierk | Crosstown | 51 | Anthony Ross (Silver) | Crosstown, New Avalon Apartments, on the side of the fridge in the central unit. Completing at least 15 of the 18 sets is required for 100% completion and the " A Long Road " achievement or trophy. | – |
+| [ ] ^1p0y48 | Decor District | 96 | Renata Vasquez (Dusty Pink) | Decor District, on NE 19th St. Climb onto the grassy rooftop above the Vangelico store and check along the top of the roof ledge. | – |
+| [ ] ^8c20qo | Decor District | 466 | MR.I (Pink) | Found in the Decor District on the damaged black-and-white building. Climb to the top of its catwalk and look on the ledge behind the broken section of wall. | – |
+| [ ] ^h9dkoq | Decor District | 219 | Terrance Ericks (Silver) ❓ | Found in the Decor District at Brock's Antiques, the empty building directly west of Roval Jewelry . Head to the staff-only office in the southeast corner; the card is on the clipboard hanging on the wall. | – |
+| [ ] ^0e6h2r | Bayside | 448 | Diagnosis (Light Blue) | Under the I-97 overpass on the Bayside and La Perle border. Enter the mobile home parked there and check the kitchen counter. | – |
+| [ ] ^8xj15z | Bayside | 453 | Dr. Placebo (Pink) | Bayside, RON station in the north, on a wall shelf in the back storage room. You also need the Light Blue and Orange Dr. Placebo cards to finish Ed Comics Universe, a set of 36 cards. | – |
+| [ ] ^fnlf0y | Bayside | 38 | Kyle Lewicki (Teal) | Bayside, Vice City: enter Dynamix Fitness and head to the back hallway near the showers. The card sits on a purple bench there and is worth about $115 at a pawn shop. | – |
+| [ ] ^g9074b | Tequesta | 77 | Badge (Bronze) | Tequesta, in the north of the district, on the rooftop soccer pitch of The Place building. The card is along the pitch next to a bench and backpack. | – |
+| [ ] ^xe1pmx | Tequesta | 445 | Capsule (Light Blue) | Small courtyard beside an apartment complex on SW 4th Ave, western Tequesta. The card sits in the holder next to the chessboard table. | – |
+| [ ] ^98wo7u | Tequesta | 130 | Asher Rodriguez | Tequesta, Vice Seven Condominiums garage, on the ledge by the parking kiosk. Card values run from about $20 to over $1000, with the card colour showing its rarity. | – |
+| [ ] ^frzpnd | Tequesta | 139 | Noah Marcus (Silver) | Northern corner of Tequesta Retreat along Bayside Dr. Near the roundabout into the Lotus Two building, check the corner of an outdoor table under the gazebo on the next-door patio. | – |
+| [ ] ^67yqk4 | Tequesta | 176 | Anthony Herndon (Gold) ❓ | Found in Tequesta at the Sunrise Motel on Bayside Dr. Enter the southern garage and crack the safe to get the card. | – |
+| [ ] ^2j6vfi | Tequesta | 188 | Samuel Buono (Deep Red) | Tequesta, the train station in the north of the district. Go to the western platform and check the top of the northernmost bench. | – |
+| [ ] ^xcp9ds | Tequesta | 205 | Jakob Markic (Purple) | The Tequesta train station spans South Vice Ave. Go to the northern bench on the platform and check its far end for the Purple card. | – |
+| [ ] ^7g4jzv | Tequesta | 233 | Randolph Topolski (Gold) | Tequesta, the Fenestra Plaza tower on SE 2nd Ave. Get up to the roof level below the helipad; the card is inside a magazine next to the rooftop access door. | – |
+| [ ] ^ibz792 | Tequesta | 238 | Sione Apa (Deep Red) | Head to the gym inside the Vice Seven Condominiums in Tequesta, Vice City. The card sits on the locker room bench, in the southern changing room. This is card 8 of the set and the Deep Red variant of Sione Apa. | – |
+| [ ] ^ozz7ze | Tequesta | 266 | Diego | Bridge control tower by the river on South Vice Ave in northern Tequesta. Enter the ground floor; the card is lying on a magazine. | – |
+| [ ] ^ixpo0v | Tequesta | 273 | Skyla | Tequesta, the Velvet Palm Executive Motel on SW 4th Ave. At the reception entrance, the card is under a pink chair. | – |
+| [ ] ^zwvyi3 | Tequesta | 19 | Ulysses Whitlock (Silver) | Tequesta, on the Penny Haus rooftop with the helipad, east of Grand Majestic Gym . Take the elevator inside the building to the roof, then climb the spiral staircase to the ledge. | – |
+| [ ] ^35t0rp | Tequesta | 59 | Tusi Taufua (Dusty Pink) ❓ | Grand Majestic Aparthotel in Tequesta. Take the lobby elevator to the Fitness Room floor, cross to the kitchenette on the opposite side and check the bookshelf next to it. | – |
+| [ ] ^4gmqlq | Salton | 290 | Tracy | Salton, Vice-Dale Water Dept. facility on Westbrook Dr, upper storage room of the riverside building reached by the rear ladder, on the floor by a folding chair. | – |
+| [ ] ^oe4m4n | Salton | 131 | Demario Richardson (Bronze) | Southern Salton, row of storage containers just off SW 7th Ave. Enter the easternmost container and check the middle shelf on the side wall. | – |
+| [ ] ^zoz8h3 | Salton | 169 | Tayson Briggs | Partytown U.S.A. liquor store in Salton. Head up to the rear patio on the second floor; the card is on its stone railing. | – |
+| [ ] ^1lr75x | Salton | 185 | Jonah Clemmons (Deep Red) | Southern Salton on SW 4th St, at the blue recreation area beside an apartment complex. The card leans in the holder next to the chess board. | – |
+| [ ] ^mukhpv | Salton | 218 | Terrance Ericks (Gold) ❓ | Go to the Aguilar Apartments on SW 6th Ave in Salton and get up to the high roof of the eastern tower. The Gold card is along the perimeter ledge. | – |
+| [ ] ^ddkvn0 | Salton | 229 | Maximus Goldbart (Deep Red) | Vice City Parking Department garage in Salton, at the chess table out front. The card sits in the table's card holder, so it can be taken without going inside. Sells for about $125. | – |
+| [ ] ^mg5z2o | Salton | 394 | Swallow (Blue) | Salton, the Juliet Terrance Apartments on SW 6th St in the south. Check the picnic table on the front patio along the south side of the building. | – |
+| [ ] ^n31xvl | Salton | 395 | Swallow (Maroon) | Vice City Airport Village train station in western Salton. Head inside to the elevator; the card is tucked behind the fire alarm mounted on the wall next to it. | – |
+| [ ] ^0k6grm | Salton | 26 | Antoine Bello | Salton, beneath the I-97 overpass in the southeast where two basketball courts sit side by side. Between the courts, look for a green bench with a white backpack leaning on it; the card lies next to the bag. | – |
+| [ ] ^20p9gx | Port Vice City | 125 | Ichiro Yamada (Silver) | Vice City, Port Vice City: in the Terminal E baggage and storage room at Port VC Terminal on Gulf St, on the big wooden table just inside the Storage doors. Get in through the open warehouse shutter during the Chapter 5 Doggie Bag mission. | [ ] ^1vb8ja Crowex Ambassador Rose Gold (Port Vice City) |
+| [ ] ^vddsqw | Port Vice City | 160 | Bruce Goosen | Fire Rescue Station No. 35 in Port Vice City. Go through the staff hallway behind reception; the card is on top of the uniform shelving in the corner. | – |
+| [ ] ^9arwyr | VCIA | 286 | Cyrus | Top floor of Park Apartments in eastern VCIA. Enter the second-to-last apartment on the right; the card is on the side of the kitchen fridge. | – |
+| [ ] ^baqmun | VCIA | 471 | Rightwing (Gold) | Found east of VCIA at the Park Apartments. Enter the first-floor unit behind the bench with the teddy bear and look on the table right by the doorway. | – |
+| [ ] ^ne15m2 | VCIA | 177 | Anthony Herndon (Silver) ❓ | Found in the VCIA airport terminal, Vice-Dale County. Go into the room behind the Lost & Found desk and lift the folder on the middle tables. | [ ] ^thhl2n B&G Ark Royal Ashore Black Ceramic (VCIA) |
+| [ ] ^5ayam9 | VCIA | 45 | Otis Adams (Teal) | Inside the central terminal at VCIA in Vice-Dale County, walk along the wall until you reach a black chair; the Teal card lies on the seat. | – |
+| [ ] ^j3bsle | Catalan Key | 174 | Robbie Stine (Bronze) | Vice City: in the garage of a modern white mansion in the gated community on Ocean Sound Rd, south of Catalan Key, lying on top of the workbench. The house with the Light Blonde Wavy Spikes hair magazine is nearby. | – |
+| [ ] ^roktbo | Catalan Key | 259 | Angel (Gold) | Catalan Island, central mansion, on the rooftop railing. The Gold version is separate from the Silver Angel cards, and every one counts toward America's Next Top Hooker, a set of 24 cards. | – |
+| [ ] ^thjviv | Catalan Key | 69 | Dominic Brizzolato (Gold) | Vice City Oceanarium on the northeast side of Catalan Key. Enter the main domed exhibit room and go to the giant shark mouth display; the card sits just below the turtle sign on the wall. | – |
+| [ ] ^92vrog | Gloriana Key | 258 | Judas Sterling | Abandoned bayfront stadium on the south side of Gloriana Key. Climb up onto the stone awning; the card is on a ledge beside a garden gnome. | – |
+| [ ] ^qnhe4t | Gloriana Key | 74 | Anne Florence (Silver) | Gloriana Key, on the top shelf inside a lifeguard boat parked on the eastern beach. Card values run from about $20 to over $1000, with the card colour showing its rarity. | – |
+| [ ] ^wcpm83 | Gloriana Key | 155 | Armando Ibarra Jr. | Gloriana Key, southern lifeguard station, on the desk next to a laptop. counts toward the Liberty City Wrath set (24 cards) and is found here in the Vice City part of the map. | – |
+| [ ] ^hstpx7 | Gloriana Key | 378 | Diddler (Blue) | Gloriana Key, under the bayfront bleachers. Crouch beneath the stands and look on the ground right in front of the storage locker. | – |
+| [ ] ^hzhdr0 | Ocean Beach | 89 | Ian Harris (Dusty Pink) | Ocean Beach, in the Adella Whittaker Condominium, a square apartment block southwest of the WHS shoe store. Go to the top floor and the fifth-floor storage closet, where the card lies on the desk. | – |
+| [ ] ^jvnf6r | Ocean Beach | 90 | Ian Harris (Silver) | On Ocean Beach, find the orange lifeguard stand in the middle of the beach, east of the Ocean View Rooftop Bar. Go inside and check the top wall shelf to pick up the card. | – |
+| [ ] ^hhfnvp | Ocean Beach | 468 | Ratface (Gold) | Vice Beach Police station on Harborside Ave, Ocean Beach. Get onto the roof, then climb the radio tower to its peak to reach the card. | – |
+| [ ] ^ieh8bq | Ocean Beach | 127 | Alexander Avain (Bright Orange) | Ocean Beach, blue-and-white apartment complex at Harborside Ave and Huevo St. Go up to the second-floor balcony outside Apartment 16 and look under the outdoor couch. | – |
+| [ ] ^vp9g1o | Ocean Beach | 133 | Demario Richardson (Silver) | Ocean Beach, large commercial building on Thompson Ave. Climb to the roof and look under a folding chair beside the roof access door. | – |
+| [ ] ^859nmx | Ocean Beach | 116 | Lalo Velasco (Silver) | Ocean Beach, Atlantis Hotel on Shore Dr. Climb to the second-floor exterior walkway between the guest rooms and check the corner of the half wall. | – |
+| [ ] ^pf8wp4 | Ocean Beach | 121 | Seo-Jun Kim | Seo-Jun Kim's card is in Ocean Beach, in the baseball stands of Hummingbird Park, in the north-west corner of the park area. Climb the tall staircase to the top catwalk and look inside the magazine under a chair. | – |
+| [ ] ^yts3w1 | Ocean Beach | 122 | Steven Kendricks | Find the Wheeler Apartments on Atlantic Ave in Ocean Beach and climb up to the highest overlook tower on the building. The card is on the windowsill inside that tower room. | – |
+| [ ] ^n7ub29 | Ocean Beach | 162 | Christian Yee (Navy Blue) | Ocean Beach, red-and-white apartment building on Spirea Ln. Go around to the rear stairwell and check underneath the stairs between the two landings leading to the second floor. | – |
+| [ ] ^aebz1a | Ocean Beach | 166 | James Bowery (Silver) | At Greenwood Tower South in Ocean Beach, take the stairs up a few flights to reach the balcony. The card sits on a chair right beside the glass door. | – |
+| [ ] ^w0kd8t | Ocean Beach | 179 | Carlos Larios (Bronze) | Ocean Beach, baseball diamond in the northwestern corner of the large park. Go into the western dugout and pick the card off the ground next to a gym bag. | – |
+| [ ] ^2czfzl | Ocean Beach | 201 | Damarion Carter (Purple) | On Grape St in Ocean Beach, find the yellow-and-teal apartment building. Go up to the second-floor balcony on the right-hand side; the Purple card sits on top of the railing. | – |
+| [ ] ^0hodtk | Ocean Beach | 226 | Dravy Mease (Yellow) | Ocean Beach, the shipping container on the sand next to the beachfront gym. Walk to the back of the container and look in the top opening of a locker. | – |
+| [ ] ^z7r7hn | Ocean Beach | 228 | Laki Maivia (Silver) | Ocean Beach, light blue apartment rooftop, next to a gym bag. Only the Silver card is here, so look elsewhere for the Bronze versions of Laki Maivia. | – |
+| [ ] ^ubkiij | Ocean Beach | 236 | Rider Butler (Gold) | Inside Hummingbird Park in Ocean Beach, walk to the Hummingbird Park Pool. The Gold card lies at the concrete base of a palm tree right beside the water. | – |
+| [ ] ^mj32ou | Ocean Beach | 392 | Silver Age Betrayal (Blue) | Ocean Beach, the LTD gas station on Seaview Blvd. Enter the employee breakroom at the back; the card is on top of the microwave. | – |
+| [ ] ^7myvdn | Ocean Beach | 261 | Bambi | Western Ocean Beach along Harborside Ave, in the alley behind Ciao Mangione!. Climb the exterior staircase and check the ledge at the very top. | – |
+| [ ] ^rh5ga8 | Ocean Beach | 5 | Elias Delgado (Pink) | Ocean Beach, in the back alley of the yellow condo on Spirea Ln. The card lies on the ground under the side awning, tucked beneath a couch. | – |
+| [ ] ^0rr9ef | Ocean Beach | 53 | Dominic Brizzolato (Bronze) | Ocean Beach, inside the 247 store at Indigo St and Atlantic Ave. Head into the back room and open the safe; the combination comes from robbing the store first. | – |
+| [ ] ^ky8cs7 | Ocean Beach | 72 | Maleek Rivers (Gold) | Vice Beach, at the southern tip of Ocean Beach in the last storage garage by the shoreline. Shove the wooden pallets away from the shutter with a car, open it, then crack or blow the safe sitting on a filing cabinet. | – |
+| [ ] ^tmkyrw | Ocean Beach | 42 | Nicky McVee (Gold) | Ocean Beach, rooftop court of the Beach Rose Apartments. The card sits under the middle basketball hoop, next to a red bag. | – |
+| [ ] ^9s7yz2 | Washington Beach | 154 | Anthony Poke II (Silver) | Washington Beach, the beachfront lifeguard building on the northeast shoreline. The card sits on the outside counter, reachable on foot from the sand. | – |
+| [ ] ^81u45d | Washington Beach | 191 | Si-Woo Choo | Washington Beach, the closed Sandy Snacks kiosk on the sand. Walk around the kiosk and check the ledge that runs along its outside. | – |
+| [ ] ^ckbgrk | Washington Beach | 202 | Damarion Carter (Silver) | Found in Washington Beach at Avast Apartments on Atlantic Ave. Go up to the rooftop courtyard, open the cabinet and take the card from the folder on top. | – |
+| [ ] ^njrpx7 | Washington Beach | 225 | Dravy Mease (Silver) | Washington Beach, yellow-and-teal apartment building on the waterfront off Cubera Ln. Go around to the southern rear side, climb to the second-floor balcony and check the floor in its corner. | – |
+| [ ] ^decxzv | Washington Beach | 263 | Boris (Bronze) | Washington Beach, the 247 store and Xero gas station on Atlantic Ave in the north of the district. Walk into the rear employee breakroom and check the dirty mattress. | – |
+| [ ] ^7akrin | Washington Beach | 34 | Dylan Ezequiel Mack Jr. (Gold) | Washington Beach, highest rooftop of the Amphitrite Apartments, on a book beside an electrical box. appears in this set in several colours, and Gold is the one found here, alongside Bronze and Silver. | – |
+| [ ] ^ntwbzs | Oldby Island | 94 | Oskar Wolff (Silver) | Oldby Island, The Hadley apartments on Oleander Blvd. Find the patio outside a first-floor unit; the card is on its second step. | – |
+| [ ] ^lgnqdb | Oldby Island | 117 | Mario Rugama (Deep Red) ❓ | Rooftops behind the Sole Bros store on Vineyard Dr, Oldby Island. Get onto the middle rooftop and look under the chair beside the roof door. | – |
+| [ ] ^u8gvbl | Oldby Island | 152 | Anthony Poke II (Deep Red) | Ajax Gym on Oldby Island, near Washington Beach. The card is pinned to the corkboard in the upper hallway on the third floor. Reach it through the stairs behind the treadmills off the main weights area, or from the roof, which Lucia can enter during the story. | – |
+| [ ] ^g5zvrf | Vespucci Island | 150 | Noah Marcus (Bronze) | Garage of the yellow mansion on the eastern coast of Vespucci Island. The card is on a folder lying on the pool table. | – |
+| [ ] ^plmryv | Vespucci Island | 124 | Ichiro Yamada (Bronze) | Vespucci Island, cream villa on the south shore of Neptune Cir, in a plastic drawer unit in the messy garage. | – |
+| [ ] ^jm2uee | Vespucci Island | 71 | Anthony Ross (Dusty Pink) | Vice City, Vespucci Island: in the garage of the house just south of the southwest mansion. The card rests on a garage shelf, and the Bubblegum Growler Girlypop standout car can be parked inside as well. | – |
+| [ ] ^z3vkrw | Leaf Links | 102 | Ian Harris (Gold) | Mansion garage on the western side of Delamore Dr in Leaf Links. The card is on the second shelf of the shelving unit inside. | – |
+| [ ] ^3okl59 | Leaf Links | 137 | Lev Volkov (Gold) | Southeastern stretch of Delamore Dr across from Leaf Links. Find the mansion with a basketball court on its front lawn and look under a folding chair on the court. | – |
+| [ ] ^byrs8h | Peacock Bay | 92 | Leon Correo (Silver) | Peacock Bay, at the back of the suites on Emory Ave. Walk up to Room 017; the card is on the corkboard tucked into the corner out front. | – |
+| [ ] ^rvxcdy | Peacock Bay | 472 | Rightwing (Silver) | Found in Peacock Bay in the narrow alley behind Totemica. Follow it to the dead end and take the card off the wooden crate. | – |
+| [ ] ^v309x1 | Peacock Bay | 153 | Anthony Poke II (Navy Blue) | Peacock Bay, a villa on the U-shaped drive that branches off Emory Ave in the southwest. Walk up the driveway; the card lies at the top of the front entrance steps, no entry needed. | – |
+| [ ] ^vsl800 | Peacock Bay | 178 | Aoi Watanabe | Found in Peacock Bay at the mall that holds Nola and the Aurora Theaters. Get to the rooftop tower at the northwest corner and take the card from the top railing. | – |
+| [ ] ^hsynnu | Peacock Bay | 6 | Harold Toye (Light Blue) | Peacock Bay, behind Open Door Immigration Services, next to a garage marked Keep Clear. The card is on the ground under a folding chair. | – |
+| [ ] ^7iblpi | Peacock Bay | 41 | Nicky McVee (Bronze) | The Ortega Rooms hotel on SW 9th St in Peacock Bay. Use the ladder to climb onto the rear rooftop, then look under the white folding chair. | – |
+| [ ] ^5rzl7j | Washington Island | 91 | Leon Correo (Dusty Pink) | Washington Island, Waterfront Suites in the north of the island. Enter the first-floor corner room and look on the middle shelf beside the TV. | – |
+| [ ] ^97qmzb | Washington Island | 43 | Otis Adams (Orange) | Washington Island, at the pink apartment complex on Bonita Ct. Take the outside stairs up to the second floor; the card rests on a balcony railing. | – |
+| [ ] ^cmd5nb | Bluegrass | 97 | Renata Vasquez (Silver) | Bluegrass, cemetery off Cicada Ave. Find the grave marked for Strall Randy; the card rests on top of it beside a potted plant and a soccer ball. | – |
+| [ ] ^1rnpet | Bluegrass | 450 | Diagnosis (Pink) | Billboard over the I-97 in southeastern Bluegrass. Climb up to the maintenance catwalk and walk to the corner. | – |
+| [ ] ^f7oynr | Bluegrass | 232 | Randolph Topolski (Bronze) | Bluegrass, the farm maintenance shed on Farmers Walk in the south. Step inside and look under the folding chair in the corner. | – |
+| [ ] ^y8xjht | Penmarch Isle | 143 | Rion Yapa (Navy Blue) | Penmarch Isle, rear entrance of the Hawthorne Wing at St. Vitus Medical Center, under a blue chair. | – |
+| [ ] ^mxdxtq | Vice-Dale County | 284 | Mario | On the roof of the Vice-Dale Water and Sewage building, where VCIA meets Southside. Climb up and walk along the edge of the roofline to find it. | – |
+| [ ] ^cq41uj | Vice-Dale County | 298 | Nicole | Vice-Dale County, Hamlet, in the top right apartment of the middle row of buildings south of the prison. | – |
+| [ ] ^4rmdsk | Vice-Dale County | 452 | Dr. Placebo (Orange) | West Vice-Dale County, abandoned garage, on a shelf in the storage unit. The Orange version is separate from the Light Blue and Pink Dr. Placebo cards, and every one counts toward Ed Comics Universe, a set of 36 cards. | – |
+| [ ] ^8pavel | Vice-Dale County | 456 | Femi-Nemesis (Silver) | Found in Vice-Dale County east of VCIA, inside the green-and-white mobile home on SW 19th St just southwest of the Pawn City pawn shop. The trailer can be entered; look on the washing machine or the bedroom dresser. | – |
+| [ ] ^2kgttw | Vice-Dale County | 462 | General Surgeon (Light Blue) | Go to the 247 gas station in West Vice-Dale County and walk into the storage garage attached to it. The Light Blue card hangs on the wall-mounted corkboard. | – |
+| [ ] ^pkploz | Vice-Dale County | 197 | Xavier Gomez | Vice-Dale County: Hamlet Car Wash on Vine St in western Hamlet, near Boone Speedway. Go into the staff office; the card is on the side of the fridge. | – |
+| [ ] ^emw3ew | Vice-Dale County | 406 | Illuminaughty (Blue) ❓ | Vice-Dale County, Hamlet: in the leftmost row of two-storey apartment buildings south of the prison. Go up to the top-floor apartment and check the fridge door. | – |
+| [ ] ^je1d62 | Vice-Dale County | 281 | Beverly (Silver) | Vice-Dale County, in a small garage in the northwest of South Vice-Dale County. The Silver version is separate from the Bronze Beverly cards, and every one counts toward America's Next Top Hooker, a set of 24 cards. | – |
+| [ ] ^723jrs | Vice-Dale County | 64 | Manniken Stills | West Vice-Dale County, construction site on Riverbend Rd. Go into the modular reception cabin and check the corkboard in its kitchen area. | – |
+| [ ] ^7jrqft | Vice-Dale County | 68 | Reggie Pierce | Vice-Dale County, Rockridge: on the elevated pedestrian skybridge linking Fleeca Field , the Manatees stadium and the train station, tucked under one of the walkway benches. | – |
+| [ ] ^p9cvwu | Vice-Dale County | 40 | Leroy Rook (Silver) | South Vice-Dale County, Apollo Aggregates warehouse east of Hamlet. Go to the back office of the warehouse; the card is inside the safe on top of the filing cabinets. | – |
 
 #### Jason’s magazine styles (play as Jason)
 
@@ -706,46 +714,46 @@ Every list here is sorted by area (Downtown, Little Cuba, La Perle, Stockyard, R
 
 #### WAiNK spots (38)
 
-| Got | Area | # | Type | Scan |
-| --- | --- | --- | --- | --- |
-| [ ] ^d6ielj | Downtown | 12 | Landmark | Downtown Periscope, lookout tower at Mariner's Highway and Catalan Boulevard |
-| [ ] ^ejfpxw | Downtown | 67 | Sculpture | Leonida Snow, black crossed beams in the park at Mariner's Highway and Catalan Boulevard |
-| [ ] ^p0u0ea | Downtown | 79 | Sculpture | Colossus, bronze pile-of-rocks statue at Marina Vista Circle |
-| [ ] ^j6yuy5 | Downtown | 82 | Sculpture | Pixel Fountain, cube fountain at Catalan Boulevard and South Vice Avenue |
-| [ ] ^f3w9mh | Bayside | 69 | Sculpture | Flam Gummies, giant gummy bears in the water off Panos Plaza |
-| [ ] ^lzundo | VCIA | 2 | Landmark | Vice City Sign, city sign between the lake and the airport |
-| [ ] ^5x84cr | Catalan Key | 31 | Landmark | Courtland Park Stadium, name sign at the tennis stadium entrance (the building doesn't scan) |
-| [ ] ^73hs24 | Catalan Key | 41 | Curiosity | Mermaid Display, tank in the Oceanarium's loading yard warehouse |
-| [ ] ^77diyq | Gloriana Key | 26 | Landmark | Aqua Stadium, long stadium on the bay shore |
-| [ ] ^j9fui1 | Ocean Beach | 52 | Curiosity | Promotional Sand Vehicles, cars built of sand on the beach |
-| [ ] ^ev1rwv | Ocean Beach | 77 | Sculpture | Large Lure, huge fishing lure at the south tip of the park |
-| [ ] ^w1j0br | Ocean Beach | 85 | Sculpture | Neptune Rises, big Neptune under the Flamingo Parkway bridge |
-| [ ] ^tumopp | Ocean Beach | 86 | Sculpture | Vice Museum of Art Sculpture, stack of smiley faces outside the museum |
-| [ ] ^5nlro7 | Ocean Beach | 88 | Sculpture | Princess Robot Bubblegum Statue, three figures at the Y Hotel |
-| [ ] ^a0mmxd | Ocean Beach | 94 | No Flusher tag | Positano Towers, sidewalk in front |
-| [ ] ^cqyyt2 | Ocean Beach | 95 | No Flusher tag | Hathaway Apartments, faint paint by the parked bicycles |
-| [ ] ^tifpqh | Ocean Beach | 96 | No Flusher tag | The Banana Hole bar, sidewalk east of the bar |
-| [ ] ^fc2hs3 | Ocean Beach | 97 | No Flusher tag | Bean Machine Coffee, round manhole cover |
-| [ ] ^mruatz | Ocean Beach | 98 | No Flusher tag | Jollies, sidewalk by the corner pole |
-| [ ] ^xlt612 | Ocean Beach | 99 | No Flusher tag | Luxx Artemis Heights, around a manhole cover |
-| [ ] ^b7qgsg | Ocean Beach | 100 | No Flusher tag | Portside Lane bend, on the road by the blue and white apartments |
-| [ ] ^6a0j0m | Ocean Beach | 101 | No Flusher tag | Maritime Court apartments, sidewalk by the entrance |
-| [ ] ^hkxzt1 | Ocean Beach | 102 | No Flusher tag | Tootsie Katz Shrimp House, square cover by the outdoor tables |
-| [ ] ^ddv4ac | Ocean Beach | 103 | No Flusher tag | Fuji Kitchen, sidewalk by the restaurant |
-| [ ] ^ro9sr9 | Washington Beach | 104 | No Flusher tag | Sea Scoop Cafe, pavement by the entrance |
-| [ ] ^yofpuq | Washington Beach | 106 | No Flusher tag | High Tide Hotel, sidewalk by the hotel |
-| [ ] ^5n87u9 | Washington Beach | 107 | No Flusher tag | Wash Haus, manhole cover by the grass |
-| [ ] ^c0f4ch | Washington Beach | 108 | No Flusher tag | Tan and teal apartments, sidewalk in front |
-| [ ] ^ej0qzz | Oldby Island | 105 | No Flusher tag | Hotel Sapphire, pavement in front |
-| [ ] ^b47vu3 | Dalton Island | 60 | Curiosity | Big Entrance, information plaque below the large sculpture |
-| [ ] ^3xzz91 | Vice-Dale County | 80 | Sculpture | Blanco Memorial, tall monument in the middle of the island |
-| [ ] ^g9cqcw | Vice-Dale County | 91 | Billboard | Peewees Billboard, south of the highway by the ramp |
-| [ ] ^93slca | Unclear | 7 | Landmark | IAA's Friends of Freedom, curved memorial wall in a small park |
-| [ ] ^t0qhsj | Unclear | 21 | Landmark | Dock Ring, big wheel over the bay where the pier ends |
-| [ ] ^0z8akf | Unclear | 28 | Landmark | Sahara Arena, name sign at the entrance (the building doesn't scan) |
-| [ ] ^f98fub | Unclear | 29 | Landmark | Fleeca Field, name sign by the main gate (the building doesn't scan) |
-| [ ] ^tbgb8m | Unclear | 68 | Sculpture | Gimme All Your Oil, giant red pistol pointing at a painting on the ground |
-| [ ] ^t9g4wf | Unclear | 78 | Sculpture | Catalan Blvd Garden, large hand holding a bird in the waterfront park |
+| Got | Area | # | Type | Scan | ⌚ Watch here too |
+| --- | --- | --- | --- | --- | --- |
+| [ ] ^d6ielj | Downtown | 12 | Landmark | Downtown Periscope, lookout tower at Mariner's Highway and Catalan Boulevard | – |
+| [ ] ^ejfpxw | Downtown | 67 | Sculpture | Leonida Snow, black crossed beams in the park at Mariner's Highway and Catalan Boulevard | – |
+| [ ] ^p0u0ea | Downtown | 79 | Sculpture | Colossus, bronze pile-of-rocks statue at Marina Vista Circle | – |
+| [ ] ^j6yuy5 | Downtown | 82 | Sculpture | Pixel Fountain, cube fountain at Catalan Boulevard and South Vice Avenue | – |
+| [ ] ^f3w9mh | Bayside | 69 | Sculpture | Flam Gummies, giant gummy bears in the water off Panos Plaza | – |
+| [ ] ^lzundo | VCIA | 2 | Landmark | Vice City Sign, city sign between the lake and the airport | – |
+| [ ] ^5x84cr | Catalan Key | 31 | Landmark | Courtland Park Stadium, name sign at the tennis stadium entrance (the building doesn't scan) | – |
+| [ ] ^73hs24 | Catalan Key | 41 | Curiosity | Mermaid Display, tank in the Oceanarium's loading yard warehouse | – |
+| [ ] ^77diyq | Gloriana Key | 26 | Landmark | Aqua Stadium, long stadium on the bay shore | – |
+| [ ] ^j9fui1 | Ocean Beach | 52 | Curiosity | Promotional Sand Vehicles, cars built of sand on the beach | – |
+| [ ] ^ev1rwv | Ocean Beach | 77 | Sculpture | Large Lure, huge fishing lure at the south tip of the park | – |
+| [ ] ^w1j0br | Ocean Beach | 85 | Sculpture | Neptune Rises, big Neptune under the Flamingo Parkway bridge | – |
+| [ ] ^tumopp | Ocean Beach | 86 | Sculpture | Vice Museum of Art Sculpture, stack of smiley faces outside the museum | – |
+| [ ] ^5nlro7 | Ocean Beach | 88 | Sculpture | Princess Robot Bubblegum Statue, three figures at the Y Hotel | – |
+| [ ] ^a0mmxd | Ocean Beach | 94 | No Flusher tag | Positano Towers, sidewalk in front | – |
+| [ ] ^cqyyt2 | Ocean Beach | 95 | No Flusher tag | Hathaway Apartments, faint paint by the parked bicycles | – |
+| [ ] ^tifpqh | Ocean Beach | 96 | No Flusher tag | The Banana Hole bar, sidewalk east of the bar | – |
+| [ ] ^fc2hs3 | Ocean Beach | 97 | No Flusher tag | Bean Machine Coffee, round manhole cover | – |
+| [ ] ^mruatz | Ocean Beach | 98 | No Flusher tag | Jollies, sidewalk by the corner pole | – |
+| [ ] ^xlt612 | Ocean Beach | 99 | No Flusher tag | Luxx Artemis Heights, around a manhole cover | [ ] ^nlxoay Crowex Submerge 'Ratface' (Ocean Beach) |
+| [ ] ^b7qgsg | Ocean Beach | 100 | No Flusher tag | Portside Lane bend, on the road by the blue and white apartments | – |
+| [ ] ^6a0j0m | Ocean Beach | 101 | No Flusher tag | Maritime Court apartments, sidewalk by the entrance | – |
+| [ ] ^hkxzt1 | Ocean Beach | 102 | No Flusher tag | Tootsie Katz Shrimp House, square cover by the outdoor tables | – |
+| [ ] ^ddv4ac | Ocean Beach | 103 | No Flusher tag | Fuji Kitchen, sidewalk by the restaurant | – |
+| [ ] ^ro9sr9 | Washington Beach | 104 | No Flusher tag | Sea Scoop Cafe, pavement by the entrance | – |
+| [ ] ^yofpuq | Washington Beach | 106 | No Flusher tag | High Tide Hotel, sidewalk by the hotel | – |
+| [ ] ^5n87u9 | Washington Beach | 107 | No Flusher tag | Wash Haus, manhole cover by the grass | – |
+| [ ] ^c0f4ch | Washington Beach | 108 | No Flusher tag | Tan and teal apartments, sidewalk in front | – |
+| [ ] ^ej0qzz | Oldby Island | 105 | No Flusher tag | Hotel Sapphire, pavement in front | – |
+| [ ] ^b47vu3 | Dalton Island | 60 | Curiosity | Big Entrance, information plaque below the large sculpture | – |
+| [ ] ^3xzz91 | Vice-Dale County | 80 | Sculpture | Blanco Memorial, tall monument in the middle of the island | – |
+| [ ] ^g9cqcw | Vice-Dale County | 91 | Billboard | Peewees Billboard, south of the highway by the ramp | – |
+| [ ] ^93slca | Unclear | 7 | Landmark | IAA's Friends of Freedom, curved memorial wall in a small park | – |
+| [ ] ^t0qhsj | Unclear | 21 | Landmark | Dock Ring, big wheel over the bay where the pier ends | – |
+| [ ] ^0z8akf | Unclear | 28 | Landmark | Sahara Arena, name sign at the entrance (the building doesn't scan) | – |
+| [ ] ^f98fub | Unclear | 29 | Landmark | Fleeca Field, name sign by the main gate (the building doesn't scan) | – |
+| [ ] ^tbgb8m | Unclear | 68 | Sculpture | Gimme All Your Oil, giant red pistol pointing at a painting on the ground | – |
+| [ ] ^t9g4wf | Unclear | 78 | Sculpture | Catalan Blvd Garden, large hand holding a bird in the waterfront park | – |
 
 #### Cocaine flamingos (37 spots)
 
@@ -811,6 +819,8 @@ Not Kenton’s wrecks (you have those). Dive close to each one and it counts.
 :::
 
 ::: 📍 Leonard County: 30 cards, 1 watch, 3 magazines, 3 WAiNK spots, 13 flamingo spots, 1 dive, 4 challenges
+
+⌚ A watch box on an item’s row means a luxury watch is in the same room or building. It’s the same box as in the watches table.
 
 Every list here is sorted by area (Belville, Waning Sands, Vinewood Beach, Little Hardin Island, Richard Barebone, Lake Leonida…), so everything in one place sits together. “Unclear” means the directions don’t name the area.
 
@@ -911,6 +921,8 @@ Not Kenton’s wrecks (you have those). Dive close to each one and it counts.
 :::
 
 ::: 📍 Mount Kalaga (Lummox County): 27 cards, 6 tattoos, 2 watches, 1 magazine, 21 WAiNK spots, 14 flamingo spots, 1 challenge
+
+⌚ A watch box on an item’s row means a luxury watch is in the same room or building. It’s the same box as in the watches table.
 
 Every list here is sorted by area (Grayson, Moreau, Millport, Bonanza, Mount Kalaga, Lake Tallaloko…), so everything in one place sits together. “Unclear” means the directions don’t name the area.
 
