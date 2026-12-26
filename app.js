@@ -85,17 +85,16 @@ async function load(path) {
 function applyTicks() {
   const mine = readTicks()[view.playthrough] || {};
   const showHate = Boolean(PLAYTHROUGHS[view.playthrough].hate);
-  let done = 0;
-  let total = 0;
+  // A box can appear twice (a card in its set chart and on the county route); count it once.
+  const counted = new Map();
   for (const box of document.querySelectorAll('#content input[data-id]')) {
     const ticked = Boolean(mine[box.dataset.id]?.[0]);
     box.checked = ticked;
     box.closest('.task')?.classList.toggle('done', ticked);
-    if (showHate || !box.closest('.hate-only')) {
-      total += 1;
-      if (ticked) done += 1;
-    }
+    if (showHate || !box.closest('.hate-only')) counted.set(box.dataset.id || box, ticked);
   }
+  const total = counted.size;
+  const done = [...counted.values()].filter(Boolean).length;
   $('#progress').textContent = total ? `${done} of ${total} done on this tab` : '';
 }
 

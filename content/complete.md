@@ -501,482 +501,482 @@ Numbers match the [WAiNK checklist](https://pindrop.gg/gta-6/checklists/waink-sc
 Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sell them:** a card counts once you pick it up, and selling one at a pawn shop doesn’t take it off your Progress list ([AllThingsHow](https://allthings.how/gta-6-should-you-sell-collectible-cards/)). Every color version is its own card.
 
 
-🟢 set done · 🔴 not yet. ✅ you have it · ⬜ still to find · ❓ you have this card in one color; tell me which.
+🟢 set done · 🔴 not yet. ✅ you have it · ⬜ still to find · ❓ you have this card in one color; tell me which. **Tick a card when you pick it up:** the box is the same one as in the county route, so ticking either ticks both, and ticks stay saved. When a set is done, tell me and I’ll turn its dot green.
 
 ::: 🔴 Backyard Wrestling (0 of 12)
 
-| Card | Status | Map # | County |
-| --- | --- | --- | --- |
-| Axel Hughes | ⬜ Need | 247 | Ambrosia |
-| Blood Smith | ⬜ Need | 256 | Port Gellhorn |
-| Cherry O'Glade | ⬜ Need | 248 | Leonida Keys |
-| Chico Bonez | ⬜ Need | 257 | Vice City |
-| Chrissy Deangelo | ⬜ Need | 249 | Mount Kalaga |
-| Danny McLean | ⬜ Need | 250 | Leonida Keys |
-| J.D. Wild | ⬜ Need | 251 | Grassrivers |
-| Judas Sterling | ⬜ Need | 258 | Vice City |
-| Katie K | ⬜ Need | 252 | Vice City |
-| L.Heavy | ⬜ Need | 253 | Leonida Keys |
-| Luke X | ⬜ Need | 254 | Mount Kalaga |
-| Shovel | ⬜ Need | 255 | Port Gellhorn |
+| Got | Card | Status | Map # | County |
+| --- | --- | --- | --- | --- |
+| [ ] ^2cfe50 | Axel Hughes | ⬜ Need | 247 | Ambrosia |
+| [ ] ^r0uf8o | Blood Smith | ⬜ Need | 256 | Port Gellhorn |
+| [ ] ^zab7lq | Cherry O'Glade | ⬜ Need | 248 | Leonida Keys |
+| [ ] ^imzdte | Chico Bonez | ⬜ Need | 257 | Vice City |
+| [ ] ^pz7f0u | Chrissy Deangelo | ⬜ Need | 249 | Mount Kalaga |
+| [ ] ^zfv0lu | Danny McLean | ⬜ Need | 250 | Leonida Keys |
+| [ ] ^iujwtm | J.D. Wild | ⬜ Need | 251 | Grassrivers |
+| [ ] ^92vrog | Judas Sterling | ⬜ Need | 258 | Vice City |
+| [ ] ^n5nf6s | Katie K | ⬜ Need | 252 | Vice City |
+| [ ] ^jsx15x | L.Heavy | ⬜ Need | 253 | Leonida Keys |
+| [ ] ^0bsea8 | Luke X | ⬜ Need | 254 | Mount Kalaga |
+| [ ] ^yubjrm | Shovel | ⬜ Need | 255 | Port Gellhorn |
 
 :::
 
 ::: 🔴 Delights Dancers (2 of 18)
 
-| Card | Status | Map # | County |
-| --- | --- | --- | --- |
-| Amber | ⬜ Need | 283 | Leonard County |
-| Chip | ⬜ Need | 299 | Leonida Keys |
-| Cleo | ⬜ Need | 300 | Mount Kalaga |
-| Crystal | ⬜ Need | 289 | Vice City |
-| Cyrus | ⬜ Need | 286 | Vice City |
-| Daisy | ⬜ Need | 295 | Vice City |
-| Harley | ⬜ Need | 285 | Port Gellhorn |
-| Jason | ⬜ Need | 296 | Port Gellhorn |
-| Kandi | ⬜ Need | 292 | Vice City |
-| Lance | ✅ Got | 288 | Vice City |
-| Lucky | ⬜ Need | 294 | Vice City |
-| Mario | ⬜ Need | 284 | Vice City |
-| Nevaeh | ⬜ Need | 287 | Mount Kalaga |
-| Nicole | ⬜ Need | 298 | Vice City |
-| Perla | ⬜ Need | 293 | Vice City |
-| Thelma | ⬜ Need | 297 | Leonida Keys |
-| Tracy | ⬜ Need | 290 | Vice City |
-| Vicki | ✅ Got | 291 | Port Gellhorn |
+| Got | Card | Status | Map # | County |
+| --- | --- | --- | --- | --- |
+| [ ] ^iahfft | Amber | ⬜ Need | 283 | Leonard County |
+| [ ] ^ybplpl | Chip | ⬜ Need | 299 | Leonida Keys |
+| [ ] ^6bbus0 | Cleo | ⬜ Need | 300 | Mount Kalaga |
+| [ ] ^w2spxi | Crystal | ⬜ Need | 289 | Vice City |
+| [ ] ^9arwyr | Cyrus | ⬜ Need | 286 | Vice City |
+| [ ] ^07nf7g | Daisy | ⬜ Need | 295 | Vice City |
+| [ ] ^lrx719 | Harley | ⬜ Need | 285 | Port Gellhorn |
+| [ ] ^k5ajpw | Jason | ⬜ Need | 296 | Port Gellhorn |
+| [ ] ^0236c1 | Kandi | ⬜ Need | 292 | Vice City |
+| ✅ | Lance | ✅ Got | 288 | Vice City |
+| [ ] ^r6xixk | Lucky | ⬜ Need | 294 | Vice City |
+| [ ] ^mxdxtq | Mario | ⬜ Need | 284 | Vice City |
+| [ ] ^r1yvlq | Nevaeh | ⬜ Need | 287 | Mount Kalaga |
+| [ ] ^cq41uj | Nicole | ⬜ Need | 298 | Vice City |
+| [ ] ^9i4pn1 | Perla | ⬜ Need | 293 | Vice City |
+| [ ] ^hl0ji8 | Thelma | ⬜ Need | 297 | Leonida Keys |
+| [ ] ^4gmqlq | Tracy | ⬜ Need | 290 | Vice City |
+| ✅ | Vicki | ✅ Got | 291 | Port Gellhorn |
 
 :::
 
 ::: 🔴 Vice City Flamingos (1 of 24)
 
-| Card | Status | Map # | County |
-| --- | --- | --- | --- |
-| Angel Cienfuegos (Light Blue) | ❓ Which color? | 1 | Port Gellhorn |
-| Angel Cienfuegos (Pink) | ❓ Which color? | 2 | Leonida Keys |
-| Angel Cienfuegos (Silver) | ❓ Which color? | 23 | Leonard County |
-| Bill Norton | ⬜ Need | 3 | Vice City |
-| Charlie Spears | ⬜ Need | 21 | Vice City |
-| Elias Delgado (Light Blue) | ⬜ Need | 4 | Port Gellhorn |
-| Elias Delgado (Pink) | ⬜ Need | 5 | Vice City |
-| Elias Delgado (Silver) | ⬜ Need | 22 | Leonida Keys |
-| Harold Toye (Light Blue) | ⬜ Need | 6 | Vice City |
-| Harold Toye (Pink) | ⬜ Need | 24 | Leonard County |
-| Harold Toye (Silver) | ⬜ Need | 7 | Mount Kalaga |
-| Jude Flores | ⬜ Need | 8 | Leonida Keys |
-| Julian Cruz (Bronze) | ⬜ Need | 9 | Port Gellhorn |
-| Julian Cruz (Gold) | ⬜ Need | 10 | Vice City |
-| Julian Cruz (Silver) | ⬜ Need | 11 | Leonida Keys |
-| Julian Hall | ✅ Got | 12 | Vice City |
-| Mateo Caballero (Bronze) | ❓ Which color? | 13 | Port Gellhorn |
-| Mateo Caballero (Gold) | ❓ Which color? | 14 | Leonida Keys |
-| Mateo Caballero (Silver) | ❓ Which color? | 15 | Vice City |
-| Sammy Woodsworth | ⬜ Need | 20 | Port Gellhorn |
-| Thunder Lee | ⬜ Need | 16 | Leonard County |
-| Ulysses Whitlock (Bronze) | ⬜ Need | 17 | Leonida Keys |
-| Ulysses Whitlock (Gold) | ⬜ Need | 18 | Ambrosia |
-| Ulysses Whitlock (Silver) | ⬜ Need | 19 | Vice City |
+| Got | Card | Status | Map # | County |
+| --- | --- | --- | --- | --- |
+| [ ] ^62lm6e | Angel Cienfuegos (Light Blue) | ❓ Which color? | 1 | Port Gellhorn |
+| [ ] ^rf1xh5 | Angel Cienfuegos (Pink) | ❓ Which color? | 2 | Leonida Keys |
+| [ ] ^he9fmq | Angel Cienfuegos (Silver) | ❓ Which color? | 23 | Leonard County |
+| [ ] ^zy463g | Bill Norton | ⬜ Need | 3 | Vice City |
+| [ ] ^u80qre | Charlie Spears | ⬜ Need | 21 | Vice City |
+| [ ] ^6tne3t | Elias Delgado (Light Blue) | ⬜ Need | 4 | Port Gellhorn |
+| [ ] ^rh5ga8 | Elias Delgado (Pink) | ⬜ Need | 5 | Vice City |
+| [ ] ^lzcoqm | Elias Delgado (Silver) | ⬜ Need | 22 | Leonida Keys |
+| [ ] ^hsynnu | Harold Toye (Light Blue) | ⬜ Need | 6 | Vice City |
+| [ ] ^whv55g | Harold Toye (Pink) | ⬜ Need | 24 | Leonard County |
+| [ ] ^ajcyn4 | Harold Toye (Silver) | ⬜ Need | 7 | Mount Kalaga |
+| [ ] ^fg19rx | Jude Flores | ⬜ Need | 8 | Leonida Keys |
+| [ ] ^88ahnl | Julian Cruz (Bronze) | ⬜ Need | 9 | Port Gellhorn |
+| [ ] ^dni56s | Julian Cruz (Gold) | ⬜ Need | 10 | Vice City |
+| [ ] ^rh5oyz | Julian Cruz (Silver) | ⬜ Need | 11 | Leonida Keys |
+| ✅ | Julian Hall | ✅ Got | 12 | Vice City |
+| [ ] ^h0tbne | Mateo Caballero (Bronze) | ❓ Which color? | 13 | Port Gellhorn |
+| [ ] ^qpy7yy | Mateo Caballero (Gold) | ❓ Which color? | 14 | Leonida Keys |
+| [ ] ^rfyfgh | Mateo Caballero (Silver) | ❓ Which color? | 15 | Vice City |
+| [ ] ^ja525l | Sammy Woodsworth | ⬜ Need | 20 | Port Gellhorn |
+| [ ] ^1sj16k | Thunder Lee | ⬜ Need | 16 | Leonard County |
+| [ ] ^mflwd5 | Ulysses Whitlock (Bronze) | ⬜ Need | 17 | Leonida Keys |
+| [ ] ^4635cp | Ulysses Whitlock (Gold) | ⬜ Need | 18 | Ambrosia |
+| [ ] ^zwvyi3 | Ulysses Whitlock (Silver) | ⬜ Need | 19 | Vice City |
 
 :::
 
 ::: 🔴 Vice City Narcos (1 of 24)
 
-| Card | Status | Map # | County |
-| --- | --- | --- | --- |
-| Andre Stevenson | ⬜ Need | 25 | Leonard County |
-| Antoine Bello | ⬜ Need | 26 | Vice City |
-| Beck R. Heffer (Orange) | ⬜ Need | 27 | Port Gellhorn |
-| Beck R. Heffer (Silver) | ⬜ Need | 28 | Vice City |
-| Beck R. Heffer (Teal) | ⬜ Need | 29 | Vice City |
-| Branko Roncevic | ⬜ Need | 30 | Vice City |
-| Bryson Powers | ✅ Got | 31 | Vice City |
-| Carl Kasey | ⬜ Need | 46 | Leonida Keys |
-| Christoph Schulz | ⬜ Need | 32 | Vice City |
-| Dylan Ezequiel Mack Jr. (Bronze) | ⬜ Need | 33 | Vice City |
-| Dylan Ezequiel Mack Jr. (Gold) | ⬜ Need | 34 | Vice City |
-| Dylan Ezequiel Mack Jr. (Silver) | ⬜ Need | 35 | Leonida Keys |
-| Kyle Lewicki (Orange) | ⬜ Need | 36 | Leonida Keys |
-| Kyle Lewicki (Silver) | ⬜ Need | 37 | Port Gellhorn |
-| Kyle Lewicki (Teal) | ⬜ Need | 38 | Vice City |
-| Leroy Rook (Bronze) | ⬜ Need | 39 | Leonida Keys |
-| Leroy Rook (Gold) | ⬜ Need | 48 | Leonard County |
-| Leroy Rook (Silver) | ⬜ Need | 40 | Vice City |
-| Nicky McVee (Bronze) | ⬜ Need | 41 | Vice City |
-| Nicky McVee (Gold) | ⬜ Need | 42 | Vice City |
-| Nicky McVee (Silver) | ⬜ Need | 47 | Leonida Keys |
-| Otis Adams (Orange) | ⬜ Need | 43 | Vice City |
-| Otis Adams (Silver) | ⬜ Need | 44 | Vice City |
-| Otis Adams (Teal) | ⬜ Need | 45 | Vice City |
+| Got | Card | Status | Map # | County |
+| --- | --- | --- | --- | --- |
+| [ ] ^z1sm2q | Andre Stevenson | ⬜ Need | 25 | Leonard County |
+| [ ] ^0k6grm | Antoine Bello | ⬜ Need | 26 | Vice City |
+| [ ] ^u87ku3 | Beck R. Heffer (Orange) | ⬜ Need | 27 | Port Gellhorn |
+| [ ] ^yojwdl | Beck R. Heffer (Silver) | ⬜ Need | 28 | Vice City |
+| [ ] ^8tlsgi | Beck R. Heffer (Teal) | ⬜ Need | 29 | Vice City |
+| [ ] ^v6qk6g | Branko Roncevic | ⬜ Need | 30 | Vice City |
+| ✅ | Bryson Powers | ✅ Got | 31 | Vice City |
+| [ ] ^ty3npy | Carl Kasey | ⬜ Need | 46 | Leonida Keys |
+| [ ] ^3n9t2t | Christoph Schulz | ⬜ Need | 32 | Vice City |
+| [ ] ^8g9ru7 | Dylan Ezequiel Mack Jr. (Bronze) | ⬜ Need | 33 | Vice City |
+| [ ] ^7akrin | Dylan Ezequiel Mack Jr. (Gold) | ⬜ Need | 34 | Vice City |
+| [ ] ^pd1q7k | Dylan Ezequiel Mack Jr. (Silver) | ⬜ Need | 35 | Leonida Keys |
+| [ ] ^zve9pv | Kyle Lewicki (Orange) | ⬜ Need | 36 | Leonida Keys |
+| [ ] ^2xyhy2 | Kyle Lewicki (Silver) | ⬜ Need | 37 | Port Gellhorn |
+| [ ] ^fnlf0y | Kyle Lewicki (Teal) | ⬜ Need | 38 | Vice City |
+| [ ] ^9vwc7f | Leroy Rook (Bronze) | ⬜ Need | 39 | Leonida Keys |
+| [ ] ^lpdmxa | Leroy Rook (Gold) | ⬜ Need | 48 | Leonard County |
+| [ ] ^p9cvwu | Leroy Rook (Silver) | ⬜ Need | 40 | Vice City |
+| [ ] ^7iblpi | Nicky McVee (Bronze) | ⬜ Need | 41 | Vice City |
+| [ ] ^tmkyrw | Nicky McVee (Gold) | ⬜ Need | 42 | Vice City |
+| [ ] ^8amt7w | Nicky McVee (Silver) | ⬜ Need | 47 | Leonida Keys |
+| [ ] ^97qmzb | Otis Adams (Orange) | ⬜ Need | 43 | Vice City |
+| [ ] ^pbh988 | Otis Adams (Silver) | ⬜ Need | 44 | Vice City |
+| [ ] ^5ayam9 | Otis Adams (Teal) | ⬜ Need | 45 | Vice City |
 
 :::
 
 ::: 🔴 Vice City Manatees (3 of 24)
 
-| Card | Status | Map # | County |
-| --- | --- | --- | --- |
-| Ali Zeidan | ⬜ Need | 49 | Vice City |
-| Anthony Ross (Dusty Pink) | ⬜ Need | 71 | Vice City |
-| Anthony Ross (Green) | ⬜ Need | 50 | Grassrivers |
-| Anthony Ross (Silver) | ⬜ Need | 51 | Vice City |
-| Delord Nathan Alford | ✅ Got | 52 | Leonard County |
-| Dominic Brizzolato (Bronze) | ⬜ Need | 53 | Vice City |
-| Dominic Brizzolato (Gold) | ⬜ Need | 69 | Vice City |
-| Dominic Brizzolato (Silver) | ⬜ Need | 54 | Leonida Keys |
-| George Macklerath (Bronze) | ⬜ Need | 65 | Leonida Keys |
-| George Macklerath (Gold) | ⬜ Need | 66 | Ambrosia |
-| George Macklerath (Silver) | ⬜ Need | 67 | Leonida Keys |
-| Gouwan Marcus | ⬜ Need | 55 | Leonida Keys |
-| Jacob Schneeman | ⬜ Need | 56 | Vice City |
-| John Morgan (Dusty Pink) | ✅ Got | 57 | Vice City |
-| John Morgan (Green) | ✅ Got | 70 | Vice City |
-| John Morgan (Silver) | ⬜ Need | 58 | Leonard County |
-| Maleek Rivers (Bronze) | ⬜ Need | 62 | Ambrosia |
-| Maleek Rivers (Gold) | ⬜ Need | 72 | Vice City |
-| Maleek Rivers (Silver) | ⬜ Need | 63 | Ambrosia |
-| Manniken Stills | ⬜ Need | 64 | Vice City |
-| Reggie Pierce | ⬜ Need | 68 | Vice City |
-| Tusi Taufua (Dusty Pink) | ❓ Which color? | 59 | Vice City |
-| Tusi Taufua (Green) | ❓ Which color? | 60 | Mount Kalaga |
-| Tusi Taufua (Silver) | ❓ Which color? | 61 | Mount Kalaga |
+| Got | Card | Status | Map # | County |
+| --- | --- | --- | --- | --- |
+| [ ] ^cxdqhn | Ali Zeidan | ⬜ Need | 49 | Vice City |
+| [ ] ^jm2uee | Anthony Ross (Dusty Pink) | ⬜ Need | 71 | Vice City |
+| [ ] ^rc3tsc | Anthony Ross (Green) | ⬜ Need | 50 | Grassrivers |
+| [ ] ^teierk | Anthony Ross (Silver) | ⬜ Need | 51 | Vice City |
+| ✅ | Delord Nathan Alford | ✅ Got | 52 | Leonard County |
+| [ ] ^0rr9ef | Dominic Brizzolato (Bronze) | ⬜ Need | 53 | Vice City |
+| [ ] ^thjviv | Dominic Brizzolato (Gold) | ⬜ Need | 69 | Vice City |
+| [ ] ^20al72 | Dominic Brizzolato (Silver) | ⬜ Need | 54 | Leonida Keys |
+| [ ] ^jvshb1 | George Macklerath (Bronze) | ⬜ Need | 65 | Leonida Keys |
+| [ ] ^nkrc2c | George Macklerath (Gold) | ⬜ Need | 66 | Ambrosia |
+| [ ] ^dfhct9 | George Macklerath (Silver) | ⬜ Need | 67 | Leonida Keys |
+| [ ] ^4xji5w | Gouwan Marcus | ⬜ Need | 55 | Leonida Keys |
+| [ ] ^cg5d8u | Jacob Schneeman | ⬜ Need | 56 | Vice City |
+| ✅ | John Morgan (Dusty Pink) | ✅ Got | 57 | Vice City |
+| ✅ | John Morgan (Green) | ✅ Got | 70 | Vice City |
+| [ ] ^nvm9c6 | John Morgan (Silver) | ⬜ Need | 58 | Leonard County |
+| [ ] ^724eob | Maleek Rivers (Bronze) | ⬜ Need | 62 | Ambrosia |
+| [ ] ^ky8cs7 | Maleek Rivers (Gold) | ⬜ Need | 72 | Vice City |
+| [ ] ^yxr9xf | Maleek Rivers (Silver) | ⬜ Need | 63 | Ambrosia |
+| [ ] ^723jrs | Manniken Stills | ⬜ Need | 64 | Vice City |
+| [ ] ^7jrqft | Reggie Pierce | ⬜ Need | 68 | Vice City |
+| [ ] ^35t0rp | Tusi Taufua (Dusty Pink) | ❓ Which color? | 59 | Vice City |
+| [ ] ^l3o6rj | Tusi Taufua (Green) | ❓ Which color? | 60 | Mount Kalaga |
+| [ ] ^gwf2in | Tusi Taufua (Silver) | ❓ Which color? | 61 | Mount Kalaga |
 
 :::
 
 ::: 🔴 Vice City Club De Futbol (0 of 30)
 
-| Card | Status | Map # | County |
-| --- | --- | --- | --- |
-| Anne Florence (Dusty Pink) | ⬜ Need | 73 | Vice City |
-| Anne Florence (Silver) | ⬜ Need | 74 | Vice City |
-| Anne Florence (Teal) | ⬜ Need | 75 | Vice City |
-| Ayokunumi Kasimu | ⬜ Need | 76 | Port Gellhorn |
-| Badge (Bronze) | ⬜ Need | 77 | Vice City |
-| Badge (Dusty Pink) | ⬜ Need | 78 | Vice City |
-| Badge (Gold) | ⬜ Need | 79 | Mount Kalaga |
-| Badge (Silver) | ⬜ Need | 80 | Mount Kalaga |
-| Badge (Teal) | ⬜ Need | 81 | Vice City |
-| Ellie Burke (Dusty Pink) | ⬜ Need | 82 | Leonard County |
-| Ellie Burke (Silver) | ⬜ Need | 83 | Ambrosia |
-| Ellie Burke (Teal) | ⬜ Need | 84 | Vice City |
-| Emma Croydon (Dusty Pink) | ⬜ Need | 85 | Vice City |
-| Emma Croydon (Gold) | ⬜ Need | 86 | Vice City |
-| Emma Croydon (Silver) | ⬜ Need | 87 | Leonard County |
-| Gerry Northgate | ⬜ Need | 88 | Vice City |
-| Ian Harris (Dusty Pink) | ⬜ Need | 89 | Vice City |
-| Ian Harris (Gold) | ⬜ Need | 102 | Vice City |
-| Ian Harris (Silver) | ⬜ Need | 90 | Vice City |
-| Leon Correo (Dusty Pink) | ⬜ Need | 91 | Vice City |
-| Leon Correo (Gold) | ⬜ Need | 101 | Leonida Keys |
-| Leon Correo (Silver) | ⬜ Need | 92 | Vice City |
-| Lupin Juarez | ⬜ Need | 100 | Leonida Keys |
-| Oskar Wolff (Dusty Pink) | ⬜ Need | 93 | Leonida Keys |
-| Oskar Wolff (Silver) | ⬜ Need | 94 | Vice City |
-| Oskar Wolff (Teal) | ⬜ Need | 95 | Leonard County |
-| Renata Vasquez (Dusty Pink) | ⬜ Need | 96 | Vice City |
-| Renata Vasquez (Silver) | ⬜ Need | 97 | Vice City |
-| Renata Vasquez (Teal) | ⬜ Need | 98 | Leonida Keys |
-| Sue Prettyman | ⬜ Need | 99 | Vice City |
+| Got | Card | Status | Map # | County |
+| --- | --- | --- | --- | --- |
+| [ ] ^szf37y | Anne Florence (Dusty Pink) | ⬜ Need | 73 | Vice City |
+| [ ] ^qnhe4t | Anne Florence (Silver) | ⬜ Need | 74 | Vice City |
+| [ ] ^krvm8x | Anne Florence (Teal) | ⬜ Need | 75 | Vice City |
+| [ ] ^6ch7kc | Ayokunumi Kasimu | ⬜ Need | 76 | Port Gellhorn |
+| [ ] ^g9074b | Badge (Bronze) | ⬜ Need | 77 | Vice City |
+| [ ] ^e2g31k | Badge (Dusty Pink) | ⬜ Need | 78 | Vice City |
+| [ ] ^3teod0 | Badge (Gold) | ⬜ Need | 79 | Mount Kalaga |
+| [ ] ^1zsz52 | Badge (Silver) | ⬜ Need | 80 | Mount Kalaga |
+| [ ] ^zypoc0 | Badge (Teal) | ⬜ Need | 81 | Vice City |
+| [ ] ^di9bbl | Ellie Burke (Dusty Pink) | ⬜ Need | 82 | Leonard County |
+| [ ] ^a2tifr | Ellie Burke (Silver) | ⬜ Need | 83 | Ambrosia |
+| [ ] ^yqjpls | Ellie Burke (Teal) | ⬜ Need | 84 | Vice City |
+| [ ] ^fwzaqu | Emma Croydon (Dusty Pink) | ⬜ Need | 85 | Vice City |
+| [ ] ^mcagvc | Emma Croydon (Gold) | ⬜ Need | 86 | Vice City |
+| [ ] ^ixekm7 | Emma Croydon (Silver) | ⬜ Need | 87 | Leonard County |
+| [ ] ^clpjzt | Gerry Northgate | ⬜ Need | 88 | Vice City |
+| [ ] ^hzhdr0 | Ian Harris (Dusty Pink) | ⬜ Need | 89 | Vice City |
+| [ ] ^z3vkrw | Ian Harris (Gold) | ⬜ Need | 102 | Vice City |
+| [ ] ^jvnf6r | Ian Harris (Silver) | ⬜ Need | 90 | Vice City |
+| [ ] ^5rzl7j | Leon Correo (Dusty Pink) | ⬜ Need | 91 | Vice City |
+| [ ] ^o766mw | Leon Correo (Gold) | ⬜ Need | 101 | Leonida Keys |
+| [ ] ^byrs8h | Leon Correo (Silver) | ⬜ Need | 92 | Vice City |
+| [ ] ^n148ox | Lupin Juarez | ⬜ Need | 100 | Leonida Keys |
+| [ ] ^rbyaur | Oskar Wolff (Dusty Pink) | ⬜ Need | 93 | Leonida Keys |
+| [ ] ^ntwbzs | Oskar Wolff (Silver) | ⬜ Need | 94 | Vice City |
+| [ ] ^3kw215 | Oskar Wolff (Teal) | ⬜ Need | 95 | Leonard County |
+| [ ] ^1p0y48 | Renata Vasquez (Dusty Pink) | ⬜ Need | 96 | Vice City |
+| [ ] ^cmd5nb | Renata Vasquez (Silver) | ⬜ Need | 97 | Vice City |
+| [ ] ^coyn14 | Renata Vasquez (Teal) | ⬜ Need | 98 | Leonida Keys |
+| [ ] ^ox2wrd | Sue Prettyman | ⬜ Need | 99 | Vice City |
 
 :::
 
 ::: 🔴 Liberty City Swingers (0 of 24)
 
-| Card | Status | Map # | County |
-| --- | --- | --- | --- |
-| Blake Balls (Bronze) | ⬜ Need | 103 | Mount Kalaga |
-| Blake Balls (Gold) | ⬜ Need | 104 | Ambrosia |
-| Blake Balls (Silver) | ⬜ Need | 105 | Leonida Keys |
-| Christian Delgado | ⬜ Need | 106 | Leonida Keys |
-| Christian Freeman (Deep Red) | ⬜ Need | 107 | Vice City |
-| Christian Freeman (Navy Blue) | ⬜ Need | 108 | Leonida Keys |
-| Christian Freeman (Silver) | ⬜ Need | 109 | Port Gellhorn |
-| Duke King (Deep Red) | ⬜ Need | 110 | Ambrosia |
-| Duke King (Navy Blue) | ⬜ Need | 111 | Vice City |
-| Duke King (Silver) | ⬜ Need | 112 | Leonida Keys |
-| Garth Buxton | ⬜ Need | 113 | Leonard County |
-| Ichiro Yamada (Bronze) | ⬜ Need | 124 | Vice City |
-| Ichiro Yamada (Gold) | ⬜ Need | 123 | Leonard County |
-| Ichiro Yamada (Silver) | ⬜ Need | 125 | Vice City |
-| Juan Carlos Garcia | ⬜ Need | 126 | Vice City |
-| Lalo Velasco (Bronze) | ⬜ Need | 114 | Ambrosia |
-| Lalo Velasco (Gold) | ⬜ Need | 115 | Leonida Keys |
-| Lalo Velasco (Silver) | ⬜ Need | 116 | Vice City |
-| Mario Rugama (Deep Red) | ❓ Which color? | 117 | Vice City |
-| Mario Rugama (Navy Blue) | ❓ Which color? | 118 | Leonard County |
-| Mario Rugama (Silver) | ❓ Which color? | 119 | Mount Kalaga |
-| Ricardo Zamudio | ⬜ Need | 120 | Vice City |
-| Seo-Jun Kim | ⬜ Need | 121 | Vice City |
-| Steven Kendricks | ⬜ Need | 122 | Vice City |
+| Got | Card | Status | Map # | County |
+| --- | --- | --- | --- | --- |
+| [ ] ^fshly7 | Blake Balls (Bronze) | ⬜ Need | 103 | Mount Kalaga |
+| [ ] ^h0akmt | Blake Balls (Gold) | ⬜ Need | 104 | Ambrosia |
+| [ ] ^y37xxn | Blake Balls (Silver) | ⬜ Need | 105 | Leonida Keys |
+| [ ] ^i3fbn0 | Christian Delgado | ⬜ Need | 106 | Leonida Keys |
+| [ ] ^l7e4xu | Christian Freeman (Deep Red) | ⬜ Need | 107 | Vice City |
+| [ ] ^q0m0yu | Christian Freeman (Navy Blue) | ⬜ Need | 108 | Leonida Keys |
+| [ ] ^5miigg | Christian Freeman (Silver) | ⬜ Need | 109 | Port Gellhorn |
+| [ ] ^vm2ozy | Duke King (Deep Red) | ⬜ Need | 110 | Ambrosia |
+| [ ] ^lh84b5 | Duke King (Navy Blue) | ⬜ Need | 111 | Vice City |
+| [ ] ^uvy2vk | Duke King (Silver) | ⬜ Need | 112 | Leonida Keys |
+| [ ] ^w4dj5l | Garth Buxton | ⬜ Need | 113 | Leonard County |
+| [ ] ^plmryv | Ichiro Yamada (Bronze) | ⬜ Need | 124 | Vice City |
+| [ ] ^empcng | Ichiro Yamada (Gold) | ⬜ Need | 123 | Leonard County |
+| [ ] ^20p9gx | Ichiro Yamada (Silver) | ⬜ Need | 125 | Vice City |
+| [ ] ^vxm2j3 | Juan Carlos Garcia | ⬜ Need | 126 | Vice City |
+| [ ] ^8o804e | Lalo Velasco (Bronze) | ⬜ Need | 114 | Ambrosia |
+| [ ] ^ktjtpb | Lalo Velasco (Gold) | ⬜ Need | 115 | Leonida Keys |
+| [ ] ^859nmx | Lalo Velasco (Silver) | ⬜ Need | 116 | Vice City |
+| [ ] ^lgnqdb | Mario Rugama (Deep Red) | ❓ Which color? | 117 | Vice City |
+| [ ] ^mohv0e | Mario Rugama (Navy Blue) | ❓ Which color? | 118 | Leonard County |
+| [ ] ^jkgsi9 | Mario Rugama (Silver) | ❓ Which color? | 119 | Mount Kalaga |
+| [ ] ^qtmr84 | Ricardo Zamudio | ⬜ Need | 120 | Vice City |
+| [ ] ^pf8wp4 | Seo-Jun Kim | ⬜ Need | 121 | Vice City |
+| [ ] ^yts3w1 | Steven Kendricks | ⬜ Need | 122 | Vice City |
 
 :::
 
 ::: 🔴 Liberty City Penetrators (0 of 24)
 
-| Card | Status | Map # | County |
-| --- | --- | --- | --- |
-| Alexander Avain (Bright Orange) | ❓ Which color? | 127 | Vice City |
-| Alexander Avain (Navy Blue) | ❓ Which color? | 128 | Vice City |
-| Alexander Avain (Silver) | ❓ Which color? | 129 | Vice City |
-| Asher Rodriguez | ⬜ Need | 130 | Vice City |
-| D'Angelou Miles | ⬜ Need | 147 | Leonard County |
-| Demario Richardson (Bronze) | ❓ Which color? | 131 | Vice City |
-| Demario Richardson (Gold) | ❓ Which color? | 132 | Port Gellhorn |
-| Demario Richardson (Silver) | ❓ Which color? | 133 | Vice City |
-| Dimitri Petrov | ⬜ Need | 134 | Leonard County |
-| Lamont Berry | ⬜ Need | 135 | Vice City |
-| Lev Volkov (Bronze) | ⬜ Need | 136 | Vice City |
-| Lev Volkov (Gold) | ⬜ Need | 137 | Vice City |
-| Lev Volkov (Silver) | ⬜ Need | 138 | Leonida Keys |
-| Noah Marcus (Bronze) | ⬜ Need | 150 | Vice City |
-| Noah Marcus (Gold) | ⬜ Need | 149 | Leonida Keys |
-| Noah Marcus (Silver) | ⬜ Need | 139 | Vice City |
-| Remy Herbert (Bright Orange) | ❓ Which color? | 140 | Leonida Keys |
-| Remy Herbert (Navy Blue) | ❓ Which color? | 148 | Leonida Keys |
-| Remy Herbert (Silver) | ❓ Which color? | 141 | Vice City |
-| Rion Yapa (Bright Orange) | ❓ Which color? | 142 | Leonard County |
-| Rion Yapa (Navy Blue) | ❓ Which color? | 143 | Vice City |
-| Rion Yapa (Silver) | ❓ Which color? | 144 | Vice City |
-| Taylor Blanc | ⬜ Need | 145 | Vice City |
-| Wenyen Deng | ⬜ Need | 146 | Leonida Keys |
+| Got | Card | Status | Map # | County |
+| --- | --- | --- | --- | --- |
+| [ ] ^ieh8bq | Alexander Avain (Bright Orange) | ❓ Which color? | 127 | Vice City |
+| [ ] ^knyf0j | Alexander Avain (Navy Blue) | ❓ Which color? | 128 | Vice City |
+| [ ] ^xlnx76 | Alexander Avain (Silver) | ❓ Which color? | 129 | Vice City |
+| [ ] ^98wo7u | Asher Rodriguez | ⬜ Need | 130 | Vice City |
+| [ ] ^qif1ob | D'Angelou Miles | ⬜ Need | 147 | Leonard County |
+| [ ] ^oe4m4n | Demario Richardson (Bronze) | ❓ Which color? | 131 | Vice City |
+| [ ] ^t1mf6c | Demario Richardson (Gold) | ❓ Which color? | 132 | Port Gellhorn |
+| [ ] ^vp9g1o | Demario Richardson (Silver) | ❓ Which color? | 133 | Vice City |
+| [ ] ^3a85m8 | Dimitri Petrov | ⬜ Need | 134 | Leonard County |
+| [ ] ^pe3m5e | Lamont Berry | ⬜ Need | 135 | Vice City |
+| [ ] ^0tjmj7 | Lev Volkov (Bronze) | ⬜ Need | 136 | Vice City |
+| [ ] ^3okl59 | Lev Volkov (Gold) | ⬜ Need | 137 | Vice City |
+| [ ] ^i234rj | Lev Volkov (Silver) | ⬜ Need | 138 | Leonida Keys |
+| [ ] ^g5zvrf | Noah Marcus (Bronze) | ⬜ Need | 150 | Vice City |
+| [ ] ^2x1j7g | Noah Marcus (Gold) | ⬜ Need | 149 | Leonida Keys |
+| [ ] ^frzpnd | Noah Marcus (Silver) | ⬜ Need | 139 | Vice City |
+| [ ] ^xepu0i | Remy Herbert (Bright Orange) | ❓ Which color? | 140 | Leonida Keys |
+| [ ] ^37leqm | Remy Herbert (Navy Blue) | ❓ Which color? | 148 | Leonida Keys |
+| [ ] ^2v43jv | Remy Herbert (Silver) | ❓ Which color? | 141 | Vice City |
+| [ ] ^xea9b3 | Rion Yapa (Bright Orange) | ❓ Which color? | 142 | Leonard County |
+| [ ] ^y8xjht | Rion Yapa (Navy Blue) | ❓ Which color? | 143 | Vice City |
+| [ ] ^j2lg1n | Rion Yapa (Silver) | ❓ Which color? | 144 | Vice City |
+| [ ] ^86ojmw | Taylor Blanc | ⬜ Need | 145 | Vice City |
+| [ ] ^4h1ruk | Wenyen Deng | ⬜ Need | 146 | Leonida Keys |
 
 :::
 
 ::: 🔴 Liberty City Wrath (0 of 24)
 
-| Card | Status | Map # | County |
-| --- | --- | --- | --- |
-| Alvin Orlowski | ⬜ Need | 151 | Vice City |
-| Anthony Poke II (Deep Red) | ⬜ Need | 152 | Vice City |
-| Anthony Poke II (Navy Blue) | ⬜ Need | 153 | Vice City |
-| Anthony Poke II (Silver) | ⬜ Need | 154 | Vice City |
-| Armando Ibarra Jr. | ⬜ Need | 155 | Vice City |
-| Atonga Alaalatoa | ⬜ Need | 156 | Leonard County |
-| B'ryan Barnett (Bronze) | ⬜ Need | 157 | Vice City |
-| B'ryan Barnett (Gold) | ⬜ Need | 158 | Vice City |
-| B'ryan Barnett (Silver) | ⬜ Need | 159 | Leonida Keys |
-| Bruce Goosen | ⬜ Need | 160 | Vice City |
-| Christian Yee (Deep Red) | ⬜ Need | 161 | Vice City |
-| Christian Yee (Navy Blue) | ⬜ Need | 162 | Vice City |
-| Christian Yee (Silver) | ⬜ Need | 163 | Leonida Keys |
-| Dartanyon Pearson | ⬜ Need | 173 | Leonida Keys |
-| James Bowery (Deep Red) | ⬜ Need | 164 | Vice City |
-| James Bowery (Navy Blue) | ⬜ Need | 165 | Leonard County |
-| James Bowery (Silver) | ⬜ Need | 166 | Vice City |
-| Robbie Stine (Bronze) | ⬜ Need | 174 | Vice City |
-| Robbie Stine (Gold) | ⬜ Need | 167 | Vice City |
-| Robbie Stine (Silver) | ⬜ Need | 168 | Mount Kalaga |
-| Tayson Briggs | ⬜ Need | 169 | Vice City |
-| Thien Trinh (Bronze) | ⬜ Need | 170 | Mount Kalaga |
-| Thien Trinh (Gold) | ⬜ Need | 171 | Leonida Keys |
-| Thien Trinh (Silver) | ⬜ Need | 172 | Port Gellhorn |
+| Got | Card | Status | Map # | County |
+| --- | --- | --- | --- | --- |
+| [ ] ^zcjdoc | Alvin Orlowski | ⬜ Need | 151 | Vice City |
+| [ ] ^u8gvbl | Anthony Poke II (Deep Red) | ⬜ Need | 152 | Vice City |
+| [ ] ^v309x1 | Anthony Poke II (Navy Blue) | ⬜ Need | 153 | Vice City |
+| [ ] ^9s7yz2 | Anthony Poke II (Silver) | ⬜ Need | 154 | Vice City |
+| [ ] ^wcpm83 | Armando Ibarra Jr. | ⬜ Need | 155 | Vice City |
+| [ ] ^xzb6td | Atonga Alaalatoa | ⬜ Need | 156 | Leonard County |
+| [ ] ^nldrsj | B'ryan Barnett (Bronze) | ⬜ Need | 157 | Vice City |
+| [ ] ^f73p64 | B'ryan Barnett (Gold) | ⬜ Need | 158 | Vice City |
+| [ ] ^tijx3z | B'ryan Barnett (Silver) | ⬜ Need | 159 | Leonida Keys |
+| [ ] ^vddsqw | Bruce Goosen | ⬜ Need | 160 | Vice City |
+| [ ] ^u839a8 | Christian Yee (Deep Red) | ⬜ Need | 161 | Vice City |
+| [ ] ^n7ub29 | Christian Yee (Navy Blue) | ⬜ Need | 162 | Vice City |
+| [ ] ^xbv78b | Christian Yee (Silver) | ⬜ Need | 163 | Leonida Keys |
+| [ ] ^jqond6 | Dartanyon Pearson | ⬜ Need | 173 | Leonida Keys |
+| [ ] ^oyh38g | James Bowery (Deep Red) | ⬜ Need | 164 | Vice City |
+| [ ] ^wmnkpt | James Bowery (Navy Blue) | ⬜ Need | 165 | Leonard County |
+| [ ] ^aebz1a | James Bowery (Silver) | ⬜ Need | 166 | Vice City |
+| [ ] ^j3bsle | Robbie Stine (Bronze) | ⬜ Need | 174 | Vice City |
+| [ ] ^4kv21q | Robbie Stine (Gold) | ⬜ Need | 167 | Vice City |
+| [ ] ^3hwtmy | Robbie Stine (Silver) | ⬜ Need | 168 | Mount Kalaga |
+| [ ] ^zoz8h3 | Tayson Briggs | ⬜ Need | 169 | Vice City |
+| [ ] ^n1qfkd | Thien Trinh (Bronze) | ⬜ Need | 170 | Mount Kalaga |
+| [ ] ^j1nd1e | Thien Trinh (Gold) | ⬜ Need | 171 | Leonida Keys |
+| [ ] ^mknf0n | Thien Trinh (Silver) | ⬜ Need | 172 | Port Gellhorn |
 
 :::
 
 ::: 🔴 Los Santos Corkers (1 of 24)
 
-| Card | Status | Map # | County |
-| --- | --- | --- | --- |
-| Anthony Herndon (Bronze) | ❓ Which color? | 175 | Vice City |
-| Anthony Herndon (Gold) | ❓ Which color? | 176 | Vice City |
-| Anthony Herndon (Silver) | ❓ Which color? | 177 | Vice City |
-| Aoi Watanabe | ⬜ Need | 178 | Vice City |
-| Carlos Larios (Bronze) | ⬜ Need | 179 | Vice City |
-| Carlos Larios (Gold) | ⬜ Need | 180 | Vice City |
-| Carlos Larios (Silver) | ⬜ Need | 181 | Vice City |
-| Franklin Turner (Bronze) | ❓ Which color? | 182 | Leonard County |
-| Franklin Turner (Gold) | ❓ Which color? | 196 | Leonida Keys |
-| Franklin Turner (Silver) | ❓ Which color? | 183 | Leonard County |
-| Jesus De Fuente | ⬜ Need | 184 | Vice City |
-| Jonah Clemmons (Deep Red) | ⬜ Need | 185 | Vice City |
-| Jonah Clemmons (Navy Blue) | ⬜ Need | 186 | Vice City |
-| Jonah Clemmons (Silver) | ⬜ Need | 198 | Leonida Keys |
-| Miguel Ayala | ⬜ Need | 187 | Mount Kalaga |
-| Samuel Buono (Deep Red) | ⬜ Need | 188 | Vice City |
-| Samuel Buono (Navy Blue) | ⬜ Need | 189 | Leonida Keys |
-| Samuel Buono (Silver) | ⬜ Need | 190 | Grassrivers |
-| Si-Woo Choo | ⬜ Need | 191 | Vice City |
-| Terrence Jackson (Deep Red) | ⬜ Need | 192 | Leonard County |
-| Terrence Jackson (Navy Blue) | ⬜ Need | 193 | Vice City |
-| Terrence Jackson (Silver) | ⬜ Need | 194 | Mount Kalaga |
-| Victor Maravilla | ✅ Got | 195 | Port Gellhorn |
-| Xavier Gomez | ⬜ Need | 197 | Vice City |
+| Got | Card | Status | Map # | County |
+| --- | --- | --- | --- | --- |
+| [ ] ^udds5b | Anthony Herndon (Bronze) | ❓ Which color? | 175 | Vice City |
+| [ ] ^67yqk4 | Anthony Herndon (Gold) | ❓ Which color? | 176 | Vice City |
+| [ ] ^ne15m2 | Anthony Herndon (Silver) | ❓ Which color? | 177 | Vice City |
+| [ ] ^vsl800 | Aoi Watanabe | ⬜ Need | 178 | Vice City |
+| [ ] ^w0kd8t | Carlos Larios (Bronze) | ⬜ Need | 179 | Vice City |
+| [ ] ^y3g09z | Carlos Larios (Gold) | ⬜ Need | 180 | Vice City |
+| [ ] ^iy7vns | Carlos Larios (Silver) | ⬜ Need | 181 | Vice City |
+| [ ] ^uw2gei | Franklin Turner (Bronze) | ❓ Which color? | 182 | Leonard County |
+| [ ] ^yjfuxp | Franklin Turner (Gold) | ❓ Which color? | 196 | Leonida Keys |
+| [ ] ^663ame | Franklin Turner (Silver) | ❓ Which color? | 183 | Leonard County |
+| [ ] ^mikwt1 | Jesus De Fuente | ⬜ Need | 184 | Vice City |
+| [ ] ^1lr75x | Jonah Clemmons (Deep Red) | ⬜ Need | 185 | Vice City |
+| [ ] ^cgbznd | Jonah Clemmons (Navy Blue) | ⬜ Need | 186 | Vice City |
+| [ ] ^clh12o | Jonah Clemmons (Silver) | ⬜ Need | 198 | Leonida Keys |
+| [ ] ^vy7fns | Miguel Ayala | ⬜ Need | 187 | Mount Kalaga |
+| [ ] ^2j6vfi | Samuel Buono (Deep Red) | ⬜ Need | 188 | Vice City |
+| [ ] ^z8w22m | Samuel Buono (Navy Blue) | ⬜ Need | 189 | Leonida Keys |
+| [ ] ^sblbrs | Samuel Buono (Silver) | ⬜ Need | 190 | Grassrivers |
+| [ ] ^81u45d | Si-Woo Choo | ⬜ Need | 191 | Vice City |
+| [ ] ^iwlitl | Terrence Jackson (Deep Red) | ⬜ Need | 192 | Leonard County |
+| [ ] ^5mv7ch | Terrence Jackson (Navy Blue) | ⬜ Need | 193 | Vice City |
+| [ ] ^jlnwgb | Terrence Jackson (Silver) | ⬜ Need | 194 | Mount Kalaga |
+| ✅ | Victor Maravilla | ✅ Got | 195 | Port Gellhorn |
+| [ ] ^pkploz | Xavier Gomez | ⬜ Need | 197 | Vice City |
 
 :::
 
 ::: 🔴 Los Santos Panic (2 of 24)
 
-| Card | Status | Map # | County |
-| --- | --- | --- | --- |
-| Carl Camp | ⬜ Need | 220 | Ambrosia |
-| Chibuike Bello (Bronze) | ⬜ Need | 199 | Ambrosia |
-| Chibuike Bello (Gold) | ⬜ Need | 222 | Leonard County |
-| Chibuike Bello (Silver) | ⬜ Need | 200 | Vice City |
-| Damarion Carter (Purple) | ⬜ Need | 201 | Vice City |
-| Damarion Carter (Silver) | ⬜ Need | 202 | Vice City |
-| Damarion Carter (Yellow) | ⬜ Need | 203 | Leonard County |
-| Jackson Belton | ⬜ Need | 204 | Vice City |
-| Jakob Markic (Purple) | ⬜ Need | 205 | Vice City |
-| Jakob Markic (Silver) | ⬜ Need | 206 | Vice City |
-| Jakob Markic (Yellow) | ⬜ Need | 207 | Mount Kalaga |
-| Lloyd Robinson | ✅ Got | 208 | Vice City |
-| Marquise Bernard | ⬜ Need | 209 | Leonida Keys |
-| Nikkander Orlov (Purple) | ⬜ Need | 210 | Leonard County |
-| Nikkander Orlov (Silver) | ⬜ Need | 211 | Leonida Keys |
-| Nikkander Orlov (Yellow) | ⬜ Need | 212 | Vice City |
-| Oluwa Mohammed | ⬜ Need | 213 | Vice City |
-| Quinton Allen (Bronze) | ⬜ Need | 214 | Mount Kalaga |
-| Quinton Allen (Gold) | ⬜ Need | 215 | Port Gellhorn |
-| Quinton Allen (Silver) | ⬜ Need | 216 | Ambrosia |
-| Santiago Lopez | ✅ Got | 221 | Leonida Keys |
-| Terrance Ericks (Bronze) | ❓ Which color? | 217 | Vice City |
-| Terrance Ericks (Gold) | ❓ Which color? | 218 | Vice City |
-| Terrance Ericks (Silver) | ❓ Which color? | 219 | Vice City |
+| Got | Card | Status | Map # | County |
+| --- | --- | --- | --- | --- |
+| [ ] ^280xfw | Carl Camp | ⬜ Need | 220 | Ambrosia |
+| [ ] ^m5heni | Chibuike Bello (Bronze) | ⬜ Need | 199 | Ambrosia |
+| [ ] ^dyeaxv | Chibuike Bello (Gold) | ⬜ Need | 222 | Leonard County |
+| [ ] ^vfb601 | Chibuike Bello (Silver) | ⬜ Need | 200 | Vice City |
+| [ ] ^2czfzl | Damarion Carter (Purple) | ⬜ Need | 201 | Vice City |
+| [ ] ^ckbgrk | Damarion Carter (Silver) | ⬜ Need | 202 | Vice City |
+| [ ] ^ywkmvw | Damarion Carter (Yellow) | ⬜ Need | 203 | Leonard County |
+| [ ] ^jurkmr | Jackson Belton | ⬜ Need | 204 | Vice City |
+| [ ] ^xcp9ds | Jakob Markic (Purple) | ⬜ Need | 205 | Vice City |
+| [ ] ^fpm5zq | Jakob Markic (Silver) | ⬜ Need | 206 | Vice City |
+| [ ] ^tf07du | Jakob Markic (Yellow) | ⬜ Need | 207 | Mount Kalaga |
+| ✅ | Lloyd Robinson | ✅ Got | 208 | Vice City |
+| [ ] ^22av5f | Marquise Bernard | ⬜ Need | 209 | Leonida Keys |
+| [ ] ^qqjhc9 | Nikkander Orlov (Purple) | ⬜ Need | 210 | Leonard County |
+| [ ] ^wa0cgj | Nikkander Orlov (Silver) | ⬜ Need | 211 | Leonida Keys |
+| [ ] ^3udxuw | Nikkander Orlov (Yellow) | ⬜ Need | 212 | Vice City |
+| [ ] ^b4kpei | Oluwa Mohammed | ⬜ Need | 213 | Vice City |
+| [ ] ^vbzn8v | Quinton Allen (Bronze) | ⬜ Need | 214 | Mount Kalaga |
+| [ ] ^3vwhks | Quinton Allen (Gold) | ⬜ Need | 215 | Port Gellhorn |
+| [ ] ^9inqkz | Quinton Allen (Silver) | ⬜ Need | 216 | Ambrosia |
+| ✅ | Santiago Lopez | ✅ Got | 221 | Leonida Keys |
+| [ ] ^oumaao | Terrance Ericks (Bronze) | ❓ Which color? | 217 | Vice City |
+| [ ] ^mukhpv | Terrance Ericks (Gold) | ❓ Which color? | 218 | Vice City |
+| [ ] ^h9dkoq | Terrance Ericks (Silver) | ❓ Which color? | 219 | Vice City |
 
 :::
 
 ::: 🔴 Los Santos Pounders (2 of 24)
 
-| Card | Status | Map # | County |
-| --- | --- | --- | --- |
-| Benjamin Quintana | ⬜ Need | 223 | Ambrosia |
-| Bingo Johnson | ⬜ Need | 244 | Port Gellhorn |
-| Dravy Mease (Deep Red) | ⬜ Need | 224 | Vice City |
-| Dravy Mease (Silver) | ⬜ Need | 225 | Vice City |
-| Dravy Mease (Yellow) | ⬜ Need | 226 | Vice City |
-| Granian Beach | ⬜ Need | 245 | Leonida Keys |
-| Laki Maivia (Bronze) | ✅ Got | 227 | Grassrivers |
-| Laki Maivia (Gold) | ✅ Got | 246 | Vice City |
-| Laki Maivia (Silver) | ⬜ Need | 228 | Vice City |
-| Lionel Taber | ⬜ Need | 243 | Leonida Keys |
-| Maximus Goldbart (Deep Red) | ⬜ Need | 229 | Vice City |
-| Maximus Goldbart (Silver) | ⬜ Need | 230 | Vice City |
-| Maximus Goldbart (Yellow) | ⬜ Need | 231 | Leonard County |
-| Randolph Topolski (Bronze) | ⬜ Need | 232 | Vice City |
-| Randolph Topolski (Gold) | ⬜ Need | 233 | Vice City |
-| Randolph Topolski (Silver) | ⬜ Need | 234 | Port Gellhorn |
-| Rider Butler (Bronze) | ⬜ Need | 235 | Vice City |
-| Rider Butler (Gold) | ⬜ Need | 236 | Vice City |
-| Rider Butler (Silver) | ⬜ Need | 237 | Leonard County |
-| Sione Apa (Deep Red) | ⬜ Need | 238 | Vice City |
-| Sione Apa (Silver) | ⬜ Need | 239 | Vice City |
-| Sione Apa (Yellow) | ⬜ Need | 240 | Mount Kalaga |
-| Tyson Brooks | ⬜ Need | 241 | Leonard County |
-| Zander Paton | ⬜ Need | 242 | Leonard County |
+| Got | Card | Status | Map # | County |
+| --- | --- | --- | --- | --- |
+| [ ] ^t53tit | Benjamin Quintana | ⬜ Need | 223 | Ambrosia |
+| [ ] ^nig7iq | Bingo Johnson | ⬜ Need | 244 | Port Gellhorn |
+| [ ] ^llogm6 | Dravy Mease (Deep Red) | ⬜ Need | 224 | Vice City |
+| [ ] ^njrpx7 | Dravy Mease (Silver) | ⬜ Need | 225 | Vice City |
+| [ ] ^0hodtk | Dravy Mease (Yellow) | ⬜ Need | 226 | Vice City |
+| [ ] ^zey9ug | Granian Beach | ⬜ Need | 245 | Leonida Keys |
+| ✅ | Laki Maivia (Bronze) | ✅ Got | 227 | Grassrivers |
+| ✅ | Laki Maivia (Gold) | ✅ Got | 246 | Vice City |
+| [ ] ^z7r7hn | Laki Maivia (Silver) | ⬜ Need | 228 | Vice City |
+| [ ] ^r0wf3n | Lionel Taber | ⬜ Need | 243 | Leonida Keys |
+| [ ] ^ddkvn0 | Maximus Goldbart (Deep Red) | ⬜ Need | 229 | Vice City |
+| [ ] ^hojbmq | Maximus Goldbart (Silver) | ⬜ Need | 230 | Vice City |
+| [ ] ^in7qrs | Maximus Goldbart (Yellow) | ⬜ Need | 231 | Leonard County |
+| [ ] ^f7oynr | Randolph Topolski (Bronze) | ⬜ Need | 232 | Vice City |
+| [ ] ^7g4jzv | Randolph Topolski (Gold) | ⬜ Need | 233 | Vice City |
+| [ ] ^7yx6by | Randolph Topolski (Silver) | ⬜ Need | 234 | Port Gellhorn |
+| [ ] ^r960m6 | Rider Butler (Bronze) | ⬜ Need | 235 | Vice City |
+| [ ] ^ubkiij | Rider Butler (Gold) | ⬜ Need | 236 | Vice City |
+| [ ] ^tmr98y | Rider Butler (Silver) | ⬜ Need | 237 | Leonard County |
+| [ ] ^ibz792 | Sione Apa (Deep Red) | ⬜ Need | 238 | Vice City |
+| [ ] ^omoaer | Sione Apa (Silver) | ⬜ Need | 239 | Vice City |
+| [ ] ^br8imp | Sione Apa (Yellow) | ⬜ Need | 240 | Mount Kalaga |
+| [ ] ^2zc0da | Tyson Brooks | ⬜ Need | 241 | Leonard County |
+| [ ] ^1be4s1 | Zander Paton | ⬜ Need | 242 | Leonard County |
 
 :::
 
 ::: 🔴 America’s Next Top Hooker (0 of 24)
 
-| Card | Status | Map # | County |
-| --- | --- | --- | --- |
-| Angel (Bronze) | ⬜ Need | 282 | Port Gellhorn |
-| Angel (Gold) | ⬜ Need | 259 | Vice City |
-| Angel (Silver) | ⬜ Need | 260 | Leonida Keys |
-| Bambi | ⬜ Need | 261 | Vice City |
-| Beverly (Bronze) | ⬜ Need | 262 | Leonard County |
-| Beverly (Gold) | ⬜ Need | 280 | Leonida Keys |
-| Beverly (Silver) | ⬜ Need | 281 | Vice City |
-| Boris (Bronze) | ⬜ Need | 263 | Vice City |
-| Boris (Gold) | ⬜ Need | 274 | Leonida Keys |
-| Boris (Silver) | ⬜ Need | 264 | Mount Kalaga |
-| Chastity | ⬜ Need | 265 | Vice City |
-| Crystal | ⬜ Need | 279 | Port Gellhorn |
-| Diego | ⬜ Need | 266 | Vice City |
-| Drake (Bronze) | ❓ Which color? | 278 | Port Gellhorn |
-| Drake (Gold) | ❓ Which color? | 277 | Mount Kalaga |
-| Drake (Silver) | ❓ Which color? | 276 | Leonida Keys |
-| Kalisha (Bronze) | ⬜ Need | 267 | Mount Kalaga |
-| Kalisha (Gold) | ⬜ Need | 275 | Leonida Keys |
-| Kalisha (Silver) | ⬜ Need | 268 | Mount Kalaga |
-| Kalvyn | ⬜ Need | 269 | Vice City |
-| Sapphire (Bronze) | ⬜ Need | 270 | Ambrosia |
-| Sapphire (Gold) | ⬜ Need | 271 | Grassrivers |
-| Sapphire (Silver) | ⬜ Need | 272 | Mount Kalaga |
-| Skyla | ⬜ Need | 273 | Vice City |
+| Got | Card | Status | Map # | County |
+| --- | --- | --- | --- | --- |
+| [ ] ^mfpp71 | Angel (Bronze) | ⬜ Need | 282 | Port Gellhorn |
+| [ ] ^roktbo | Angel (Gold) | ⬜ Need | 259 | Vice City |
+| [ ] ^zmiw9a | Angel (Silver) | ⬜ Need | 260 | Leonida Keys |
+| [ ] ^7myvdn | Bambi | ⬜ Need | 261 | Vice City |
+| [ ] ^cxn9zx | Beverly (Bronze) | ⬜ Need | 262 | Leonard County |
+| [ ] ^i2gba8 | Beverly (Gold) | ⬜ Need | 280 | Leonida Keys |
+| [ ] ^je1d62 | Beverly (Silver) | ⬜ Need | 281 | Vice City |
+| [ ] ^decxzv | Boris (Bronze) | ⬜ Need | 263 | Vice City |
+| [ ] ^kapkxr | Boris (Gold) | ⬜ Need | 274 | Leonida Keys |
+| [ ] ^bs7xi5 | Boris (Silver) | ⬜ Need | 264 | Mount Kalaga |
+| [ ] ^uihzqk | Chastity | ⬜ Need | 265 | Vice City |
+| [ ] ^izycwf | Crystal | ⬜ Need | 279 | Port Gellhorn |
+| [ ] ^ozz7ze | Diego | ⬜ Need | 266 | Vice City |
+| [ ] ^0izpm4 | Drake (Bronze) | ❓ Which color? | 278 | Port Gellhorn |
+| [ ] ^0dfax7 | Drake (Gold) | ❓ Which color? | 277 | Mount Kalaga |
+| [ ] ^fji0hw | Drake (Silver) | ❓ Which color? | 276 | Leonida Keys |
+| [ ] ^qznhj0 | Kalisha (Bronze) | ⬜ Need | 267 | Mount Kalaga |
+| [ ] ^5k92v3 | Kalisha (Gold) | ⬜ Need | 275 | Leonida Keys |
+| [ ] ^8v1xxr | Kalisha (Silver) | ⬜ Need | 268 | Mount Kalaga |
+| [ ] ^srujvv | Kalvyn | ⬜ Need | 269 | Vice City |
+| [ ] ^9bl6gg | Sapphire (Bronze) | ⬜ Need | 270 | Ambrosia |
+| [ ] ^y2eg2y | Sapphire (Gold) | ⬜ Need | 271 | Grassrivers |
+| [ ] ^oif2pw | Sapphire (Silver) | ⬜ Need | 272 | Mount Kalaga |
+| [ ] ^ixpo0v | Skyla | ⬜ Need | 273 | Vice City |
 
 :::
 
 ::: 🔴 The Legend of Ratface (3 of 36)
 
-| Card | Status | Map # | County |
-| --- | --- | --- | --- |
-| Captain Kreuks (Blue) | ⬜ Need | 373 | Vice City |
-| Captain Kreuks (Maroon) | ⬜ Need | 408 | Leonida Keys |
-| Captain Kreuks (Purple) | ⬜ Need | 374 | Vice City |
-| Death of Swallow (Blue) | ⬜ Need | 375 | Leonida Keys |
-| Death of Swallow (Maroon) | ⬜ Need | 376 | Vice City |
-| Death of Swallow (Purple) | ⬜ Need | 377 | Vice City |
-| Diddler (Blue) | ⬜ Need | 378 | Vice City |
-| Diddler (Maroon) | ⬜ Need | 379 | Leonida Keys |
-| Diddler (Purple) | ⬜ Need | 380 | Vice City |
-| Disastrous Duo (Blue) | ⬜ Need | 381 | Ambrosia |
-| Disastrous Duo (Maroon) | ⬜ Need | 382 | Port Gellhorn |
-| Disastrous Duo (Purple) | ⬜ Need | 383 | Leonida Keys |
-| Illuminaughty (Blue) | ❓ Which color? | 406 | Vice City |
-| Illuminaughty (Maroon) | ❓ Which color? | 387 | Vice City |
-| Illuminaughty (Purple) | ❓ Which color? | 388 | Leonard County |
-| Ratface (Blue) | ⬜ Need | 389 | Leonida Keys |
-| Ratface (Maroon) | ⬜ Need | 390 | Leonida Keys |
-| Ratface (Purple) | ⬜ Need | 391 | Mount Kalaga |
-| Silver Age Betrayal (Blue) | ⬜ Need | 392 | Vice City |
-| Silver Age Betrayal (Maroon) | ⬜ Need | 393 | Leonida Keys |
-| Silver Age Betrayal (Purple) | ⬜ Need | 407 | Leonida Keys |
-| Swallow (Blue) | ⬜ Need | 394 | Vice City |
-| Swallow (Maroon) | ⬜ Need | 395 | Vice City |
-| Swallow (Purple) | ⬜ Need | 396 | Port Gellhorn |
-| The Ratster (Blue) | ✅ Got | 397 | Leonida Keys |
-| The Ratster (Maroon) | ⬜ Need | 398 | Mount Kalaga |
-| The Ratster (Purple) | ✅ Got | 399 | Port Gellhorn |
-| Todd Lang (Blue) | ✅ Got | 400 | Vice City |
-| Todd Lang (Maroon) | ⬜ Need | 401 | Leonard County |
-| Todd Lang (Purple) | ⬜ Need | 402 | Leonard County |
-| Wokester (Blue) | ⬜ Need | 403 | Leonida Keys |
-| Wokester (Maroon) | ⬜ Need | 404 | Leonida Keys |
-| Wokester (Purple) | ⬜ Need | 405 | Vice City |
-| iFred (Blue) | ⬜ Need | 384 | Vice City |
-| iFred (Maroon) | ⬜ Need | 385 | Leonida Keys |
-| iFred (Purple) | ⬜ Need | 386 | Vice City |
+| Got | Card | Status | Map # | County |
+| --- | --- | --- | --- | --- |
+| [ ] ^kpwdlq | Captain Kreuks (Blue) | ⬜ Need | 373 | Vice City |
+| [ ] ^sdj4s3 | Captain Kreuks (Maroon) | ⬜ Need | 408 | Leonida Keys |
+| [ ] ^14ylh2 | Captain Kreuks (Purple) | ⬜ Need | 374 | Vice City |
+| [ ] ^n0vpbo | Death of Swallow (Blue) | ⬜ Need | 375 | Leonida Keys |
+| [ ] ^acurwx | Death of Swallow (Maroon) | ⬜ Need | 376 | Vice City |
+| [ ] ^pskstq | Death of Swallow (Purple) | ⬜ Need | 377 | Vice City |
+| [ ] ^hstpx7 | Diddler (Blue) | ⬜ Need | 378 | Vice City |
+| [ ] ^e0kcaw | Diddler (Maroon) | ⬜ Need | 379 | Leonida Keys |
+| [ ] ^rmdk92 | Diddler (Purple) | ⬜ Need | 380 | Vice City |
+| [ ] ^ps2tp6 | Disastrous Duo (Blue) | ⬜ Need | 381 | Ambrosia |
+| [ ] ^6egm0a | Disastrous Duo (Maroon) | ⬜ Need | 382 | Port Gellhorn |
+| [ ] ^wj801m | Disastrous Duo (Purple) | ⬜ Need | 383 | Leonida Keys |
+| [ ] ^emw3ew | Illuminaughty (Blue) | ❓ Which color? | 406 | Vice City |
+| [ ] ^oo6s39 | Illuminaughty (Maroon) | ❓ Which color? | 387 | Vice City |
+| [ ] ^yrqmg7 | Illuminaughty (Purple) | ❓ Which color? | 388 | Leonard County |
+| [ ] ^hixqyr | Ratface (Blue) | ⬜ Need | 389 | Leonida Keys |
+| [ ] ^eqjcdg | Ratface (Maroon) | ⬜ Need | 390 | Leonida Keys |
+| [ ] ^7ute4r | Ratface (Purple) | ⬜ Need | 391 | Mount Kalaga |
+| [ ] ^mj32ou | Silver Age Betrayal (Blue) | ⬜ Need | 392 | Vice City |
+| [ ] ^qx8prv | Silver Age Betrayal (Maroon) | ⬜ Need | 393 | Leonida Keys |
+| [ ] ^ggfn8x | Silver Age Betrayal (Purple) | ⬜ Need | 407 | Leonida Keys |
+| [ ] ^mg5z2o | Swallow (Blue) | ⬜ Need | 394 | Vice City |
+| [ ] ^n31xvl | Swallow (Maroon) | ⬜ Need | 395 | Vice City |
+| [ ] ^ls9573 | Swallow (Purple) | ⬜ Need | 396 | Port Gellhorn |
+| ✅ | The Ratster (Blue) | ✅ Got | 397 | Leonida Keys |
+| [ ] ^lhhw1h | The Ratster (Maroon) | ⬜ Need | 398 | Mount Kalaga |
+| ✅ | The Ratster (Purple) | ✅ Got | 399 | Port Gellhorn |
+| ✅ | Todd Lang (Blue) | ✅ Got | 400 | Vice City |
+| [ ] ^zmufq3 | Todd Lang (Maroon) | ⬜ Need | 401 | Leonard County |
+| [ ] ^7ifuzw | Todd Lang (Purple) | ⬜ Need | 402 | Leonard County |
+| [ ] ^n1lb77 | Wokester (Blue) | ⬜ Need | 403 | Leonida Keys |
+| [ ] ^c2kclx | Wokester (Maroon) | ⬜ Need | 404 | Leonida Keys |
+| [ ] ^emswl8 | Wokester (Purple) | ⬜ Need | 405 | Vice City |
+| [ ] ^490udy | iFred (Blue) | ⬜ Need | 384 | Vice City |
+| [ ] ^7szetu | iFred (Maroon) | ⬜ Need | 385 | Leonida Keys |
+| [ ] ^vb743u | iFred (Purple) | ⬜ Need | 386 | Vice City |
 
 :::
 
 ::: 🔴 Ed Comics Universe (2 of 36)
 
-| Card | Status | Map # | County |
-| --- | --- | --- | --- |
-| Capsule (Light Blue) | ⬜ Need | 445 | Vice City |
-| Capsule (Orange) | ⬜ Need | 446 | Leonard County |
-| Capsule (Pink) | ⬜ Need | 447 | Ambrosia |
-| Diagnosis (Light Blue) | ⬜ Need | 448 | Vice City |
-| Diagnosis (Orange) | ⬜ Need | 449 | Grassrivers |
-| Diagnosis (Pink) | ⬜ Need | 450 | Vice City |
-| Dr. Placebo (Light Blue) | ⬜ Need | 451 | Vice City |
-| Dr. Placebo (Orange) | ⬜ Need | 452 | Vice City |
-| Dr. Placebo (Pink) | ⬜ Need | 453 | Vice City |
-| Femi-Nemesis (Bronze) | ⬜ Need | 454 | Port Gellhorn |
-| Femi-Nemesis (Gold) | ⬜ Need | 455 | Vice City |
-| Femi-Nemesis (Silver) | ⬜ Need | 456 | Vice City |
-| Fornicator (Light Blue) | ⬜ Need | 457 | Port Gellhorn |
-| Fornicator (Orange) | ⬜ Need | 458 | Port Gellhorn |
-| Fornicator (Pink) | ⬜ Need | 459 | Port Gellhorn |
-| Funny Bones (Light Blue) | ⬜ Need | 460 | Vice City |
-| Funny Bones (Orange) | ⬜ Need | 480 | Port Gellhorn |
-| Funny Bones (Pink) | ⬜ Need | 461 | Vice City |
-| General Surgeon (Light Blue) | ⬜ Need | 462 | Vice City |
-| General Surgeon (Orange) | ✅ Got | 463 | Vice City |
-| General Surgeon (Pink) | ✅ Got | 479 | Port Gellhorn |
-| MR.I (Light Blue) | ⬜ Need | 464 | Port Gellhorn |
-| MR.I (Orange) | ⬜ Need | 465 | Vice City |
-| MR.I (Pink) | ⬜ Need | 466 | Vice City |
-| Ratface (Bronze) | ⬜ Need | 467 | Vice City |
-| Ratface (Gold) | ⬜ Need | 468 | Vice City |
-| Ratface (Silver) | ⬜ Need | 469 | Vice City |
-| Rightwing (Bronze) | ⬜ Need | 470 | Leonida Keys |
-| Rightwing (Gold) | ⬜ Need | 471 | Vice City |
-| Rightwing (Silver) | ⬜ Need | 472 | Vice City |
-| Side Effect (Light Blue) | ⬜ Need | 473 | Port Gellhorn |
-| Side Effect (Orange) | ⬜ Need | 474 | Vice City |
-| Side Effect (Pink) | ⬜ Need | 475 | Mount Kalaga |
-| Vaccerine (Light Blue) | ⬜ Need | 476 | Vice City |
-| Vaccerine (Orange) | ⬜ Need | 477 | Leonida Keys |
-| Vaccerine (Pink) | ⬜ Need | 478 | Grassrivers |
+| Got | Card | Status | Map # | County |
+| --- | --- | --- | --- | --- |
+| [ ] ^xe1pmx | Capsule (Light Blue) | ⬜ Need | 445 | Vice City |
+| [ ] ^lwdxcf | Capsule (Orange) | ⬜ Need | 446 | Leonard County |
+| [ ] ^o6yvtp | Capsule (Pink) | ⬜ Need | 447 | Ambrosia |
+| [ ] ^0e6h2r | Diagnosis (Light Blue) | ⬜ Need | 448 | Vice City |
+| [ ] ^vtezh6 | Diagnosis (Orange) | ⬜ Need | 449 | Grassrivers |
+| [ ] ^1rnpet | Diagnosis (Pink) | ⬜ Need | 450 | Vice City |
+| [ ] ^uayp89 | Dr. Placebo (Light Blue) | ⬜ Need | 451 | Vice City |
+| [ ] ^4rmdsk | Dr. Placebo (Orange) | ⬜ Need | 452 | Vice City |
+| [ ] ^8xj15z | Dr. Placebo (Pink) | ⬜ Need | 453 | Vice City |
+| [ ] ^ywkuhw | Femi-Nemesis (Bronze) | ⬜ Need | 454 | Port Gellhorn |
+| [ ] ^t53iam | Femi-Nemesis (Gold) | ⬜ Need | 455 | Vice City |
+| [ ] ^8pavel | Femi-Nemesis (Silver) | ⬜ Need | 456 | Vice City |
+| [ ] ^ov6aa7 | Fornicator (Light Blue) | ⬜ Need | 457 | Port Gellhorn |
+| [ ] ^x5sgie | Fornicator (Orange) | ⬜ Need | 458 | Port Gellhorn |
+| [ ] ^uabue2 | Fornicator (Pink) | ⬜ Need | 459 | Port Gellhorn |
+| [ ] ^y716cd | Funny Bones (Light Blue) | ⬜ Need | 460 | Vice City |
+| [ ] ^299kp8 | Funny Bones (Orange) | ⬜ Need | 480 | Port Gellhorn |
+| [ ] ^lp1suv | Funny Bones (Pink) | ⬜ Need | 461 | Vice City |
+| [ ] ^2kgttw | General Surgeon (Light Blue) | ⬜ Need | 462 | Vice City |
+| ✅ | General Surgeon (Orange) | ✅ Got | 463 | Vice City |
+| ✅ | General Surgeon (Pink) | ✅ Got | 479 | Port Gellhorn |
+| [ ] ^d6yv61 | MR.I (Light Blue) | ⬜ Need | 464 | Port Gellhorn |
+| [ ] ^yepc0i | MR.I (Orange) | ⬜ Need | 465 | Vice City |
+| [ ] ^8c20qo | MR.I (Pink) | ⬜ Need | 466 | Vice City |
+| [ ] ^kz9n5h | Ratface (Bronze) | ⬜ Need | 467 | Vice City |
+| [ ] ^hhfnvp | Ratface (Gold) | ⬜ Need | 468 | Vice City |
+| [ ] ^ov0cjc | Ratface (Silver) | ⬜ Need | 469 | Vice City |
+| [ ] ^0bgkdt | Rightwing (Bronze) | ⬜ Need | 470 | Leonida Keys |
+| [ ] ^baqmun | Rightwing (Gold) | ⬜ Need | 471 | Vice City |
+| [ ] ^rvxcdy | Rightwing (Silver) | ⬜ Need | 472 | Vice City |
+| [ ] ^0pg746 | Side Effect (Light Blue) | ⬜ Need | 473 | Port Gellhorn |
+| [ ] ^djcid1 | Side Effect (Orange) | ⬜ Need | 474 | Vice City |
+| [ ] ^w0o852 | Side Effect (Pink) | ⬜ Need | 475 | Mount Kalaga |
+| [ ] ^ayb7jd | Vaccerine (Light Blue) | ⬜ Need | 476 | Vice City |
+| [ ] ^h3uzo0 | Vaccerine (Orange) | ⬜ Need | 477 | Leonida Keys |
+| [ ] ^311tcr | Vaccerine (Pink) | ⬜ Need | 478 | Grassrivers |
 
 :::
 

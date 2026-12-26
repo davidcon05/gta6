@@ -13,10 +13,9 @@ HAS_ID = re.compile(r"\[ \] \^([a-z0-9]+)")
 
 def main():
     files = sorted(CONTENT.glob("*.md"))
-    found = [i for f in files for i in HAS_ID.findall(f.read_text(encoding="utf-8"))]
-    used = set(found)
-    if len(used) != len(found):
-        raise SystemExit("Two check boxes share an id. Delete one of the ids and run again.")
+    # The same id may appear more than once on purpose (a card in its set chart and on the
+    # county route share one tick), so repeated ids are allowed.
+    used = {i for f in files for i in HAS_ID.findall(f.read_text(encoding="utf-8"))}
 
     def add(match):
         while True:
