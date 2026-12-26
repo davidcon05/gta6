@@ -9,18 +9,18 @@ Based on your Progress screen on December 25. Each run bundles things you can do
 - [ ] ^r2lx04 **1. Quick wins:** Mini golf (2 of 2) is done. Left: the **last video game** (3 of 4; see the table below), the **last unique playlist** (scan its posters with WAiNK; see below), and the **last Papa Audacity mission, The Audacity** (the launch party). Save first, and sell your DacityCoin after the helicopter ride, before the final jump, for $25,250 (see [Stats & quests](#stats)).
 - [ ] ^v9mygo **2. Road trip:** stick-ups (50 of 50) and gang operations are done. Still pick up meditation spots (12) and any stunt jump or bridge you pass (287) as you drive around.
 - [ ] ^9mlk50 **3. Race day (done):** all 30 unique races and the 10 race challenge golds.
-- [ ] ^k961u0 **4. Boat day:** 27 underwater discoveries, plus Kenton’s sets until you have 5 of 7. Kenton’s wrecks alone won’t finish it (see below).
-- [ ] ^gndd3n **5. Shooting ranges:** 40 more golds (2 of 42) at Griffin and Rodgers Ranch. Few places, but a grind.
-- [ ] ^8jes81 **6. Drones:** 41 more time trials (1 of 42) at 14 Top Fun vans, 3 each. Beat par on the first two; the third only needs finishing.
-- [ ] ^h7kt2d **7. Killtelligence day (Jason):** Bret’s 13 remaining target decks (2 of 15). Required for 100%. Study animals with binoculars while you hunt: 54 more (46 of 100).
-- [ ] ^f3lm9w **8. Flamingo day:** shoot 100 cocaine flamingos, the white-beaked lawn ones.
-- [ ] ^w4nk8p **9. WAiNK day:** scan the 91 WAiNK locations you have left.
-- [ ] ^9uu3ie **10. Hangouts:** 5 pool opponents, 90 basketball hoops.
-- [ ] ^qq66n9 **11. Card day:** 15 card sets. Sweep by region, not by set (see the card plan below).
-- [ ] ^c4rd2m **12. Magazine day:** 13 more magazines (17 of 30), books and comics.
+- [ ] ^c4rd2m **4. Tomorrow: magazines and pool.** Finish the magazines, books and comics (17 of 30, so 13 more) and beat 5 pool opponents (0 of 5). Both lists are below; three pool bars sit on your magazine route (Rusty Anchor in Key Lento, Zotico’s in Balsero, Skeeter’s in Hamlet).
+- [ ] ^k961u0 **5. Boat day:** 27 underwater discoveries, plus Kenton’s sets until you have 5 of 7. Kenton’s wrecks alone won’t finish it (see below). While you’re in the water, swim near fish: each new species counts toward Animals Studied.
+- [ ] ^gndd3n **6. Shooting ranges:** 40 more golds (2 of 42) at Griffin and Rodgers Ranch. Few places, but a grind.
+- [ ] ^8jes81 **7. Drones:** 41 more time trials (1 of 42) at 14 Top Fun vans, 3 each. Beat par on the first two; the third only needs finishing.
+- [ ] ^h7kt2d **8. Killtelligence and animals day (Jason):** Bret’s 13 remaining target decks (2 of 15), studying every animal you see with binoculars on the way: 54 more (46 of 100). See the plan below.
+- [ ] ^f3lm9w **9. Flamingo day:** shoot 100 of the 125 cocaine flamingos (0 of 100). Full list by region below.
+- [ ] ^9uu3ie **10. Basketball day:** sink a shot at 90 of the 100 hoops (0 of 90). Full list by region below.
+- [ ] ^w4nk8p **11. WAiNK day:** scan the 91 WAiNK locations you have left.
+- [ ] ^qq66n9 **12. Card day:** 15 card sets. Sweep by region, not by set (see the card plan below).
 - [ ] ^st7l3x **13. Style day:** 40 more styles (30 of 70), mostly tattoo magazines and watches.
 
-Challenges (25 of 70, so 45 left) mostly fill in as you play; check them after the drones (run 6).
+Challenges (25 of 70, so 45 left) mostly fill in as you play; check them after the drones (run 7).
 
 ### How to do them
 
@@ -180,7 +180,7 @@ Sources: [Nerd Burglars](https://nerdburglars.net/gameguides/gta-6-underwater-di
 
 :::
 
-::: Killtelligence day: Bret’s target decks (13 left)
+::: Killtelligence and animals day: Bret’s decks (13 left) and Animals Studied (54 more)
 
 All 15 decks count for 100%. Play as Jason, alone; Bret texts each deck after the last one is handed in at Killtelligence Provisions, his cabin near Mount Kalaga. Use the W-22 for small animals, the Hawk & Little or Mediator for medium ones and the SM-69 for big game. Grouped by region so you can chain them; decks still come one at a time.
 
@@ -204,13 +204,147 @@ All 15 decks count for 100%. Play as Jason, alone; Bret texts each deck after th
 
 Source: [KeenGamer](https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/)
 
+
+#### Will the hunts get you to 100 animals?
+
+Probably not on their own. The 13 decks have about 35 different animals, and some you may have studied already. Animals Studied counts each of the 255 entries once, and every dog breed and cat breed is its own entry. So study these too:
+
+- **Before each kill, study the target** with binoculars (zoom, then hold R1). Killing or skinning doesn’t count; only studying does.
+- **Everything else you see on the way:** birds, deer, raccoons, snakes. The swamps (Buckskin, Grassrivers, Gullet Marsh) and the north countryside have the most kinds.
+- **Grassrivers mangroves:** lots of birds.
+- **Towns:** cats and dogs, each breed counts. Drive slowly through a neighborhood and study every pet.
+- **Boat day:** swim near fish to study them; no rod needed.
+
+Check Progress > Animals after the hunts to see where you are. Sources: [PowerPyx](https://www.powerpyx.com/gta-6-all-animals/) · [eGamers](https://egamers.io/how-to-study-animals-in-gta-6-and-reach-100-of-255-for-full-completion/)
 :::
 
-::: Flamingo day: cocaine flamingos
+::: Flamingo day: all 125 cocaine flamingos (100 needed · you: 0)
 
-Only the white-beaked lawn flamingos have cocaine in them. Shoot one and the notification tells you whether it counted. Guides are still mapping them; front yards and alleys in Port Gellhorn, Key Lento, Watson Bay, Belpoint and La Perle are the known clusters.
+Only white-beaked lawn flamingos have cocaine in them; shoot one and the notification tells you if it counted. You can skip 25, so pass on the awkward ones (in the water, on the lighthouse, in the cave). Vice City and the Keys alone have 67, so start there.
 
-Sources: [Push Square](https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations) · [Final Boss](https://finalboss.io/gta-6-cocaine-flamingo-locations)
+**Leonida Keys:** 1 Belpoint southeast docks; 2 Belpoint big white house, front; 3 Belpoint small white house, corner; 4 Belpoint beach, inside the burning container; 5 Belpoint beach campfire; 6 Belpoint, yellow container in the water; 7 Watson Bay motel trash pile; 8 Key Lento, eccentric house garden; 9 Capri Halloween house garden; 10 Capri, house west of Volcano Coffee Co.; 11 Capri, La Costa; 12 Watson Bay north end, backyard; 13 Abismo Key southeast coast; 14 Key Lento, east of the Rusty Anchor; 15 Key Lento, Surfside Dr white house corner; 16 Key Lento, Sunset Dr lawn; 17 Key Lento rocks, north of The Wonder Whale; 18 Mile Zero, Southwind rock pool; 19 Key Lento west shore, blue house garden; 20 Mile Zero, Southwind stone shack; 21 Belpoint Lighthouse, top; 23 Roadside shop northwest of Capri; 25 Watson Bay alley; 28 South of Shoeless Keys; 30 Shoeless Keys, in the water; 31 Belpoint northern pier; 32 Capri bridge, northeast corner; 33 Capri painted house, west side; 34 Belpoint, tipped-over boat; 73 Riquezas Keys, southwest building.
+
+**Mariana County and Grassrivers:** 22 Permit Keys, Beach Party Site sunflower shack; 24 Southwest Grassrivers, front door; 26 Southeast Grassrivers; 27 Southwest Pelican Valley; 29 Northwest Grassrivers; 35 North Gullet Marsh crate; 74 Cottonmouth Lake sandbar island.
+
+**Vice City:** 36 La Perle, C-shaped building courtyard; 37 Decor District food stalls; 38 Northeast of Catalan Key; 39 Crosstown yellow house; 40 West of Rockridge, river; 41 Crosstown garbage bins; 42 Southside, front of a house; 43 Hamlet, front of a house; 44 Crosstown fence; 45 Balsero, outside Zotico's; 46 Little Cuba basketball hoop; 47 Balsero walkway; 48 Emory Ave, southwest of Peacock Bay; 49 Bayside chess game; 50 Balsero, second one; 51 Washington Beach; 52 Northwest of Tequesta; 53 Southeast Hamlet shoreline; 54 Southwest Southside; 55 Southside, near the hospital; 56 Peacock Bay, Payo Canal; 57 North of Gloriana Key; 58 Tequesta; 59 Northwest of Tequesta, second one; 60 West Vice-Dale County; 61 Ocean Beach; 62 Ocean Beach, second; 63 Ocean Beach, third; 64 West of La Perle, by the drawbridge; 65 Northwest of Hamlet; 66 Rockridge stockroom; 67 Southside, second; 68 Hamlet, near the penitentiary; 69 Shoreline boardwalk; 70 Vespucci Island; 71 Balsero alley bookshelf; 72 Catalan Key souvenir cart.
+
+**Port Gellhorn and Ambrosia:** 83 Fridge in the garbage heap, island west of Port Gellhorn; 84 Yellow bungalow roof; 85 Washburn Ave gnome garden; 86 Trailer park white shed; 87 Ignatius Rd empty pool; 88 South Kelly County restrooms; 89 Island west of Manifest Canyon; 90 Ambrosia porch; 91 Floating in the canal south of Ambrosia; 92 Buckskin Swamp, swamp camp; 93 Southeast of Ambrosia; 94 Southwest of Draper Island; 95 Near Prairie Court; 96 Orchard Ave, south of Port Gellhorn; 97 North of Port Gellhorn; 98 Buckskin Swamp, floating; 99 Avery Inn, by the payphone; 100 Flea market north of Port Gellhorn; 101 Southeast of Ambrosia, second; 102 Southwest of Ambrosia; 103 Ambrosia, Magnolia Rd green house.
+
+**Mount Kalaga:** 75 Featherstone north island, shipwreck patch; 76 Featherstone north island, containers; 77 Featherstone north island, west rock; 78–80 Meerwunder beach (3); 81–82 Meerwunder beach, west of the containers (2); 104 Cave entrance southwest of Hyde Island; 105 Inside that cave; 106 Northeast of Moreau (use Focus); 107 Waterfall; 108 In the water northwest of Bonanza; 109 Fire pit south of Bonanza; 110 In the water north of Bonanza; 111 South of Bonanza; 112 North of Grayson.
+
+**Leonard County:** 113 Little Hardin Island, south end; 114 South of Vinewood Beach; 115 Back yard west of Belville; 116 Garage south of Waning Sands; 117 South of Waning Sands, second; 118 South of Waning Sands, third; 119 Waning Sands; 120 South of Vinewood Beach, second; 121 Richard Barebone State Park, ship hull; 122 Richard Barebone State Park, rock by the wreck; 123 Front lawn west of Belville; 124 Round island north of Lake Leonida; 125 Little Hardin Island, second rocky hole.
+
+Numbers match the [cocaine flamingo checklist](https://game-checklists.com/gta6/cocaine-flamingos-checklist/), which has a map pin for each. Also: [GTA Boss map](https://www.gtaboss.gg/gta-6/collectibles/cocaine-flamingos)
+
+:::
+::: Basketball day: all 100 hoops (90 needed · you: 0)
+
+**Each hoop counts once,** so one basket per hoop; more shots at the same hoop add nothing. Courts with an A and B hoop count as two, which helps: the underpass and rooftop courts in Vice City give 11 in a few blocks. You can skip 10, so skip the five prison hoops (28–31 and 73) and five awkward ones.
+
+| # | Area | Hoop |
+| --- | --- | --- |
+| 1 | Leonida Keys | Key Lento: brown house with fish sign |
+| 2 | Leonida Keys | Key Lento: Ocean Sound Rd condo |
+| 3 | Leonida Keys | Key Lento: Jason's house |
+| 4 | Leonida Keys | Key Lento: Dolphin Dr garage |
+| 5 | Leonida Keys | Key Lento: Peach Palm Dr and Scuttlebutt Dr bend |
+| 6 | Leonida Keys | Key Lento: Sunset Dr North Point |
+| 7 | Leonida Keys | Key Lento: Surfside Dr fenced court |
+| 8 | Leonida Keys | Key Lento: behind The Red Lotus |
+| 9 | Leonida Keys | Mariana County: Jackal's Track and Football Field |
+| 10 | Leonida Keys | Mariana County: Pelican River shack |
+| 11 | Leonida Keys | Mariana County: blue beach house driveway |
+| 12 | Leonida Keys | Mariana County: yellow beach house driveway |
+| 13 | Leonida Keys | Key Lento: beach court |
+| 14 | Leonida Keys | Mariana County: trailer and white garage door |
+| 15 | Leonida Keys | Mariana County: Coconut Cove beach house |
+| 16 | Leonida Keys | Mariana County: yellow house on Clovis Way |
+| 17 | Leonida Keys | Mariana County: northwest Capri villa |
+| 18 | Leonida Keys | Mariana County: Watson Bay beige house |
+| 19 | Vice City | Leaf Links: Delamore Dr court, hoop A |
+| 20 | Vice City | Leaf Links: Delamore Dr court, hoop B |
+| 21 | Vice City | Leaf Links: Delamore Dr driveway hedge |
+| 22 | Vice City | Starfish Island: north mansion court |
+| 23 | Vice City | Peacock Estates: Palladia Ln mansion |
+| 24 | Vice City | Vespucci Island villa, garage side |
+| 25 | Vice City | Vespucci Island villa, above garage |
+| 26 | Vice City | Catalan Island villa driveway corner |
+| 27 | Vice City | Hamlet: courtyard |
+| 28 | Vice City | Hamlet Prison: east courtyard, hoop A |
+| 29 | Vice City | Hamlet Prison: east courtyard, hoop B |
+| 30 | Vice City | Hamlet Prison: west courtyard, hoop A |
+| 31 | Vice City | Hamlet Prison: west courtyard, hoop B |
+| 32 | Vice City | City of Vice Fire Station wall hoop |
+| 33 | Vice City | Vice-Dale Fire Rescue Station |
+| 34 | Vice City | Bare With Me Gentleman's Club roof |
+| 35 | Vice City | Eris Store |
+| 36 | Vice City | Hummingbird Park, Ocean Beach |
+| 37 | Vice City | Washington Beach rooftop court, hoop A |
+| 38 | Vice City | Washington Beach rooftop court, hoop B |
+| 39 | Vice City | Slator Towing chop shop |
+| 40 | Vice City | Port Vice City corner court, hoop A |
+| 41 | Vice City | Port Vice City corner court, hoop B |
+| 42 | Vice City | Starfish Island: south beige villa |
+| 43 | Vice City | Southside: Kamar Devon Community Center |
+| 44 | Vice City | Gloriana Key: Vice Rowing Club |
+| 45 | Vice City | Vice-Dale apartment parking grass patch |
+| 46 | Vice City | Vice-Dale green house gazebo yard |
+| 47 | Vice City | Vice-Dale apartment courtyard picnic table |
+| 48 | Vice City | Vice-Dale welfare facilities walkway |
+| 49 | Vice City | Vice-Dale mansion with two brown garage doors |
+| 50 | Vice City | Vice-Dale Oceanarium maintenance yard |
+| 51 | Vice City | Starfish Island: north mansion garage |
+| 52 | Vice City | First underpass, court 1, hoop A |
+| 53 | Vice City | First underpass, court 1, hoop B |
+| 54 | Vice City | First underpass, court 2, hoop A |
+| 55 | Vice City | First underpass, court 2, hoop B |
+| 56 | Vice City | Second underpass, court 1, hoop A |
+| 57 | Vice City | Second underpass, court 1, hoop B |
+| 58 | Vice City | Second underpass, court 2, hoop A |
+| 59 | Vice City | Second underpass, court 2, hoop B |
+| 60 | Vice City | Stairwell rooftop courts, hoop A |
+| 61 | Vice City | Stairwell rooftop courts, hoop B |
+| 62 | Vice City | Stairwell rooftop courts, hoop C |
+| 63 | Vice City | Vice-Dale mansion driveway, far right |
+| 64 | Vice City | Vice-Dale small blue house, driveway end |
+| 65 | Vice City | Vice-Dale yellow house, driveway end |
+| 66 | Vice City | Vice-Dale small blue house, driveway corner |
+| 67 | Vice City | Vice-Dale Samba Pl courtyard |
+| 68 | Leonard County | Waning Sands: Mamey Cir north |
+| 72 | Leonard County | Baller World |
+| 75 | Leonard County | Lake Park, court 1, hoop A |
+| 76 | Leonard County | Lake Park, court 1, hoop B |
+| 77 | Leonard County | Lake Park, court 2, hoop A |
+| 78 | Leonard County | Lake Park, court 2, hoop B |
+| 83 | Leonard County | Pink gated villa court |
+| 84 | Leonard County | Arched white villa |
+| 85 | Leonard County | Potted plant cul-de-sac |
+| 86 | Leonard County | Golf cart mansion |
+| 87 | Leonard County | White house driveway |
+| 89 | Leonard County | Blue and white house garage |
+| 90 | Leonard County | Light blue house garage door |
+| 91 | Leonard County | Yellow villa courtyard |
+| 69 | Port Gellhorn and Ambrosia | Port Gellhorn trailer park |
+| 70 | Port Gellhorn and Ambrosia | South Port Gellhorn |
+| 71 | Port Gellhorn and Ambrosia | Avery Allen & Co. Aviation Services |
+| 73 | Port Gellhorn and Ambrosia | Leonida State Prison yard |
+| 88 | Port Gellhorn and Ambrosia | Ambrosia flagpole garage |
+| 92 | Port Gellhorn and Ambrosia | Ambrosia dead-end white garage door |
+| 93 | Port Gellhorn and Ambrosia | Ambrosia two-story house driveway |
+| 94 | Port Gellhorn and Ambrosia | Single court, hoop A |
+| 95 | Port Gellhorn and Ambrosia | Single court, hoop B |
+| 96 | Port Gellhorn and Ambrosia | Twin courts, court 1, hoop A |
+| 97 | Port Gellhorn and Ambrosia | Twin courts, court 1, hoop B |
+| 98 | Port Gellhorn and Ambrosia | Twin courts, court 2, hoop A |
+| 99 | Port Gellhorn and Ambrosia | Twin courts, court 2, hoop B |
+| 100 | Port Gellhorn and Ambrosia | Ambrosia side driveway |
+| 74 | Mount Kalaga | Overkeel Boatyard |
+| 79 | Mount Kalaga | Green house on Chestnut Dr |
+| 80 | Mount Kalaga | House with dogs |
+| 81 | Mount Kalaga | Red roadside shed |
+| 82 | Mount Kalaga | Stone Hill Sawmill wall |
+
+Numbers match the [basketball hoops checklist](https://game-checklists.com/gta6/basketball-hoops-checklist/), which has a map pin for each.
 
 :::
 
@@ -246,17 +380,70 @@ Sources: [card checklist](https://game-checklists.com/gta6/card-sets-checklist/)
 
 :::
 
-::: Easiest magazines, books and comics (13 more needed)
+::: Tomorrow: magazines, books and comics (13 more · you: 17 of 30)
 
-You have 17 of 30. These are in the open and not tied to a chapter; skip any you already have.
+34 items count and you need any 30, so you can skip 4. The game doesn’t show which you have, so check Progress > Collections first and skip anything listed. Where the first spot was a story location you can’t go back to, the backup copy is given instead.
 
-- **La Perle, Xero Food Mart rack:** Ratface and Special Friends Force.
-- **Port Gellhorn:** The Johnsons (Alpha Gas); Dicked Down Deep in Space (trailer northwest of the station garage).
-- **Key Lento:** RX Men (247 store rack); Peche (southeast party house); Trigger Happy (Sunset Dr beach house).
-- **Elsewhere:** Bombazo! (Ron Stop’n’Snack, Oldby Island); Drive Shaft (Dolos car rental lot, Crosstown); Manly Gaze (Farmer Scrumpy’s Orchard, Kelly County); The Cowboy’s Prayer (Grayson Motel, Mount Kalaga).
-- **Book swaps (7, outdoor shelves):** Waning Sands, Key Lento (Dolphin Dr), Watson Bay, Southside, Vespucci, Ambrosia, Capri.
+**Key Lento and the Keys**
+- RX Men: magazine stand, 247 store, Key Lento
+- Trigger Happy: dining table, beach house on Sunset Dr
+- Peche: Southeast Party House
+- Killer Prom (book swap): turtle-shaped shelf, Dolphin Dr, northeast Key Lento
+- Orca A Whole Different Animal: Chicky’s Tiki Bar, south of Southwind
+- Remote Strike: dock building northeast of Chicky’s Tiki Bar
+- The Wizard’s Ruin (book swap): Beaumont Ave and Longship Dr, Watson Bay
+- Badlands Revenge (book swap): Fortuna St and Viola St, downtown Capri
+- Two Pricks in the Bush: Capri house on the northwest road
 
-Source: [magazine checklist](https://game-checklists.com/gta6/magazines-books-comics-checklist/)
+**Vice City**
+- Ratface and Special Friends Force: Xero Food Mart rack, La Perle
+- Ashes of Glory: house north of Tyrone’s apartment, La Perle
+- BOMBAZO!: Ron Stop’n’Snack rack, Oldby Island
+- Drive Shaft: Dolos Exotic Car Rental lot, Crosstown
+- High Rollerz: Jack of Hearts, 2nd floor hallway, Crosstown
+- Body Copy: 247 store, Hamlet
+- Law and Litigation in Leonida: Hamlet, middle apartment west of Mariana’s Cafeteria, 2nd floor left
+- Passion B.C.: motel east of Fast Cash, Little Cuba
+- Wizard Wang: Dr Froogal, Stockyard
+- Lights, Camera, Affirmative Action: Pegassi Residences penthouse level 3, Tequesta Retreat
+- Lethal By Design: 3rd-floor northeast apartment, Ocean Beach
+- Endowed: glass-walled house, Vespucci Island
+- Goodnight, Dollface (book swap): Neptune Cir and Rialto Cswy, Vespucci Island
+- Thighlander (book swap): SW 3rd Ave and SW 12th Ave, Southside
+
+**Port Gellhorn and Kelly County**
+- The Johnsons: magazine stand, Alpha Gas, Gellhorn
+- Dicked Down Deep in Space: trailer northwest of Port Gellhorn Station Garage
+- Off the Hook: trailer south of the Kolt stash house
+- 11:59 Survivalist Culture: Eager Beaver Express
+- Manly Gaze: Farmer Scrumpy’s Orchard, Manifest Canyon, on a barrel behind the tractor
+
+**Leonard County, Ambrosia and Mount Kalaga**
+- Foiled: unlocked garage west of Andy’s house, Belville
+- Help Me Help You Help Me: house north of Peewees, Belville
+- Outback Gas Junkie (book swap): cream house on Mamey Cir, Waning Sands
+- Humanity vs Space (book swap): Reservoir St, Lake Leonida shore
+- The Cowboy’s Prayer is to Die Young: Grayson Motel reception, Moreau
+
+Source: [magazines checklist](https://game-checklists.com/gta6/magazines-books-comics-checklist/)
+
+:::
+
+::: Tomorrow: pool opponents (5 of 7 needed · you: 0)
+
+You have to beat each one. Any 5 count.
+
+| Bar | Where | Table |
+| --- | --- | --- |
+| The Rusty Anchor | Key Lento | Not always there; come back later if not |
+| Zotico’s | West edge of Balsero, Vice City | East side of the bar |
+| Skeeter’s | South edge of Hamlet | South side |
+| Delights Cabaret | Port Gellhorn | Center of the club |
+| Kowaachobee Cafe & Bar | Buckskin Swamp, off the highway | West side |
+| The Thirsty Wolf | Northwest edge of Belville | North side |
+| Jacob’s Tavern | East Millport, by the Pay ’n’ Spray | North side |
+
+Source: [PowerPyx](https://powerpyx.com/gta-6-all-pool-opponent-locations)
 
 :::
 
