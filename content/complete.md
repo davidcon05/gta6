@@ -17,7 +17,7 @@ Based on your Progress screen on December 25. Each run bundles things you can do
 - [ ] ^f3lm9w **9. Flamingo day:** shoot 100 of the 125 cocaine flamingos (0 of 100). Full list by region below.
 - [ ] ^9uu3ie **10. Basketball day:** sink a shot at 90 of the 100 hoops (0 of 90). Full list by region below.
 - [ ] ^w4nk8p **11. WAiNK day:** scan 91 more WAiNK locations (9 of 100). Full list by county below.
-- [ ] ^qq66n9 **12. Card day:** 15 card sets, 369 cards left. Card-by-card list below, county by county; the last county finishes the last sets.
+- [ ] ^qq66n9 **12. Card day:** 15 card sets, 355 cards left. Each set has its own chart, plus a county-by-county route below.
 - [ ] ^st7l3x **13. Style day:** 40 more styles (30 of 70): Jason’s 13 magazines, 15 tattoo magazines and 21 watches, minus 9 you can skip. Full lists below.
 
 Challenges (25 of 70, so 45 left) mostly fill in as you play; check them after the drones (run 7).
@@ -494,15 +494,497 @@ Numbers match the [WAiNK checklist](https://pindrop.gg/gta-6/checklists/waink-sc
 
 :::
 
-::: Card day: card by card, county by county (15 of 18 sets · you: 0 sets, 3 cards)
+#### Card day: your 15 sets (you: 0 of 15 done)
 
 **Do these 15 sets:** all 13 small ones plus **Ratface** and **Ed Comics**, the two 36-card sets with the most cards in Vice City. **Skip** Right Wing, Jack of Hearts and Nine1Nine; their cards are spread over the whole map.
 
-That’s 369 cards still to find (372 minus the 3 you have). Go county by county in this order and every set finishes in the county listed under “Sets you finish here”, so by the last county you’re done. Tick each card as you get it; tell me which ones you already have and I’ll take them off the list.
+Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sell them:** a card counts once you pick it up, and selling one at a pawn shop doesn’t take it off your Progress list ([AllThingsHow](https://allthings.how/gta-6-should-you-sell-collectible-cards/)). Every color version is its own card.
 
-Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sell them:** a card counts once you pick it up, and selling one at a pawn shop doesn’t take it off your Progress list ([AllThingsHow](https://allthings.how/gta-6-should-you-sell-collectible-cards/)).
 
-#### Vice City (188 cards)
+🟢 set done · 🔴 not yet. ✅ you have it · ⬜ still to find · ❓ you have this card in one color; tell me which.
+
+::: 🔴 Backyard Wrestling (0 of 12)
+
+| Card | Status | Map # | County |
+| --- | --- | --- | --- |
+| Axel Hughes | ⬜ Need | 247 | Ambrosia |
+| Blood Smith | ⬜ Need | 256 | Port Gellhorn |
+| Cherry O'Glade | ⬜ Need | 248 | Leonida Keys |
+| Chico Bonez | ⬜ Need | 257 | Vice City |
+| Chrissy Deangelo | ⬜ Need | 249 | Mount Kalaga |
+| Danny McLean | ⬜ Need | 250 | Leonida Keys |
+| J.D. Wild | ⬜ Need | 251 | Grassrivers |
+| Judas Sterling | ⬜ Need | 258 | Vice City |
+| Katie K | ⬜ Need | 252 | Vice City |
+| L.Heavy | ⬜ Need | 253 | Leonida Keys |
+| Luke X | ⬜ Need | 254 | Mount Kalaga |
+| Shovel | ⬜ Need | 255 | Port Gellhorn |
+
+:::
+
+::: 🔴 Delights Dancers (2 of 18)
+
+| Card | Status | Map # | County |
+| --- | --- | --- | --- |
+| Amber | ⬜ Need | 283 | Leonard County |
+| Chip | ⬜ Need | 299 | Leonida Keys |
+| Cleo | ⬜ Need | 300 | Mount Kalaga |
+| Crystal | ⬜ Need | 289 | Vice City |
+| Cyrus | ⬜ Need | 286 | Vice City |
+| Daisy | ⬜ Need | 295 | Vice City |
+| Harley | ⬜ Need | 285 | Port Gellhorn |
+| Jason | ⬜ Need | 296 | Port Gellhorn |
+| Kandi | ⬜ Need | 292 | Vice City |
+| Lance | ✅ Got | 288 | Vice City |
+| Lucky | ⬜ Need | 294 | Vice City |
+| Mario | ⬜ Need | 284 | Vice City |
+| Nevaeh | ⬜ Need | 287 | Mount Kalaga |
+| Nicole | ⬜ Need | 298 | Vice City |
+| Perla | ⬜ Need | 293 | Vice City |
+| Thelma | ⬜ Need | 297 | Leonida Keys |
+| Tracy | ⬜ Need | 290 | Vice City |
+| Vicki | ✅ Got | 291 | Port Gellhorn |
+
+:::
+
+::: 🔴 Vice City Flamingos (1 of 24)
+
+| Card | Status | Map # | County |
+| --- | --- | --- | --- |
+| Angel Cienfuegos (Light Blue) | ❓ Which color? | 1 | Port Gellhorn |
+| Angel Cienfuegos (Pink) | ❓ Which color? | 2 | Leonida Keys |
+| Angel Cienfuegos (Silver) | ❓ Which color? | 23 | Leonard County |
+| Bill Norton | ⬜ Need | 3 | Vice City |
+| Charlie Spears | ⬜ Need | 21 | Vice City |
+| Elias Delgado (Light Blue) | ⬜ Need | 4 | Port Gellhorn |
+| Elias Delgado (Pink) | ⬜ Need | 5 | Vice City |
+| Elias Delgado (Silver) | ⬜ Need | 22 | Leonida Keys |
+| Harold Toye (Light Blue) | ⬜ Need | 6 | Vice City |
+| Harold Toye (Pink) | ⬜ Need | 24 | Leonard County |
+| Harold Toye (Silver) | ⬜ Need | 7 | Mount Kalaga |
+| Jude Flores | ⬜ Need | 8 | Leonida Keys |
+| Julian Cruz (Bronze) | ⬜ Need | 9 | Port Gellhorn |
+| Julian Cruz (Gold) | ⬜ Need | 10 | Vice City |
+| Julian Cruz (Silver) | ⬜ Need | 11 | Leonida Keys |
+| Julian Hall | ✅ Got | 12 | Vice City |
+| Mateo Caballero (Bronze) | ❓ Which color? | 13 | Port Gellhorn |
+| Mateo Caballero (Gold) | ❓ Which color? | 14 | Leonida Keys |
+| Mateo Caballero (Silver) | ❓ Which color? | 15 | Vice City |
+| Sammy Woodsworth | ⬜ Need | 20 | Port Gellhorn |
+| Thunder Lee | ⬜ Need | 16 | Leonard County |
+| Ulysses Whitlock (Bronze) | ⬜ Need | 17 | Leonida Keys |
+| Ulysses Whitlock (Gold) | ⬜ Need | 18 | Ambrosia |
+| Ulysses Whitlock (Silver) | ⬜ Need | 19 | Vice City |
+
+:::
+
+::: 🔴 Vice City Narcos (1 of 24)
+
+| Card | Status | Map # | County |
+| --- | --- | --- | --- |
+| Andre Stevenson | ⬜ Need | 25 | Leonard County |
+| Antoine Bello | ⬜ Need | 26 | Vice City |
+| Beck R. Heffer (Orange) | ⬜ Need | 27 | Port Gellhorn |
+| Beck R. Heffer (Silver) | ⬜ Need | 28 | Vice City |
+| Beck R. Heffer (Teal) | ⬜ Need | 29 | Vice City |
+| Branko Roncevic | ⬜ Need | 30 | Vice City |
+| Bryson Powers | ✅ Got | 31 | Vice City |
+| Carl Kasey | ⬜ Need | 46 | Leonida Keys |
+| Christoph Schulz | ⬜ Need | 32 | Vice City |
+| Dylan Ezequiel Mack Jr. (Bronze) | ⬜ Need | 33 | Vice City |
+| Dylan Ezequiel Mack Jr. (Gold) | ⬜ Need | 34 | Vice City |
+| Dylan Ezequiel Mack Jr. (Silver) | ⬜ Need | 35 | Leonida Keys |
+| Kyle Lewicki (Orange) | ⬜ Need | 36 | Leonida Keys |
+| Kyle Lewicki (Silver) | ⬜ Need | 37 | Port Gellhorn |
+| Kyle Lewicki (Teal) | ⬜ Need | 38 | Vice City |
+| Leroy Rook (Bronze) | ⬜ Need | 39 | Leonida Keys |
+| Leroy Rook (Gold) | ⬜ Need | 48 | Leonard County |
+| Leroy Rook (Silver) | ⬜ Need | 40 | Vice City |
+| Nicky McVee (Bronze) | ⬜ Need | 41 | Vice City |
+| Nicky McVee (Gold) | ⬜ Need | 42 | Vice City |
+| Nicky McVee (Silver) | ⬜ Need | 47 | Leonida Keys |
+| Otis Adams (Orange) | ⬜ Need | 43 | Vice City |
+| Otis Adams (Silver) | ⬜ Need | 44 | Vice City |
+| Otis Adams (Teal) | ⬜ Need | 45 | Vice City |
+
+:::
+
+::: 🔴 Vice City Manatees (3 of 24)
+
+| Card | Status | Map # | County |
+| --- | --- | --- | --- |
+| Ali Zeidan | ⬜ Need | 49 | Vice City |
+| Anthony Ross (Dusty Pink) | ⬜ Need | 71 | Vice City |
+| Anthony Ross (Green) | ⬜ Need | 50 | Grassrivers |
+| Anthony Ross (Silver) | ⬜ Need | 51 | Vice City |
+| Delord Nathan Alford | ✅ Got | 52 | Leonard County |
+| Dominic Brizzolato (Bronze) | ⬜ Need | 53 | Vice City |
+| Dominic Brizzolato (Gold) | ⬜ Need | 69 | Vice City |
+| Dominic Brizzolato (Silver) | ⬜ Need | 54 | Leonida Keys |
+| George Macklerath (Bronze) | ⬜ Need | 65 | Leonida Keys |
+| George Macklerath (Gold) | ⬜ Need | 66 | Ambrosia |
+| George Macklerath (Silver) | ⬜ Need | 67 | Leonida Keys |
+| Gouwan Marcus | ⬜ Need | 55 | Leonida Keys |
+| Jacob Schneeman | ⬜ Need | 56 | Vice City |
+| John Morgan (Dusty Pink) | ✅ Got | 57 | Vice City |
+| John Morgan (Green) | ✅ Got | 70 | Vice City |
+| John Morgan (Silver) | ⬜ Need | 58 | Leonard County |
+| Maleek Rivers (Bronze) | ⬜ Need | 62 | Ambrosia |
+| Maleek Rivers (Gold) | ⬜ Need | 72 | Vice City |
+| Maleek Rivers (Silver) | ⬜ Need | 63 | Ambrosia |
+| Manniken Stills | ⬜ Need | 64 | Vice City |
+| Reggie Pierce | ⬜ Need | 68 | Vice City |
+| Tusi Taufua (Dusty Pink) | ❓ Which color? | 59 | Vice City |
+| Tusi Taufua (Green) | ❓ Which color? | 60 | Mount Kalaga |
+| Tusi Taufua (Silver) | ❓ Which color? | 61 | Mount Kalaga |
+
+:::
+
+::: 🔴 Vice City Club De Futbol (0 of 30)
+
+| Card | Status | Map # | County |
+| --- | --- | --- | --- |
+| Anne Florence (Dusty Pink) | ⬜ Need | 73 | Vice City |
+| Anne Florence (Silver) | ⬜ Need | 74 | Vice City |
+| Anne Florence (Teal) | ⬜ Need | 75 | Vice City |
+| Ayokunumi Kasimu | ⬜ Need | 76 | Port Gellhorn |
+| Badge (Bronze) | ⬜ Need | 77 | Vice City |
+| Badge (Dusty Pink) | ⬜ Need | 78 | Vice City |
+| Badge (Gold) | ⬜ Need | 79 | Mount Kalaga |
+| Badge (Silver) | ⬜ Need | 80 | Mount Kalaga |
+| Badge (Teal) | ⬜ Need | 81 | Vice City |
+| Ellie Burke (Dusty Pink) | ⬜ Need | 82 | Leonard County |
+| Ellie Burke (Silver) | ⬜ Need | 83 | Ambrosia |
+| Ellie Burke (Teal) | ⬜ Need | 84 | Vice City |
+| Emma Croydon (Dusty Pink) | ⬜ Need | 85 | Vice City |
+| Emma Croydon (Gold) | ⬜ Need | 86 | Vice City |
+| Emma Croydon (Silver) | ⬜ Need | 87 | Leonard County |
+| Gerry Northgate | ⬜ Need | 88 | Vice City |
+| Ian Harris (Dusty Pink) | ⬜ Need | 89 | Vice City |
+| Ian Harris (Gold) | ⬜ Need | 102 | Vice City |
+| Ian Harris (Silver) | ⬜ Need | 90 | Vice City |
+| Leon Correo (Dusty Pink) | ⬜ Need | 91 | Vice City |
+| Leon Correo (Gold) | ⬜ Need | 101 | Leonida Keys |
+| Leon Correo (Silver) | ⬜ Need | 92 | Vice City |
+| Lupin Juarez | ⬜ Need | 100 | Leonida Keys |
+| Oskar Wolff (Dusty Pink) | ⬜ Need | 93 | Leonida Keys |
+| Oskar Wolff (Silver) | ⬜ Need | 94 | Vice City |
+| Oskar Wolff (Teal) | ⬜ Need | 95 | Leonard County |
+| Renata Vasquez (Dusty Pink) | ⬜ Need | 96 | Vice City |
+| Renata Vasquez (Silver) | ⬜ Need | 97 | Vice City |
+| Renata Vasquez (Teal) | ⬜ Need | 98 | Leonida Keys |
+| Sue Prettyman | ⬜ Need | 99 | Vice City |
+
+:::
+
+::: 🔴 Liberty City Swingers (0 of 24)
+
+| Card | Status | Map # | County |
+| --- | --- | --- | --- |
+| Blake Balls (Bronze) | ⬜ Need | 103 | Mount Kalaga |
+| Blake Balls (Gold) | ⬜ Need | 104 | Ambrosia |
+| Blake Balls (Silver) | ⬜ Need | 105 | Leonida Keys |
+| Christian Delgado | ⬜ Need | 106 | Leonida Keys |
+| Christian Freeman (Deep Red) | ⬜ Need | 107 | Vice City |
+| Christian Freeman (Navy Blue) | ⬜ Need | 108 | Leonida Keys |
+| Christian Freeman (Silver) | ⬜ Need | 109 | Port Gellhorn |
+| Duke King (Deep Red) | ⬜ Need | 110 | Ambrosia |
+| Duke King (Navy Blue) | ⬜ Need | 111 | Vice City |
+| Duke King (Silver) | ⬜ Need | 112 | Leonida Keys |
+| Garth Buxton | ⬜ Need | 113 | Leonard County |
+| Ichiro Yamada (Bronze) | ⬜ Need | 124 | Vice City |
+| Ichiro Yamada (Gold) | ⬜ Need | 123 | Leonard County |
+| Ichiro Yamada (Silver) | ⬜ Need | 125 | Vice City |
+| Juan Carlos Garcia | ⬜ Need | 126 | Vice City |
+| Lalo Velasco (Bronze) | ⬜ Need | 114 | Ambrosia |
+| Lalo Velasco (Gold) | ⬜ Need | 115 | Leonida Keys |
+| Lalo Velasco (Silver) | ⬜ Need | 116 | Vice City |
+| Mario Rugama (Deep Red) | ❓ Which color? | 117 | Vice City |
+| Mario Rugama (Navy Blue) | ❓ Which color? | 118 | Leonard County |
+| Mario Rugama (Silver) | ❓ Which color? | 119 | Mount Kalaga |
+| Ricardo Zamudio | ⬜ Need | 120 | Vice City |
+| Seo-Jun Kim | ⬜ Need | 121 | Vice City |
+| Steven Kendricks | ⬜ Need | 122 | Vice City |
+
+:::
+
+::: 🔴 Liberty City Penetrators (0 of 24)
+
+| Card | Status | Map # | County |
+| --- | --- | --- | --- |
+| Alexander Avain (Bright Orange) | ❓ Which color? | 127 | Vice City |
+| Alexander Avain (Navy Blue) | ❓ Which color? | 128 | Vice City |
+| Alexander Avain (Silver) | ❓ Which color? | 129 | Vice City |
+| Asher Rodriguez | ⬜ Need | 130 | Vice City |
+| D'Angelou Miles | ⬜ Need | 147 | Leonard County |
+| Demario Richardson (Bronze) | ❓ Which color? | 131 | Vice City |
+| Demario Richardson (Gold) | ❓ Which color? | 132 | Port Gellhorn |
+| Demario Richardson (Silver) | ❓ Which color? | 133 | Vice City |
+| Dimitri Petrov | ⬜ Need | 134 | Leonard County |
+| Lamont Berry | ⬜ Need | 135 | Vice City |
+| Lev Volkov (Bronze) | ⬜ Need | 136 | Vice City |
+| Lev Volkov (Gold) | ⬜ Need | 137 | Vice City |
+| Lev Volkov (Silver) | ⬜ Need | 138 | Leonida Keys |
+| Noah Marcus (Bronze) | ⬜ Need | 150 | Vice City |
+| Noah Marcus (Gold) | ⬜ Need | 149 | Leonida Keys |
+| Noah Marcus (Silver) | ⬜ Need | 139 | Vice City |
+| Remy Herbert (Bright Orange) | ❓ Which color? | 140 | Leonida Keys |
+| Remy Herbert (Navy Blue) | ❓ Which color? | 148 | Leonida Keys |
+| Remy Herbert (Silver) | ❓ Which color? | 141 | Vice City |
+| Rion Yapa (Bright Orange) | ❓ Which color? | 142 | Leonard County |
+| Rion Yapa (Navy Blue) | ❓ Which color? | 143 | Vice City |
+| Rion Yapa (Silver) | ❓ Which color? | 144 | Vice City |
+| Taylor Blanc | ⬜ Need | 145 | Vice City |
+| Wenyen Deng | ⬜ Need | 146 | Leonida Keys |
+
+:::
+
+::: 🔴 Liberty City Wrath (0 of 24)
+
+| Card | Status | Map # | County |
+| --- | --- | --- | --- |
+| Alvin Orlowski | ⬜ Need | 151 | Vice City |
+| Anthony Poke II (Deep Red) | ⬜ Need | 152 | Vice City |
+| Anthony Poke II (Navy Blue) | ⬜ Need | 153 | Vice City |
+| Anthony Poke II (Silver) | ⬜ Need | 154 | Vice City |
+| Armando Ibarra Jr. | ⬜ Need | 155 | Vice City |
+| Atonga Alaalatoa | ⬜ Need | 156 | Leonard County |
+| B'ryan Barnett (Bronze) | ⬜ Need | 157 | Vice City |
+| B'ryan Barnett (Gold) | ⬜ Need | 158 | Vice City |
+| B'ryan Barnett (Silver) | ⬜ Need | 159 | Leonida Keys |
+| Bruce Goosen | ⬜ Need | 160 | Vice City |
+| Christian Yee (Deep Red) | ⬜ Need | 161 | Vice City |
+| Christian Yee (Navy Blue) | ⬜ Need | 162 | Vice City |
+| Christian Yee (Silver) | ⬜ Need | 163 | Leonida Keys |
+| Dartanyon Pearson | ⬜ Need | 173 | Leonida Keys |
+| James Bowery (Deep Red) | ⬜ Need | 164 | Vice City |
+| James Bowery (Navy Blue) | ⬜ Need | 165 | Leonard County |
+| James Bowery (Silver) | ⬜ Need | 166 | Vice City |
+| Robbie Stine (Bronze) | ⬜ Need | 174 | Vice City |
+| Robbie Stine (Gold) | ⬜ Need | 167 | Vice City |
+| Robbie Stine (Silver) | ⬜ Need | 168 | Mount Kalaga |
+| Tayson Briggs | ⬜ Need | 169 | Vice City |
+| Thien Trinh (Bronze) | ⬜ Need | 170 | Mount Kalaga |
+| Thien Trinh (Gold) | ⬜ Need | 171 | Leonida Keys |
+| Thien Trinh (Silver) | ⬜ Need | 172 | Port Gellhorn |
+
+:::
+
+::: 🔴 Los Santos Corkers (1 of 24)
+
+| Card | Status | Map # | County |
+| --- | --- | --- | --- |
+| Anthony Herndon (Bronze) | ❓ Which color? | 175 | Vice City |
+| Anthony Herndon (Gold) | ❓ Which color? | 176 | Vice City |
+| Anthony Herndon (Silver) | ❓ Which color? | 177 | Vice City |
+| Aoi Watanabe | ⬜ Need | 178 | Vice City |
+| Carlos Larios (Bronze) | ⬜ Need | 179 | Vice City |
+| Carlos Larios (Gold) | ⬜ Need | 180 | Vice City |
+| Carlos Larios (Silver) | ⬜ Need | 181 | Vice City |
+| Franklin Turner (Bronze) | ❓ Which color? | 182 | Leonard County |
+| Franklin Turner (Gold) | ❓ Which color? | 196 | Leonida Keys |
+| Franklin Turner (Silver) | ❓ Which color? | 183 | Leonard County |
+| Jesus De Fuente | ⬜ Need | 184 | Vice City |
+| Jonah Clemmons (Deep Red) | ⬜ Need | 185 | Vice City |
+| Jonah Clemmons (Navy Blue) | ⬜ Need | 186 | Vice City |
+| Jonah Clemmons (Silver) | ⬜ Need | 198 | Leonida Keys |
+| Miguel Ayala | ⬜ Need | 187 | Mount Kalaga |
+| Samuel Buono (Deep Red) | ⬜ Need | 188 | Vice City |
+| Samuel Buono (Navy Blue) | ⬜ Need | 189 | Leonida Keys |
+| Samuel Buono (Silver) | ⬜ Need | 190 | Grassrivers |
+| Si-Woo Choo | ⬜ Need | 191 | Vice City |
+| Terrence Jackson (Deep Red) | ⬜ Need | 192 | Leonard County |
+| Terrence Jackson (Navy Blue) | ⬜ Need | 193 | Vice City |
+| Terrence Jackson (Silver) | ⬜ Need | 194 | Mount Kalaga |
+| Victor Maravilla | ✅ Got | 195 | Port Gellhorn |
+| Xavier Gomez | ⬜ Need | 197 | Vice City |
+
+:::
+
+::: 🔴 Los Santos Panic (2 of 24)
+
+| Card | Status | Map # | County |
+| --- | --- | --- | --- |
+| Carl Camp | ⬜ Need | 220 | Ambrosia |
+| Chibuike Bello (Bronze) | ⬜ Need | 199 | Ambrosia |
+| Chibuike Bello (Gold) | ⬜ Need | 222 | Leonard County |
+| Chibuike Bello (Silver) | ⬜ Need | 200 | Vice City |
+| Damarion Carter (Purple) | ⬜ Need | 201 | Vice City |
+| Damarion Carter (Silver) | ⬜ Need | 202 | Vice City |
+| Damarion Carter (Yellow) | ⬜ Need | 203 | Leonard County |
+| Jackson Belton | ⬜ Need | 204 | Vice City |
+| Jakob Markic (Purple) | ⬜ Need | 205 | Vice City |
+| Jakob Markic (Silver) | ⬜ Need | 206 | Vice City |
+| Jakob Markic (Yellow) | ⬜ Need | 207 | Mount Kalaga |
+| Lloyd Robinson | ✅ Got | 208 | Vice City |
+| Marquise Bernard | ⬜ Need | 209 | Leonida Keys |
+| Nikkander Orlov (Purple) | ⬜ Need | 210 | Leonard County |
+| Nikkander Orlov (Silver) | ⬜ Need | 211 | Leonida Keys |
+| Nikkander Orlov (Yellow) | ⬜ Need | 212 | Vice City |
+| Oluwa Mohammed | ⬜ Need | 213 | Vice City |
+| Quinton Allen (Bronze) | ⬜ Need | 214 | Mount Kalaga |
+| Quinton Allen (Gold) | ⬜ Need | 215 | Port Gellhorn |
+| Quinton Allen (Silver) | ⬜ Need | 216 | Ambrosia |
+| Santiago Lopez | ✅ Got | 221 | Leonida Keys |
+| Terrance Ericks (Bronze) | ❓ Which color? | 217 | Vice City |
+| Terrance Ericks (Gold) | ❓ Which color? | 218 | Vice City |
+| Terrance Ericks (Silver) | ❓ Which color? | 219 | Vice City |
+
+:::
+
+::: 🔴 Los Santos Pounders (2 of 24)
+
+| Card | Status | Map # | County |
+| --- | --- | --- | --- |
+| Benjamin Quintana | ⬜ Need | 223 | Ambrosia |
+| Bingo Johnson | ⬜ Need | 244 | Port Gellhorn |
+| Dravy Mease (Deep Red) | ⬜ Need | 224 | Vice City |
+| Dravy Mease (Silver) | ⬜ Need | 225 | Vice City |
+| Dravy Mease (Yellow) | ⬜ Need | 226 | Vice City |
+| Granian Beach | ⬜ Need | 245 | Leonida Keys |
+| Laki Maivia (Bronze) | ✅ Got | 227 | Grassrivers |
+| Laki Maivia (Gold) | ✅ Got | 246 | Vice City |
+| Laki Maivia (Silver) | ⬜ Need | 228 | Vice City |
+| Lionel Taber | ⬜ Need | 243 | Leonida Keys |
+| Maximus Goldbart (Deep Red) | ⬜ Need | 229 | Vice City |
+| Maximus Goldbart (Silver) | ⬜ Need | 230 | Vice City |
+| Maximus Goldbart (Yellow) | ⬜ Need | 231 | Leonard County |
+| Randolph Topolski (Bronze) | ⬜ Need | 232 | Vice City |
+| Randolph Topolski (Gold) | ⬜ Need | 233 | Vice City |
+| Randolph Topolski (Silver) | ⬜ Need | 234 | Port Gellhorn |
+| Rider Butler (Bronze) | ⬜ Need | 235 | Vice City |
+| Rider Butler (Gold) | ⬜ Need | 236 | Vice City |
+| Rider Butler (Silver) | ⬜ Need | 237 | Leonard County |
+| Sione Apa (Deep Red) | ⬜ Need | 238 | Vice City |
+| Sione Apa (Silver) | ⬜ Need | 239 | Vice City |
+| Sione Apa (Yellow) | ⬜ Need | 240 | Mount Kalaga |
+| Tyson Brooks | ⬜ Need | 241 | Leonard County |
+| Zander Paton | ⬜ Need | 242 | Leonard County |
+
+:::
+
+::: 🔴 America’s Next Top Hooker (0 of 24)
+
+| Card | Status | Map # | County |
+| --- | --- | --- | --- |
+| Angel (Bronze) | ⬜ Need | 282 | Port Gellhorn |
+| Angel (Gold) | ⬜ Need | 259 | Vice City |
+| Angel (Silver) | ⬜ Need | 260 | Leonida Keys |
+| Bambi | ⬜ Need | 261 | Vice City |
+| Beverly (Bronze) | ⬜ Need | 262 | Leonard County |
+| Beverly (Gold) | ⬜ Need | 280 | Leonida Keys |
+| Beverly (Silver) | ⬜ Need | 281 | Vice City |
+| Boris (Bronze) | ⬜ Need | 263 | Vice City |
+| Boris (Gold) | ⬜ Need | 274 | Leonida Keys |
+| Boris (Silver) | ⬜ Need | 264 | Mount Kalaga |
+| Chastity | ⬜ Need | 265 | Vice City |
+| Crystal | ⬜ Need | 279 | Port Gellhorn |
+| Diego | ⬜ Need | 266 | Vice City |
+| Drake (Bronze) | ❓ Which color? | 278 | Port Gellhorn |
+| Drake (Gold) | ❓ Which color? | 277 | Mount Kalaga |
+| Drake (Silver) | ❓ Which color? | 276 | Leonida Keys |
+| Kalisha (Bronze) | ⬜ Need | 267 | Mount Kalaga |
+| Kalisha (Gold) | ⬜ Need | 275 | Leonida Keys |
+| Kalisha (Silver) | ⬜ Need | 268 | Mount Kalaga |
+| Kalvyn | ⬜ Need | 269 | Vice City |
+| Sapphire (Bronze) | ⬜ Need | 270 | Ambrosia |
+| Sapphire (Gold) | ⬜ Need | 271 | Grassrivers |
+| Sapphire (Silver) | ⬜ Need | 272 | Mount Kalaga |
+| Skyla | ⬜ Need | 273 | Vice City |
+
+:::
+
+::: 🔴 The Legend of Ratface (3 of 36)
+
+| Card | Status | Map # | County |
+| --- | --- | --- | --- |
+| Captain Kreuks (Blue) | ⬜ Need | 373 | Vice City |
+| Captain Kreuks (Maroon) | ⬜ Need | 408 | Leonida Keys |
+| Captain Kreuks (Purple) | ⬜ Need | 374 | Vice City |
+| Death of Swallow (Blue) | ⬜ Need | 375 | Leonida Keys |
+| Death of Swallow (Maroon) | ⬜ Need | 376 | Vice City |
+| Death of Swallow (Purple) | ⬜ Need | 377 | Vice City |
+| Diddler (Blue) | ⬜ Need | 378 | Vice City |
+| Diddler (Maroon) | ⬜ Need | 379 | Leonida Keys |
+| Diddler (Purple) | ⬜ Need | 380 | Vice City |
+| Disastrous Duo (Blue) | ⬜ Need | 381 | Ambrosia |
+| Disastrous Duo (Maroon) | ⬜ Need | 382 | Port Gellhorn |
+| Disastrous Duo (Purple) | ⬜ Need | 383 | Leonida Keys |
+| Illuminaughty (Blue) | ❓ Which color? | 406 | Vice City |
+| Illuminaughty (Maroon) | ❓ Which color? | 387 | Vice City |
+| Illuminaughty (Purple) | ❓ Which color? | 388 | Leonard County |
+| Ratface (Blue) | ⬜ Need | 389 | Leonida Keys |
+| Ratface (Maroon) | ⬜ Need | 390 | Leonida Keys |
+| Ratface (Purple) | ⬜ Need | 391 | Mount Kalaga |
+| Silver Age Betrayal (Blue) | ⬜ Need | 392 | Vice City |
+| Silver Age Betrayal (Maroon) | ⬜ Need | 393 | Leonida Keys |
+| Silver Age Betrayal (Purple) | ⬜ Need | 407 | Leonida Keys |
+| Swallow (Blue) | ⬜ Need | 394 | Vice City |
+| Swallow (Maroon) | ⬜ Need | 395 | Vice City |
+| Swallow (Purple) | ⬜ Need | 396 | Port Gellhorn |
+| The Ratster (Blue) | ✅ Got | 397 | Leonida Keys |
+| The Ratster (Maroon) | ⬜ Need | 398 | Mount Kalaga |
+| The Ratster (Purple) | ✅ Got | 399 | Port Gellhorn |
+| Todd Lang (Blue) | ✅ Got | 400 | Vice City |
+| Todd Lang (Maroon) | ⬜ Need | 401 | Leonard County |
+| Todd Lang (Purple) | ⬜ Need | 402 | Leonard County |
+| Wokester (Blue) | ⬜ Need | 403 | Leonida Keys |
+| Wokester (Maroon) | ⬜ Need | 404 | Leonida Keys |
+| Wokester (Purple) | ⬜ Need | 405 | Vice City |
+| iFred (Blue) | ⬜ Need | 384 | Vice City |
+| iFred (Maroon) | ⬜ Need | 385 | Leonida Keys |
+| iFred (Purple) | ⬜ Need | 386 | Vice City |
+
+:::
+
+::: 🔴 Ed Comics Universe (2 of 36)
+
+| Card | Status | Map # | County |
+| --- | --- | --- | --- |
+| Capsule (Light Blue) | ⬜ Need | 445 | Vice City |
+| Capsule (Orange) | ⬜ Need | 446 | Leonard County |
+| Capsule (Pink) | ⬜ Need | 447 | Ambrosia |
+| Diagnosis (Light Blue) | ⬜ Need | 448 | Vice City |
+| Diagnosis (Orange) | ⬜ Need | 449 | Grassrivers |
+| Diagnosis (Pink) | ⬜ Need | 450 | Vice City |
+| Dr. Placebo (Light Blue) | ⬜ Need | 451 | Vice City |
+| Dr. Placebo (Orange) | ⬜ Need | 452 | Vice City |
+| Dr. Placebo (Pink) | ⬜ Need | 453 | Vice City |
+| Femi-Nemesis (Bronze) | ⬜ Need | 454 | Port Gellhorn |
+| Femi-Nemesis (Gold) | ⬜ Need | 455 | Vice City |
+| Femi-Nemesis (Silver) | ⬜ Need | 456 | Vice City |
+| Fornicator (Light Blue) | ⬜ Need | 457 | Port Gellhorn |
+| Fornicator (Orange) | ⬜ Need | 458 | Port Gellhorn |
+| Fornicator (Pink) | ⬜ Need | 459 | Port Gellhorn |
+| Funny Bones (Light Blue) | ⬜ Need | 460 | Vice City |
+| Funny Bones (Orange) | ⬜ Need | 480 | Port Gellhorn |
+| Funny Bones (Pink) | ⬜ Need | 461 | Vice City |
+| General Surgeon (Light Blue) | ⬜ Need | 462 | Vice City |
+| General Surgeon (Orange) | ✅ Got | 463 | Vice City |
+| General Surgeon (Pink) | ✅ Got | 479 | Port Gellhorn |
+| MR.I (Light Blue) | ⬜ Need | 464 | Port Gellhorn |
+| MR.I (Orange) | ⬜ Need | 465 | Vice City |
+| MR.I (Pink) | ⬜ Need | 466 | Vice City |
+| Ratface (Bronze) | ⬜ Need | 467 | Vice City |
+| Ratface (Gold) | ⬜ Need | 468 | Vice City |
+| Ratface (Silver) | ⬜ Need | 469 | Vice City |
+| Rightwing (Bronze) | ⬜ Need | 470 | Leonida Keys |
+| Rightwing (Gold) | ⬜ Need | 471 | Vice City |
+| Rightwing (Silver) | ⬜ Need | 472 | Vice City |
+| Side Effect (Light Blue) | ⬜ Need | 473 | Port Gellhorn |
+| Side Effect (Orange) | ⬜ Need | 474 | Vice City |
+| Side Effect (Pink) | ⬜ Need | 475 | Mount Kalaga |
+| Vaccerine (Light Blue) | ⬜ Need | 476 | Vice City |
+| Vaccerine (Orange) | ⬜ Need | 477 | Leonida Keys |
+| Vaccerine (Pink) | ⬜ Need | 478 | Grassrivers |
+
+:::
+
+::: County route: 355 cards to find
+
+355 cards to find. Go county by county in this order; each county says which sets you finish there, so by the last county you’re done. Cards you have are already off this list.
+
+##### Vice City (181 cards)
 
 **Sets you finish here:** none yet.
 
@@ -550,7 +1032,6 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^y716cd | 460 | Ed Comics | Funny Bones (Light Blue) | Found in Balsero inside the white mobile home on NW 24th Pl in the south. Open the bottom drawer of the kitchen cabinet to find it. |
 | [ ] ^lp1suv | 461 | Ed Comics | Funny Bones (Pink) | Hamlet, the Globe Oil gas station. Go into the back employee area and check the floor of the staff bathroom. |
 | [ ] ^2kgttw | 462 | Ed Comics | General Surgeon (Light Blue) | Go to the 247 gas station in West Vice-Dale County and walk into the storage garage attached to it. The Light Blue card hangs on the wall-mounted corkboard. |
-| [ ] ^4s1orl | 463 | Ed Comics | General Surgeon (Orange) | Hamlet, the Leonida Truck Stop on Palmetto Ave in the west of town. Enter the office and look on top of the wooden shelf. |
 | [ ] ^yepc0i | 465 | Ed Comics | MR.I (Orange) | Downtown, the Snakepit at NE 1st Ave and NE 6th St in the north of the district. Climb onto the roof and check the ledge behind a chair. |
 | [ ] ^8c20qo | 466 | Ed Comics | MR.I (Pink) | Found in the Decor District on the damaged black-and-white building. Climb to the top of its catwalk and look on the ledge behind the broken section of wall. |
 | [ ] ^kz9n5h | 467 | Ed Comics | Ratface (Bronze) | Found in La Perle inside the Jeff's Discount Center warehouse, directly west of the La Perle Pay 'n' Spray. The card lies on the blue couch pushed against the south wall. |
@@ -560,25 +1041,25 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^rvxcdy | 472 | Ed Comics | Rightwing (Silver) | Found in Peacock Bay in the narrow alley behind Totemica. Follow it to the dead end and take the card off the wooden crate. |
 | [ ] ^djcid1 | 474 | Ed Comics | Side Effect (Orange) | Rockridge, the Xero gas station on Northbrook Dr. Head through the rear employee area into the staff bathroom. |
 | [ ] ^ayb7jd | 476 | Ed Comics | Vaccerine (Light Blue) | East of Hamlet, find the highway billboard that spans the I-97 and climb up to its maintenance catwalk. The Light Blue card is in the corner. |
-| [ ] ^ieh8bq | 127 | LC Penetrators | Alexander Avain (Bright Orange) | Ocean Beach, blue-and-white apartment complex at Harborside Ave and Huevo St. Go up to the second-floor balcony outside Apartment 16 and look under the outdoor couch. |
-| [ ] ^knyf0j | 128 | LC Penetrators | Alexander Avain (Navy Blue) | Head to the LTD gas station in Hamlet, in Vice-Dale County. The card sits in the employee break room, the back room of the LTD Food Mart. |
-| [ ] ^xlnx76 | 129 | LC Penetrators | Alexander Avain (Silver) | Crosstown, orange-and-white complex on Mirimar Dr, on the closet floor of Apartment 204. The building stands just west of the Jack of Hearts club, and the flat sits directly above the Kitty Litter lab that Tyrone later has you destroy. |
+| [ ] ^ieh8bq | 127 | LC Penetrators | Alexander Avain (Bright Orange) ❓ | Ocean Beach, blue-and-white apartment complex at Harborside Ave and Huevo St. Go up to the second-floor balcony outside Apartment 16 and look under the outdoor couch. |
+| [ ] ^knyf0j | 128 | LC Penetrators | Alexander Avain (Navy Blue) ❓ | Head to the LTD gas station in Hamlet, in Vice-Dale County. The card sits in the employee break room, the back room of the LTD Food Mart. |
+| [ ] ^xlnx76 | 129 | LC Penetrators | Alexander Avain (Silver) ❓ | Crosstown, orange-and-white complex on Mirimar Dr, on the closet floor of Apartment 204. The building stands just west of the Jack of Hearts club, and the flat sits directly above the Kitty Litter lab that Tyrone later has you destroy. |
 | [ ] ^98wo7u | 130 | LC Penetrators | Asher Rodriguez | Tequesta, Vice Seven Condominiums garage, on the ledge by the parking kiosk. Card values run from about $20 to over $1000, with the card colour showing its rarity. |
-| [ ] ^oe4m4n | 131 | LC Penetrators | Demario Richardson (Bronze) | Southern Salton, row of storage containers just off SW 7th Ave. Enter the easternmost container and check the middle shelf on the side wall. |
-| [ ] ^vp9g1o | 133 | LC Penetrators | Demario Richardson (Silver) | Ocean Beach, large commercial building on Thompson Ave. Climb to the roof and look under a folding chair beside the roof access door. |
+| [ ] ^oe4m4n | 131 | LC Penetrators | Demario Richardson (Bronze) ❓ | Southern Salton, row of storage containers just off SW 7th Ave. Enter the easternmost container and check the middle shelf on the side wall. |
+| [ ] ^vp9g1o | 133 | LC Penetrators | Demario Richardson (Silver) ❓ | Ocean Beach, large commercial building on Thompson Ave. Climb to the roof and look under a folding chair beside the roof access door. |
 | [ ] ^pe3m5e | 135 | LC Penetrators | Lamont Berry | Little Cuba, blue-and-white house on Northbrook Dr, on the side of the fridge. |
 | [ ] ^0tjmj7 | 136 | LC Penetrators | Lev Volkov (Bronze) | La Perle, Imperial Plaza apartments on NW 9th Ave. Go to the third floor, enter the fourth apartment facing southeast and check the second-lowest shelf beside the TV. |
 | [ ] ^3okl59 | 137 | LC Penetrators | Lev Volkov (Gold) | Southeastern stretch of Delamore Dr across from Leaf Links. Find the mansion with a basketball court on its front lawn and look under a folding chair on the court. |
 | [ ] ^frzpnd | 139 | LC Penetrators | Noah Marcus (Silver) | Northern corner of Tequesta Retreat along Bayside Dr. Near the roundabout into the Lotus Two building, check the corner of an outdoor table under the gazebo on the next-door patio. |
-| [ ] ^2v43jv | 141 | LC Penetrators | Remy Herbert (Silver) | Little Cuba, in El Lado Soleado Condominiums, on a table next to a gaming setup. It is on the second floor of the apartment building directly east of the Fast Cash pawn shop. |
-| [ ] ^y8xjht | 143 | LC Penetrators | Rion Yapa (Navy Blue) | Penmarch Isle, rear entrance of the Hawthorne Wing at St. Vitus Medical Center, under a blue chair. |
-| [ ] ^j2lg1n | 144 | LC Penetrators | Rion Yapa (Silver) | Lock 'N' Store under the I-97 in Crosstown, west of Down Town Pawn . Open unit #10; the card is on the middle shelf of the storage rack next to a magazine. |
+| [ ] ^2v43jv | 141 | LC Penetrators | Remy Herbert (Silver) ❓ | Little Cuba, in El Lado Soleado Condominiums, on a table next to a gaming setup. It is on the second floor of the apartment building directly east of the Fast Cash pawn shop. |
+| [ ] ^y8xjht | 143 | LC Penetrators | Rion Yapa (Navy Blue) ❓ | Penmarch Isle, rear entrance of the Hawthorne Wing at St. Vitus Medical Center, under a blue chair. |
+| [ ] ^j2lg1n | 144 | LC Penetrators | Rion Yapa (Silver) ❓ | Lock 'N' Store under the I-97 in Crosstown, west of Down Town Pawn . Open unit #10; the card is on the middle shelf of the storage rack next to a magazine. |
 | [ ] ^86ojmw | 145 | LC Penetrators | Taylor Blanc | Xero gas station on SW 3rd Ave, Southside. Go into the back office; the card is on the desk facing the computer with the purple screen. |
 | [ ] ^g5zvrf | 150 | LC Penetrators | Noah Marcus (Bronze) | Garage of the yellow mansion on the eastern coast of Vespucci Island. The card is on a folder lying on the pool table. |
 | [ ] ^l7e4xu | 107 | LC Swingers | Christian Freeman (Deep Red) | Downtown, Vice Civic Center train station on the west side. Walk along the station's southern side and check the edge of a bench. |
 | [ ] ^lh84b5 | 111 | LC Swingers | Duke King (Navy Blue) | Hamlet, Pollo Diablo building off Palmetto Ave on the east side of the neighborhood. Get up to the rooftop, where the card sits on top of an electrical box. |
 | [ ] ^859nmx | 116 | LC Swingers | Lalo Velasco (Silver) | Ocean Beach, Atlantis Hotel on Shore Dr. Climb to the second-floor exterior walkway between the guest rooms and check the corner of the half wall. |
-| [ ] ^lgnqdb | 117 | LC Swingers | Mario Rugama (Deep Red) | Rooftops behind the Sole Bros store on Vineyard Dr, Oldby Island. Get onto the middle rooftop and look under the chair beside the roof door. |
+| [ ] ^lgnqdb | 117 | LC Swingers | Mario Rugama (Deep Red) ❓ | Rooftops behind the Sole Bros store on Vineyard Dr, Oldby Island. Get onto the middle rooftop and look under the chair beside the roof door. |
 | [ ] ^qtmr84 | 120 | LC Swingers | Ricardo Zamudio | Head into the Tisha-Wocka Flea Market in southwestern Balsero and keep going to its east end. The card rests on a wooden table pushed up against the wall, so no climbing or break-in is needed. |
 | [ ] ^pf8wp4 | 121 | LC Swingers | Seo-Jun Kim | Seo-Jun Kim's card is in Ocean Beach, in the baseball stands of Hummingbird Park, in the north-west corner of the park area. Climb the tall staircase to the top catwalk and look inside the magazine under a chair. |
 | [ ] ^yts3w1 | 122 | LC Swingers | Steven Kendricks | Find the Wheeler Apartments on Atlantic Ave in Ocean Beach and climb up to the highest overlook tower on the building. The card is on the windowsill inside that tower room. |
@@ -600,9 +1081,9 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^4kv21q | 167 | LC Wrath | Robbie Stine (Gold) | Under the I-97 bridge on the Crosstown and La Perle border, inside a brown-and-tan camper. Go to the corner of the bedroom and crack the safe sitting on top of the dresser to get the card. |
 | [ ] ^zoz8h3 | 169 | LC Wrath | Tayson Briggs | Partytown U.S.A. liquor store in Salton. Head up to the rear patio on the second floor; the card is on its stone railing. |
 | [ ] ^j3bsle | 174 | LC Wrath | Robbie Stine (Bronze) | Vice City: in the garage of a modern white mansion in the gated community on Ocean Sound Rd, south of Catalan Key, lying on top of the workbench. The house with the Light Blonde Wavy Spikes hair magazine is nearby. |
-| [ ] ^udds5b | 175 | LS Corkers | Anthony Herndon (Bronze) | Found in western Frogswater at the large farmhouse on US-70 with a barn-shaped detached garage. Go into the garage and look on top of the workbench. |
-| [ ] ^67yqk4 | 176 | LS Corkers | Anthony Herndon (Gold) | Found in Tequesta at the Sunrise Motel on Bayside Dr. Enter the southern garage and crack the safe to get the card. |
-| [ ] ^ne15m2 | 177 | LS Corkers | Anthony Herndon (Silver) | Found in the VCIA airport terminal, Vice-Dale County. Go into the room behind the Lost & Found desk and lift the folder on the middle tables. |
+| [ ] ^udds5b | 175 | LS Corkers | Anthony Herndon (Bronze) ❓ | Found in western Frogswater at the large farmhouse on US-70 with a barn-shaped detached garage. Go into the garage and look on top of the workbench. |
+| [ ] ^67yqk4 | 176 | LS Corkers | Anthony Herndon (Gold) ❓ | Found in Tequesta at the Sunrise Motel on Bayside Dr. Enter the southern garage and crack the safe to get the card. |
+| [ ] ^ne15m2 | 177 | LS Corkers | Anthony Herndon (Silver) ❓ | Found in the VCIA airport terminal, Vice-Dale County. Go into the room behind the Lost & Found desk and lift the folder on the middle tables. |
 | [ ] ^vsl800 | 178 | LS Corkers | Aoi Watanabe | Found in Peacock Bay at the mall that holds Nola and the Aurora Theaters. Get to the rooftop tower at the northwest corner and take the card from the top railing. |
 | [ ] ^w0kd8t | 179 | LS Corkers | Carlos Larios (Bronze) | Ocean Beach, baseball diamond in the northwestern corner of the large park. Go into the western dugout and pick the card off the ground next to a gym bag. |
 | [ ] ^y3g09z | 180 | LS Corkers | Carlos Larios (Gold) | Found in eastern Rockridge on the yellow apartment complex on NW 9th St. Climb to the roof and check under the lawn chair. |
@@ -620,12 +1101,11 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^jurkmr | 204 | LS Panic | Jackson Belton | Walk up NW 3rd Ave in Little Cuba to the white brick house and climb to its second-floor balcony. The card rests on top of the metal balcony railing. |
 | [ ] ^xcp9ds | 205 | LS Panic | Jakob Markic (Purple) | The Tequesta train station spans South Vice Ave. Go to the northern bench on the platform and check its far end for the Purple card. |
 | [ ] ^fpm5zq | 206 | LS Panic | Jakob Markic (Silver) | Found in Little Cuba at the red-and-white apartment complex on Northbrook Dr. Look under the central staircase, where the card rests on a dirty washing machine. |
-| [ ] ^t7msij | 208 | LS Panic | Lloyd Robinson | Found in the control tower of the Catalan Blvd bridge between Tequesta and Downtown. Climb to the top floor and check the desk. |
 | [ ] ^3udxuw | 212 | LS Panic | Nikkander Orlov (Yellow) | Southside, the pink house on SW 12th St. Go around to the rear patio; the card is on the wooden railing that borders it. |
 | [ ] ^b4kpei | 213 | LS Panic | Oluwa Mohammed | Rockridge, yellow apartment complex on NW 5th St. Enter the middle ground-floor apartment, go into the small interior room and check the top of the desk. |
-| [ ] ^oumaao | 217 | LS Panic | Terrance Ericks (Bronze) | Found in La Perle in the locked storage building behind Tropical Thrift, northwest of Aunt Zola's Soul Food. Get inside and check the shelf at the back. |
-| [ ] ^mukhpv | 218 | LS Panic | Terrance Ericks (Gold) | Go to the Aguilar Apartments on SW 6th Ave in Salton and get up to the high roof of the eastern tower. The Gold card is along the perimeter ledge. |
-| [ ] ^h9dkoq | 219 | LS Panic | Terrance Ericks (Silver) | Found in the Decor District at Brock's Antiques, the empty building directly west of Roval Jewelry . Head to the staff-only office in the southeast corner; the card is on the clipboard hanging on the wall. |
+| [ ] ^oumaao | 217 | LS Panic | Terrance Ericks (Bronze) ❓ | Found in La Perle in the locked storage building behind Tropical Thrift, northwest of Aunt Zola's Soul Food. Get inside and check the shelf at the back. |
+| [ ] ^mukhpv | 218 | LS Panic | Terrance Ericks (Gold) ❓ | Go to the Aguilar Apartments on SW 6th Ave in Salton and get up to the high roof of the eastern tower. The Gold card is along the perimeter ledge. |
+| [ ] ^h9dkoq | 219 | LS Panic | Terrance Ericks (Silver) ❓ | Found in the Decor District at Brock's Antiques, the empty building directly west of Roval Jewelry . Head to the staff-only office in the southeast corner; the card is on the clipboard hanging on the wall. |
 | [ ] ^llogm6 | 224 | LS Pounders | Dravy Mease (Deep Red) | Hamlet, Skeeter's bar on Aminita Rd in the south of town. The card is on the front patio railing next to a table. |
 | [ ] ^njrpx7 | 225 | LS Pounders | Dravy Mease (Silver) | Washington Beach, yellow-and-teal apartment building on the waterfront off Cubera Ln. Go around to the southern rear side, climb to the second-floor balcony and check the floor in its corner. |
 | [ ] ^0hodtk | 226 | LS Pounders | Dravy Mease (Yellow) | Ocean Beach, the shipping container on the sand next to the beachfront gym. Walk to the back of the container and look in the top opening of a locker. |
@@ -638,7 +1118,6 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^ubkiij | 236 | LS Pounders | Rider Butler (Gold) | Inside Hummingbird Park in Ocean Beach, walk to the Hummingbird Park Pool. The Gold card lies at the concrete base of a palm tree right beside the water. |
 | [ ] ^ibz792 | 238 | LS Pounders | Sione Apa (Deep Red) | Head to the gym inside the Vice Seven Condominiums in Tequesta, Vice City. The card sits on the locker room bench, in the southern changing room. This is card 8 of the set and the Deep Red variant of Sione Apa. |
 | [ ] ^omoaer | 239 | LS Pounders | Sione Apa (Silver) | Rockridge, the colorful apartment block on Rialto Cswy. Take it to the top floor, enter Apartment 21 and check the table in the back room. |
-| [ ] ^mz7yin | 246 | LS Pounders | Laki Maivia (Gold) | Vice City, Casanova Island, in the upstairs workout room of the northern house. The Gold version of Laki Maivia counts as a separate card in Los Santos Pounders, a set of 24 cards. |
 | [ ] ^kpwdlq | 373 | Ratface | Captain Kreuks (Blue) | Top floor of the half-built construction building in La Perle, directly north of TWA Ponya Tattoo. Vagrants occupy the lower floors, so climb past them to the top level. The Purple Captain Kreuks cards also count toward The Legends of Ratface (36 cards). |
 | [ ] ^14ylh2 | 374 | Ratface | Captain Kreuks (Purple) | Southwestern La Perle on NW 11th Pl, at a blue-and-teal house. Walk around to the back of the house and pick the card up from the step in front of the rear door. |
 | [ ] ^acurwx | 376 | Ratface | Death of Swallow (Maroon) | Southside, green residence in the north, on a folder atop a cabinet. You also need the Blue and Purple Death of Swallow cards to finish The Legends of Ratface, a set of 36 cards. |
@@ -647,13 +1126,12 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^rmdk92 | 380 | Ratface | Diddler (Purple) | Found in Crosstown on the billboard at NE 2nd Ave and NE 9th St. Climb onto the maintenance catwalk and check the corner. |
 | [ ] ^490udy | 384 | Ratface | iFred (Blue) | Downtown, docks on the east side, along the roofline of the maintenance building. The Blue version is separate from the Maroon and Purple iFred cards, and every one counts toward The Legends of Ratface, a set of 36 cards. |
 | [ ] ^vb743u | 386 | Ratface | iFred (Purple) | Balsero, red mobile home in the southwest, on the bedroom bookshelf. Each iFred version is its own card, so this Purple copy does not cover the Blue and Maroon ones. |
-| [ ] ^oo6s39 | 387 | Ratface | Illuminaughty (Maroon) | Found in Stockyard on the mural building at NE 5th Ave and Coral Ave. Get onto the roof; the card is on the ledge next to a garden gnome. |
+| [ ] ^oo6s39 | 387 | Ratface | Illuminaughty (Maroon) ❓ | Found in Stockyard on the mural building at NE 5th Ave and Coral Ave. Get onto the roof; the card is on the ledge next to a garden gnome. |
 | [ ] ^mj32ou | 392 | Ratface | Silver Age Betrayal (Blue) | Ocean Beach, the LTD gas station on Seaview Blvd. Enter the employee breakroom at the back; the card is on top of the microwave. |
 | [ ] ^mg5z2o | 394 | Ratface | Swallow (Blue) | Salton, the Juliet Terrance Apartments on SW 6th St in the south. Check the picnic table on the front patio along the south side of the building. |
 | [ ] ^n31xvl | 395 | Ratface | Swallow (Maroon) | Vice City Airport Village train station in western Salton. Head inside to the elevator; the card is tucked behind the fire alarm mounted on the wall next to it. |
-| [ ] ^55wax1 | 400 | Ratface | Todd Lang (Blue) | Found in northwest Tequesta at the Xero gas station on Bayside Dr. Walk to the maintenance closet at the back and check the top of the stool. |
 | [ ] ^emswl8 | 405 | Ratface | Wokester (Purple) | Ruth & Tamar's Market on Del Rio Blvd in La Perle. Walk through the shop to the storage room at the back and look under a shelf that sits on a wooden pallet. |
-| [ ] ^emw3ew | 406 | Ratface | Illuminaughty (Blue) | Vice-Dale County, Hamlet: in the leftmost row of two-storey apartment buildings south of the prison. Go up to the top-floor apartment and check the fridge door. |
+| [ ] ^emw3ew | 406 | Ratface | Illuminaughty (Blue) ❓ | Vice-Dale County, Hamlet: in the leftmost row of two-storey apartment buildings south of the prison. Go up to the top-floor apartment and check the fridge door. |
 | [ ] ^roktbo | 259 | Top Hooker | Angel (Gold) | Catalan Island, central mansion, on the rooftop railing. The Gold version is separate from the Silver Angel cards, and every one counts toward America's Next Top Hooker, a set of 24 cards. |
 | [ ] ^7myvdn | 261 | Top Hooker | Bambi | Western Ocean Beach along Harborside Ave, in the alley behind Ciao Mangione!. Climb the exterior staircase and check the ledge at the very top. |
 | [ ] ^decxzv | 263 | Top Hooker | Boris (Bronze) | Washington Beach, the 247 store and Xero gas station on Atlantic Ave in the north of the district. Walk into the rear employee breakroom and check the dirty mattress. |
@@ -666,20 +1144,17 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^rh5ga8 | 5 | VC Flamingos | Elias Delgado (Pink) | Ocean Beach, in the back alley of the yellow condo on Spirea Ln. The card lies on the ground under the side awning, tucked beneath a couch. |
 | [ ] ^hsynnu | 6 | VC Flamingos | Harold Toye (Light Blue) | Peacock Bay, behind Open Door Immigration Services, next to a garage marked Keep Clear. The card is on the ground under a folding chair. |
 | [ ] ^dni56s | 10 | VC Flamingos | Julian Cruz (Gold) | Little Cuba, inside the Spire Theater. Go to the small back office on the north side of the long hallway, directly south of Yasmani's shop, and look at the corkboard corner. |
-| [ ] ^ndhkxa | 12 | VC Flamingos | Julian Hall | The RON gas station sits on Omega Pkwy in western Balsero. Go into the employee breakroom at the rear of the building, where the card rests on top of the microwave. |
-| [ ] ^rfyfgh | 15 | VC Flamingos | Mateo Caballero (Silver) | La Perle, in the green-and-white house directly north of Zenon's Pawn Shop (the Ammu-Nation). The card is on the windowsill of the bedroom. |
+| [ ] ^rfyfgh | 15 | VC Flamingos | Mateo Caballero (Silver) ❓ | La Perle, in the green-and-white house directly north of Zenon's Pawn Shop (the Ammu-Nation). The card is on the windowsill of the bedroom. |
 | [ ] ^zwvyi3 | 19 | VC Flamingos | Ulysses Whitlock (Silver) | Tequesta, on the Penny Haus rooftop with the helipad, east of Grand Majestic Gym . Take the elevator inside the building to the roof, then climb the spiral staircase to the ledge. |
 | [ ] ^u80qre | 21 | VC Flamingos | Charlie Spears | Little Cuba, Vice City: in the kitchen of the blue house, stuck to the front of the fridge. |
 | [ ] ^cxdqhn | 49 | VC Manatees | Ali Zeidan | La Perle, yellow house on NW 12th St. Break in through the front; the card hangs on the living room wall next to the calendar and a clock. |
 | [ ] ^teierk | 51 | VC Manatees | Anthony Ross (Silver) | Crosstown, New Avalon Apartments, on the side of the fridge in the central unit. Completing at least 15 of the 18 sets is required for 100% completion and the " A Long Road " achievement or trophy. |
 | [ ] ^0rr9ef | 53 | VC Manatees | Dominic Brizzolato (Bronze) | Ocean Beach, inside the 247 store at Indigo St and Atlantic Ave. Head into the back room and open the safe; the combination comes from robbing the store first. |
 | [ ] ^cg5d8u | 56 | VC Manatees | Jacob Schneeman | Rockridge, in the parking garage next to Fleeca Field , home of the Manatees. Drive up the ramps to the open roof and check the railing in the south-west corner. |
-| [ ] ^jo9u9z | 57 | VC Manatees | John Morgan (Dusty Pink) | Casanova Island, in the garage of the villa on Rialto Cswy, tucked onto a framed jersey on the wall. The Green version of this card is in the same garage, so both can be grabbed in one trip. |
-| [ ] ^35t0rp | 59 | VC Manatees | Tusi Taufua (Dusty Pink) | Grand Majestic Aparthotel in Tequesta. Take the lobby elevator to the Fitness Room floor, cross to the kitchenette on the opposite side and check the bookshelf next to it. |
+| [ ] ^35t0rp | 59 | VC Manatees | Tusi Taufua (Dusty Pink) ❓ | Grand Majestic Aparthotel in Tequesta. Take the lobby elevator to the Fitness Room floor, cross to the kitchenette on the opposite side and check the bookshelf next to it. |
 | [ ] ^723jrs | 64 | VC Manatees | Manniken Stills | West Vice-Dale County, construction site on Riverbend Rd. Go into the modular reception cabin and check the corkboard in its kitchen area. |
 | [ ] ^7jrqft | 68 | VC Manatees | Reggie Pierce | Vice-Dale County, Rockridge: on the elevated pedestrian skybridge linking Fleeca Field , the Manatees stadium and the train station, tucked under one of the walkway benches. |
 | [ ] ^thjviv | 69 | VC Manatees | Dominic Brizzolato (Gold) | Vice City Oceanarium on the northeast side of Catalan Key. Enter the main domed exhibit room and go to the giant shark mouth display; the card sits just below the turtle sign on the wall. |
-| [ ] ^92suyx | 70 | VC Manatees | John Morgan (Green) | Vice City, Casanova Island: large cream villa along Rialto Cswy on the south edge, near the middle of the row of houses. In its garage, look for a poster on the back floor; the card lies on its corner, and the Dusty Pink variant spawns in the same spot. |
 | [ ] ^jm2uee | 71 | VC Manatees | Anthony Ross (Dusty Pink) | Vice City, Vespucci Island: in the garage of the house just south of the southwest mansion. The card rests on a garage shelf, and the Bubblegum Growler Girlypop standout car can be parked inside as well. |
 | [ ] ^ky8cs7 | 72 | VC Manatees | Maleek Rivers (Gold) | Vice Beach, at the southern tip of Ocean Beach in the last storage garage by the shoreline. Shove the wooden pallets away from the shutter with a car, open it, then crack or blow the safe sitting on a filing cabinet. |
 | [ ] ^0k6grm | 26 | VC Narcos | Antoine Bello | Salton, beneath the I-97 overpass in the southeast where two basketball courts sit side by side. Between the courts, look for a green bench with a white backpack leaning on it; the card lies next to the bag. |
@@ -697,7 +1172,7 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^pbh988 | 44 | VC Narcos | Otis Adams (Silver) | Downtown, CBA Independent construction site at the corner of NE 1st St and SW 1st St on the west side. Walk through to the back storage room and open locker 13. |
 | [ ] ^5ayam9 | 45 | VC Narcos | Otis Adams (Teal) | Inside the central terminal at VCIA in Vice-Dale County, walk along the wall until you reach a black chair; the Teal card lies on the seat. |
 
-#### Leonida Keys (65 cards)
+##### Leonida Keys (63 cards)
 
 **Sets you finish here:** none yet.
 
@@ -715,9 +1190,9 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^0bgkdt | 470 | Ed Comics | Rightwing (Bronze) | Found in northern Key Lento at the 247 gas station on Sunbelt Hwy, east of the Rusty Anchor, the one with a giant slushy cup over the pumps. Climb the ladder at the side to reach the roof, jump over to the cup and grab the card from the wooden boards underneath it. |
 | [ ] ^h3uzo0 | 477 | Ed Comics | Vaccerine (Orange) | Behind the Elegance hair salon on South Cunningham Dr in central Capri. Climb onto the small roof of the yellow building right behind it; the card is in a corner. |
 | [ ] ^i234rj | 138 | LC Penetrators | Lev Volkov (Silver) | Peninsula northwest of Capri, large villa with a detached garage. The garage is set up as a home gym; the card is on the corner of the counter. |
-| [ ] ^xepu0i | 140 | LC Penetrators | Remy Herbert (Bright Orange) | Key Lento, on Surfside Dr behind the Crastenburg resort, west of its poolside bar. Inside the small fenced basketball court, check the ground in the corner by the chain-link fence next to a white backpack. |
+| [ ] ^xepu0i | 140 | LC Penetrators | Remy Herbert (Bright Orange) ❓ | Key Lento, on Surfside Dr behind the Crastenburg resort, west of its poolside bar. Inside the small fenced basketball court, check the ground in the corner by the chain-link fence next to a white backpack. |
 | [ ] ^4h1ruk | 146 | LC Penetrators | Wenyen Deng | On Longship Dr in southwestern Watson Bay, step out onto the waterfront platform between the Yellow Jack Sports Bar and the small shed behind its ATM. The card sits on top of the electrical box in the corner and sells for only about $20. |
-| [ ] ^37leqm | 148 | LC Penetrators | Remy Herbert (Navy Blue) | Northwestern Capri, tan villa on Clovis Way just west of Volcano Coffee Co. Enter the garage, which is set up as a home gym, and check on top of the counter. |
+| [ ] ^37leqm | 148 | LC Penetrators | Remy Herbert (Navy Blue) ❓ | Northwestern Capri, tan villa on Clovis Way just west of Volcano Coffee Co. Enter the garage, which is set up as a home gym, and check on top of the counter. |
 | [ ] ^2x1j7g | 149 | LC Penetrators | Noah Marcus (Gold) | Mariana County, Riquezas Keys: in the northern watchtower on the large southwestern island. Climb to the upper platform of the metal tower and look next to the blue plastic chair. |
 | [ ] ^y37xxn | 105 | LC Swingers | Blake Balls (Silver) | Capri, garage attached to a pink house on Clovis Way in the northwest of town. Look in the wall-mounted cabinet; the card is on the second shelf. |
 | [ ] ^i3fbn0 | 106 | LC Swingers | Christian Delgado | Head to the Shoeless Keys recreation area by the docks and find the stack of green lockers. The card is lying flat on top of them, above eye level. |
@@ -729,11 +1204,10 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^j1nd1e | 171 | LC Wrath | Thien Trinh (Gold) | Watson Bay, Mariana County: find the Bitehouse restaurant on Longship Drive and climb the tower on its roof. The card rests on the glass ledge at the very top and fetches about $3,150 at a pawn shop, one of the priciest in the set. |
 | [ ] ^jqond6 | 173 | LC Wrath | Dartanyon Pearson | Key Lento, Mariana County: on the fireplace of the break-in house in north-central Key Lento, the same house that holds Trigger Happy (Issue 99) . |
 | [ ] ^z8w22m | 189 | LS Corkers | Samuel Buono (Navy Blue) | Wooden house with a red banner and a garden gnome on Seabell Ave, Watson Bay. The card is on top of the outdoor patio bench beside the gnome. Pawn value is around $660. |
-| [ ] ^yjfuxp | 196 | LS Corkers | Franklin Turner (Gold) | Mariana County, Capri: upstairs in the mansion on Coconut Cove Ct at the start of the southeast finger, on top of the dresser beside the staircase. The High Bun and Mymy Clip hair magazine is in the same house. |
+| [ ] ^yjfuxp | 196 | LS Corkers | Franklin Turner (Gold) ❓ | Mariana County, Capri: upstairs in the mansion on Coconut Cove Ct at the start of the southeast finger, on top of the dresser beside the staircase. The High Bun and Mymy Clip hair magazine is in the same house. |
 | [ ] ^clh12o | 198 | LS Corkers | Jonah Clemmons (Silver) | Found in Watson Bay, Mariana County, at a small riverfront house on the northern island, southwest of the safehouse and south of the T-shaped dock. Check the table against the wall in the back bedroom. |
 | [ ] ^22av5f | 209 | LS Panic | Marquise Bernard | Found in Key Lento on the dock by Kenton's Island Dreams Boat Charters on Dolphin Dr. The card is on top of the barrel just left of the shop entrance. |
 | [ ] ^wa0cgj | 211 | LS Panic | Nikkander Orlov (Silver) | Found on the eastern edge of Watson Bay at a green house off Seabell Ave. Walk under the covered overhang beside the house and check the second shelf from the bottom of the storage cabinet. |
-| [ ] ^a1346d | 221 | LS Panic | Santiago Lopez | Key Lento, Mariana County: the yellow-and-white trailer on Peach Palm Dr, a short walk west of Jason's house (the first safehouse). The card is on the bedside table in the bedroom. |
 | [ ] ^r0wf3n | 243 | LS Pounders | Lionel Taber | Key Lento, Mariana County: the party house on Dolphin Dr, up the outside stairs. The card sits on the toilet in the bathroom to the left of the entrance. |
 | [ ] ^zey9ug | 245 | LS Pounders | Granian Beach | Mariana County, at the north end of Watson Bay on Kingston Rd near the bridge leading out of town, just west of the Chip card house. Walk into the cluttered white house packed with hoarded junk and look on the bedroom floor. |
 | [ ] ^n0vpbo | 375 | Ratface | Death of Swallow (Blue) | Key Lento, crime scene house in the southeast, on the kitchen floor under a bookshelf. The Blue version is separate from the Maroon and Purple Death of Swallow cards, and every one counts toward The Legends of Ratface, a set of 36 cards. |
@@ -743,7 +1217,6 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^hixqyr | 389 | Ratface | Ratface (Blue) | Marshland Animal Park in northern Gullet Marsh, Mariana County: on the ledge behind the coin-operated feed dispenser near the Burmese Python enclosure. |
 | [ ] ^eqjcdg | 390 | Ratface | Ratface (Maroon) | Found in Capri at the yellow villa on Coconut Cove Ct. Go into the backyard and look on the dog bed sitting on the roof of the dog house. |
 | [ ] ^qx8prv | 393 | Ratface | Silver Age Betrayal (Maroon) | Bobcat Key, the small seaside parking lot by Bobcat Bight on the north edge of the key, reached by a side road off Loggerhead Rd. The card is in the women's restroom there. |
-| [ ] ^5uu7dj | 397 | Ratface | The Ratster (Blue) | Found in northern Capri at the LTD gas station on Vela Rota Dr. Go into the rear breakroom; the card sits on top of the microwave. |
 | [ ] ^n1lb77 | 403 | Ratface | Wokester (Blue) | Key Lento, outside The Wonder Whale clothing shop in the south. The card sits at the end of the bench on the northeast corner of the shop. |
 | [ ] ^c2kclx | 404 | Ratface | Wokester (Maroon) | Southern Watson Bay, inside Randy's Big Gas Mart . Break through the staff-only door at the back, follow the employee hallway and look in the open filing cabinet. |
 | [ ] ^ggfn8x | 407 | Ratface | Silver Age Betrayal (Purple) | Mariana County, Watson Bay: break into the garage of the rectangular house west of Top Fun Drones. The card sits on top of a chest freezer inside. |
@@ -751,12 +1224,12 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^zmiw9a | 260 | Top Hooker | Angel (Silver) | Behind the Dome Depot buildings in Big Pine, Mariana County, find the small walled electrical enclosure close to the road. Step inside the enclosure and look under the chair for the Silver card. |
 | [ ] ^kapkxr | 274 | Top Hooker | Boris (Gold) | North-east of Grassrivers, Mariana County: in the large abandoned dock area, find the small white building by the perimeter fence. The card is on the ledge at the top of the short steps by its entrance. |
 | [ ] ^5k92v3 | 275 | Top Hooker | Kalisha (Gold) | Capri, the water tower in the southeast of the island. Climb the ladder all the way up; the card waits on the top platform. |
-| [ ] ^fji0hw | 276 | Top Hooker | Drake (Silver) | Mariana County: beside a tent on the small island east of the Key Lento Pay 'n' Spray. Take a boat across and walk to the north end of the beach, where the card lies on the ground near a deck chair and a magazine. The Silver version sells for $300. |
+| [ ] ^fji0hw | 276 | Top Hooker | Drake (Silver) ❓ | Mariana County: beside a tent on the small island east of the Key Lento Pay 'n' Spray. Take a boat across and walk to the north end of the beach, where the card lies on the ground near a deck chair and a magazine. The Silver version sells for $300. |
 | [ ] ^i2gba8 | 280 | Top Hooker | Beverly (Gold) | Mariana County, Riquezas Keys: on the sand beside a single deck chair on the large southwestern island, the one with the radome scan. The Gold version is separate from the Bronze and Silver Beverly cards, and every one counts toward America's Next Top Hooker, a set of 24 cards. |
-| [ ] ^rf1xh5 | 2 | VC Flamingos | Angel Cienfuegos (Pink) | Abismo Key, on the wooden decking behind the beach houses by the southern beachfront restroom. The card sits on a fence post at the back of the deck. |
+| [ ] ^rf1xh5 | 2 | VC Flamingos | Angel Cienfuegos (Pink) ❓ | Abismo Key, on the wooden decking behind the beach houses by the southern beachfront restroom. The card sits on a fence post at the back of the deck. |
 | [ ] ^fg19rx | 8 | VC Flamingos | Jude Flores | Key Lento, Bugners Getaways, on the first-floor patio outside Apartment 13. You can walk straight up to the patio. |
 | [ ] ^rh5oyz | 11 | VC Flamingos | Julian Cruz (Silver) | Watson Bay, on the balcony at the back of the commercial building on Sweetbay Rd. Climb the scaffolding stairs to reach the top-floor left apartment balcony. |
-| [ ] ^qpy7yy | 14 | VC Flamingos | Mateo Caballero (Gold) | Watson Bay water tower. Climb a long ladder followed by a shorter one to reach the eagle's nest at the top, where the card is. |
+| [ ] ^qpy7yy | 14 | VC Flamingos | Mateo Caballero (Gold) ❓ | Watson Bay water tower. Climb a long ladder followed by a shorter one to reach the eagle's nest at the top, where the card is. |
 | [ ] ^mflwd5 | 17 | VC Flamingos | Ulysses Whitlock (Bronze) | Capri, behind Nola and Oscar's Seafood on Beacon Cir. The card is in a small storage building squeezed between two others, on the side of the corkboard. |
 | [ ] ^lzcoqm | 22 | VC Flamingos | Elias Delgado (Silver) | Mariana County, Watson Bay: break into the detached garage along Beaumont Avenue, next to the JD's Fabrication warehouse across the river near Soaring Phoenix. The card lies on the workbench inside, and opening the garage sets off an alarm. It sells for about $1,200 at a pawn shop. |
 | [ ] ^20al72 | 54 | VC Manatees | Dominic Brizzolato (Silver) | North Mariana County, at the construction site by the Nehrling River. Go into the modular site building, walk the hallway to its far end and pick the card up from the desk there. |
@@ -769,7 +1242,7 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^ty3npy | 46 | VC Narcos | Carl Kasey | Key Lento, Mariana County: in Key Lento Public Park by the basketball court on Surfside Dr. The card is on the ground among some bags under the bench next to the court, close to a picnic table. |
 | [ ] ^8amt7w | 47 | VC Narcos | Nicky McVee (Silver) | Mariana County, Watson Bay: small blue house on Seabell Ave, south of the main road just outside downtown and southwest of Top Fun Drones. The card is on the side of the kitchen fridge. The door is alarmed, so breaking in sets off a crime alert. |
 
-#### Port Gellhorn (33 cards)
+##### Port Gellhorn (30 cards)
 
 **Sets you finish here:** none yet.
 
@@ -786,30 +1259,27 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^uabue2 | 459 | Ed Comics | Fornicator (Pink) | End of Pitchpole Rd at the water's edge in western Gellhorn. The card is in the sand near a couch and a garden gnome. |
 | [ ] ^d6yv61 | 464 | Ed Comics | MR.I (Light Blue) | Found on the Buckskin Swamp bridge near Omega Pkwy in southern Kelly County. Walk out to the middle of the span; the card sits on a barrel halfway across. |
 | [ ] ^0pg746 | 473 | Ed Comics | Side Effect (Light Blue) | Found in Port Gellhorn, Kelly County, among the trailers northwest of Dunk's Trailer off Crescent Ct. Walk into the enterable red trailer in the middle of the lot and check the dresser in its bedroom. |
-| [ ] ^i5grir | 479 | Ed Comics | General Surgeon (Pink) | Found at the southern tip of Port Gellhorn, Kelly County, in the trailer park south of Orchard Ave behind the Dirt Merchants bike shop. Go into the sky-blue trailer, one of the spots from Dunk's robbery tips, and check the side of the fridge. |
 | [ ] ^299kp8 | 480 | Ed Comics | Funny Bones (Orange) | Kelly County, Port Gellhorn: the tall northern water tower off Old Post Rd on the edge of town. Climb the ladder to the top and look under the chair on the platform. |
-| [ ] ^t1mf6c | 132 | LC Penetrators | Demario Richardson (Gold) | Port Gellhorn, in Kelly County, inside Buck's Jewelry & Pawn . Go to the back room behind the counter, where the card is on the middle shelf of a storage cabinet. |
+| [ ] ^t1mf6c | 132 | LC Penetrators | Demario Richardson (Gold) ❓ | Port Gellhorn, in Kelly County, inside Buck's Jewelry & Pawn . Go to the back room behind the counter, where the card is on the middle shelf of a storage cabinet. |
 | [ ] ^5miigg | 109 | LC Swingers | Christian Freeman (Silver) | Gellhorn Drive-In sign at I-404 and Gellhorn Ave in Port Gellhorn. Climb the sign structure all the way to the highest catwalk to reach the card. |
 | [ ] ^mknf0n | 172 | LC Wrath | Thien Trinh (Silver) | Gellhorn, the big blue farmhouse near US-183 on the east side. The card is on the railing that wraps around the front porch. |
-| [ ] ^jgi3ch | 195 | LS Corkers | Victor Maravilla | Standard card worth $20 on the edge of the dugout bench at the baseball field on the west side of Ambrosia, Kelly County, just outside the bathrooms. While you are staying at the Starlet Motel in Gellhorn, a copy can also sit on the lounge kitchen fridge there. |
 | [ ] ^3vwhks | 215 | LS Panic | Quinton Allen (Gold) | Emerald Springs, the swamp house by the water on Emerald Springs Dr in the south. Inside, a safe on top of a crate in the corner of the room holds the card. |
 | [ ] ^7yx6by | 234 | LS Pounders | Randolph Topolski (Silver) | Manifest Canyon, Farmer Scrumpy's Red Apple Orchard off SR-73 on the west side. Enter the small back room and check the crate beside the old TV. |
 | [ ] ^nig7iq | 244 | LS Pounders | Bingo Johnson | Kelly County, Port Gellhorn: in the green-and-white mobile home on the dirt roads off Gellhorn Ave, southeast of La Cascara Motel , propped against the side of the kitchen fridge. The Dicked Down in Deep Space book is in the same trailer area. |
 | [ ] ^6egm0a | 382 | Ratface | Disastrous Duo (Maroon) | Far western shoreline of South Kelly County, out on the open beach. Look in the sand next to a lone couch that sits beside a crate. |
 | [ ] ^ls9573 | 396 | Ratface | Swallow (Purple) | Western Port Gellhorn, red mobile home on the riverside just off Gellhorn Ave. Step inside to the living room and check the top of the cassette tape shelf. |
-| [ ] ^6b7fbd | 399 | Ratface | The Ratster (Purple) | Buckskin Swamp, at the watchtower in the centre of the swamp. Climb to the upper deck; the card lies on the railing among the viewing scopes, by an alligator statue. |
-| [ ] ^0izpm4 | 278 | Top Hooker | Drake (Bronze) | Three Needles Recreational Area off Moonstone Hwy in eastern Manifest Canyon, Kelly County. The card is in the men's restroom. |
+| [ ] ^0izpm4 | 278 | Top Hooker | Drake (Bronze) ❓ | Three Needles Recreational Area off Moonstone Hwy in eastern Manifest Canyon, Kelly County. The card is in the men's restroom. |
 | [ ] ^izycwf | 279 | Top Hooker | Crystal | North Kelly County, off SR-27 just southeast of Bunch Farms County Store: on the bathroom floor inside the large red barn. |
 | [ ] ^mfpp71 | 282 | Top Hooker | Angel (Bronze) | The Sandbars: on the pier of the northernmost island, resting on the ledge in front of the Blue Shell Oyster Farms kiosk. A meteorite sits under the same pier. |
-| [ ] ^62lm6e | 1 | VC Flamingos | Angel Cienfuegos (Light Blue) | Buckskin Swamp, in the staff breakroom of the Xero gas station, resting on the microwave. The door is locked, so you have to break in to reach the card. |
+| [ ] ^62lm6e | 1 | VC Flamingos | Angel Cienfuegos (Light Blue) ❓ | Buckskin Swamp, in the staff breakroom of the Xero gas station, resting on the microwave. The door is locked, so you have to break in to reach the card. |
 | [ ] ^6tne3t | 4 | VC Flamingos | Elias Delgado (Light Blue) | Emerald Springs, at the end of the bridge over the Emerald River. The card is on the railing of the small hut that stands over the water. |
 | [ ] ^88ahnl | 9 | VC Flamingos | Julian Cruz (Bronze) | Port Gellhorn, in the red-and-white mobile home near Gellhorn Ave. You must break in, then check the top shelf of the bookcase. |
-| [ ] ^h0tbne | 13 | VC Flamingos | Mateo Caballero (Bronze) | Frogswater, Kelly County, at the Dino Golf Challenge . The card sits in the corner of batting cage #2, right next to the mini golf course. |
+| [ ] ^h0tbne | 13 | VC Flamingos | Mateo Caballero (Bronze) ❓ | Frogswater, Kelly County, at the Dino Golf Challenge . The card sits in the corner of batting cage #2, right next to the mini golf course. |
 | [ ] ^ja525l | 20 | VC Flamingos | Sammy Woodsworth | Port Gellhorn, Kelly County, in the small detached garage behind Sarena's Bargain Store . Break the garage open and look on the cabinet on the left side. |
 | [ ] ^u87ku3 | 27 | VC Narcos | Beck R. Heffer (Orange) | Port Gellhorn, Powell's Construction and Lumber Supply warehouse. Head into the office and look at the corkboard above the PC, tucked in the corner behind the monitor. |
 | [ ] ^2xyhy2 | 37 | VC Narcos | Kyle Lewicki (Silver) | Port Gellhorn, Kelly County, at the basketball courts off Washburn Ave. Climb the southernmost bleachers; the card is on the top row. |
 
-#### Leonard County (34 cards)
+##### Leonard County (33 cards)
 
 **Sets you finish here:** VC Narcos, LC Penetrators.
 
@@ -821,15 +1291,15 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^iahfft | 283 | Delights Dancers | Amber | The Agricore mining tower in southern Leonard County is the usual spot: the card sits up on the tower structure. Some players instead find it inside the yellow phone box on the north side of the building by the roadside guard posts on Draper Island, Kelly County (the building that holds the Karin Futo Moses asks for), so check there if the tower comes up empty. |
 | [ ] ^lwdxcf | 446 | Ed Comics | Capsule (Orange) | Belville, the eastern beachfront parking lot. The card lies on top of the concrete barrier that separates the lot from the sand. |
 | [ ] ^3a85m8 | 134 | LC Penetrators | Dimitri Petrov | Belville, park in the north with two basketball courts side by side. The card sits on the lowest seat of the southernmost bleachers next to the courts. |
-| [ ] ^xea9b3 | 142 | LC Penetrators | Rion Yapa (Bright Orange) | Southern tip of the eastern island at Waning Sands, next to a gazebo. The card lies on a stone ledge beside a ladder. |
+| [ ] ^xea9b3 | 142 | LC Penetrators | Rion Yapa (Bright Orange) ❓ | Southern tip of the eastern island at Waning Sands, next to a gazebo. The card lies on a stone ledge beside a ladder. |
 | [ ] ^qif1ob | 147 | LC Penetrators | D'Angelou Miles | Waning Sands, Leonard County: on a chair on the third-floor balcony of the building. |
 | [ ] ^w4dj5l | 113 | LC Swingers | Garth Buxton | Watson Bay, Mariana County: under a chair on the porch of a red and white mobile home on the waterfront just off Seabell Ave. Standard card. |
-| [ ] ^mohv0e | 118 | LC Swingers | Mario Rugama (Navy Blue) | Belville, white villa garage at the Caravel Ct cul-de-sac, on the corner counter. Completing at least 15 of the 18 sets is required for 100% completion and the " A Long Road " achievement or trophy. |
+| [ ] ^mohv0e | 118 | LC Swingers | Mario Rugama (Navy Blue) ❓ | Belville, white villa garage at the Caravel Ct cul-de-sac, on the corner counter. Completing at least 15 of the 18 sets is required for 100% completion and the " A Long Road " achievement or trophy. |
 | [ ] ^empcng | 123 | LC Swingers | Ichiro Yamada (Gold) | Southern Waning Sands, large house on the corner of Mamey Cir. Enter its garage and look on top of the couch inside. |
 | [ ] ^xzb6td | 156 | LC Wrath | Atonga Alaalatoa | Southwestern Belville, Priscilla Kenedy Field on Discovery St. Climb to the highest row of the northern bleachers. |
 | [ ] ^wmnkpt | 165 | LC Wrath | James Bowery (Navy Blue) | Waning Sands, white-and-gray house on the south side of Mamey Cir. Head to the back patio and take the card from the closed hot tub. |
-| [ ] ^uw2gei | 182 | LS Corkers | Franklin Turner (Bronze) | Found in Belville, Leonard County, on the northern row of houses west of Andy's house. Break into the garage of the westernmost white house and check the counter along the side wall. |
-| [ ] ^663ame | 183 | LS Corkers | Franklin Turner (Silver) | Drive along Catalan Blvd in southern Waning Sands and walk into the garage of the mansion there. The Silver card is on the counter in the corner. |
+| [ ] ^uw2gei | 182 | LS Corkers | Franklin Turner (Bronze) ❓ | Found in Belville, Leonard County, on the northern row of houses west of Andy's house. Break into the garage of the westernmost white house and check the counter along the side wall. |
+| [ ] ^663ame | 183 | LS Corkers | Franklin Turner (Silver) ❓ | Drive along Catalan Blvd in southern Waning Sands and walk into the garage of the mansion there. The Silver card is on the counter in the corner. |
 | [ ] ^iwlitl | 192 | LS Corkers | Terrence Jackson (Deep Red) | Just east of Belville, pink house with a backyard pool. The card lies on the ground beside the pool, between two beach chairs. |
 | [ ] ^ywkmvw | 203 | LS Panic | Damarion Carter (Yellow) | Locate the billboard that towers over the I-97 in Waning Sands, Leonard County, and climb onto its service catwalk. The Yellow card waits in the corner of the catwalk. |
 | [ ] ^qqjhc9 | 210 | LS Panic | Nikkander Orlov (Purple) | Walk into the garage of the large white villa on Mamey Cir in Waning Sands and head to the back wall. The card is on the counter by the workbench, lying next to a magazine. |
@@ -838,19 +1308,18 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^tmr98y | 237 | LS Pounders | Rider Butler (Silver) | Millport, the train station in the southeast of town. Walk along the tracks and pick it up off the ground between a platform bench and a payphone. |
 | [ ] ^2zc0da | 241 | LS Pounders | Tyson Brooks | Search northwestern Waning Sands near I-297 for a farmhouse with a detached garage. The card is on the counter tucked into the corner of that garage. |
 | [ ] ^1be4s1 | 242 | LS Pounders | Zander Paton | Waning Sands, northern coastline of the eastern island. Walk behind the seaside pavilion and check the top of the stone railing. |
-| [ ] ^yrqmg7 | 388 | Ratface | Illuminaughty (Purple) | In Belville, Leonard County, break into the garage on the northern row of houses, west of Andy's house. The card is pinned to the corkboard on the right-hand side of the garage interior. |
+| [ ] ^yrqmg7 | 388 | Ratface | Illuminaughty (Purple) ❓ | In Belville, Leonard County, break into the garage on the northern row of houses, west of Andy's house. The card is pinned to the corkboard on the right-hand side of the garage interior. |
 | [ ] ^zmufq3 | 401 | Ratface | Todd Lang (Maroon) | Found in Waning Sands at the large white villa on Fairview Dr. Go to the screened pool patio and look under the side table. |
 | [ ] ^7ifuzw | 402 | Ratface | Todd Lang (Purple) | Richard Barebone State Park, Leonard County, at the observation tower on the south shore at the far end of the beach. Climb to the top platform; the card lies on the floor by the bench. |
 | [ ] ^cxn9zx | 262 | Top Hooker | Beverly (Bronze) | Western Belville, near the burning fields, at the tall cell tower. Climb all the way up; the card lies at the top next to a knocked-over chair. |
 | [ ] ^1sj16k | 16 | VC Flamingos | Thunder Lee | Belville, at the baseball field by Grace Ave and Harmony Dr. The card is on the bench in the dugout, near its edge. |
-| [ ] ^he9fmq | 23 | VC Flamingos | Angel Cienfuegos (Silver) | Belville, Leonard County, just below the O-shaped lake. Find the garage of the house with a green Cellerica flag outside, and look on the cabinet inside. |
+| [ ] ^he9fmq | 23 | VC Flamingos | Angel Cienfuegos (Silver) ❓ | Belville, Leonard County, just below the O-shaped lake. Find the garage of the house with a green Cellerica flag outside, and look on the cabinet inside. |
 | [ ] ^whv55g | 24 | VC Flamingos | Harold Toye (Pink) | Leonard County, Waning Sands: follow Flamingo Pkwy to the large pink mansion in the southeast of town and enter its detached garage, which is stacked with pink items. The card rests on top of the shelf against the back wall. |
-| [ ] ^qauzis | 52 | VC Manatees | Delord Nathan Alford | Belville, in the abandoned strip mall building south of The Thirsty Wolf bar. Get on the roof and drop through the hatch into the derelict laundromat, where a dog is barking. The card is on a shelf in the back room with the dog, and the number written on that shelf opens the reinforced safe. |
 | [ ] ^nvm9c6 | 58 | VC Manatees | John Morgan (Silver) | Waning Sands, condo row on Mamey Cir. Count to the third condo from the bottom of the row; the card is on its north-side patio beside the sliding glass door. |
 | [ ] ^z1sm2q | 25 | VC Narcos | Andre Stevenson | Waning Sands, open-air mall outside Baller World. Check beneath the mannequin display, right behind the figure posed on top of a stack of basketballs. |
 | [ ] ^lpdmxa | 48 | VC Narcos | Leroy Rook (Gold) | Leonard County, Belville: inside the safe in the bedroom closet of the cream-colored house southeast of the Celerica campus. The house shares its back garden with the Belville Topiary scan. |
 
-#### Mount Kalaga and Lummox County (26 cards)
+##### Mount Kalaga (26 cards)
 
 **Sets you finish here:** Delights Dancers, LC Wrath.
 
@@ -864,7 +1333,7 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^6bbus0 | 300 | Delights Dancers | Cleo | Small building by the water at the southern end of Kalaga Reservoir, Lummox County. Step into the supply closet; the card is on top of a large battery against the back wall. |
 | [ ] ^w0o852 | 475 | Ed Comics | Side Effect (Pink) | East Lummox County, the closed Tallaloko gas station just east of Lake Tallaloko. The card is on the front counter ledge of the Finn's Diner kiosk next to it. |
 | [ ] ^fshly7 | 103 | LC Swingers | Blake Balls (Bronze) | East shore of Lake Tallaloko, gray house. Walk around to the back entrance and check on top of the shoe rack. |
-| [ ] ^jkgsi9 | 119 | LC Swingers | Mario Rugama (Silver) | At the Xero gas station on US-628 in Millport, walk around to the north side of the building and check the top of the bench there. |
+| [ ] ^jkgsi9 | 119 | LC Swingers | Mario Rugama (Silver) ❓ | At the Xero gas station on US-628 in Millport, walk around to the north side of the building and check the top of the bench there. |
 | [ ] ^3hwtmy | 168 | LC Wrath | Robbie Stine (Silver) | Mount Kalaga National Park, Lummox County, at Stone Hills Sawmill, south of the 247 Gas in West Kalaga. Climb the ladder on the building with the smoke stack to reach the office. The card is on the corner of the desk. |
 | [ ] ^n1qfkd | 170 | LC Wrath | Thien Trinh (Bronze) | In Grayson, turn off SR-45 at the weathered church with a small graveyard in front. Search the headstones for the Bronze card leaning on an unmarked gravestone. |
 | [ ] ^vy7fns | 187 | LS Corkers | Miguel Ayala | Found in eastern Moreau at the Moreau Pass State Park Ranger Station. Step onto the outdoor patio and check the top of the stone railing. |
@@ -878,14 +1347,14 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^qznhj0 | 267 | Top Hooker | Kalisha (Bronze) | Mount Kalaga National Park, woods near Forest Mill Rd in the eastern part of the park. Find the small campsite and check on top of the sleeping bag. |
 | [ ] ^8v1xxr | 268 | Top Hooker | Kalisha (Silver) | Lummox County, southwest of the town of Bonanza on the western shoreline. Walk to the end of the concrete dock and look on the metal anchor hitch to pick up the card. |
 | [ ] ^oif2pw | 272 | Top Hooker | Sapphire (Silver) | Moreau, inside the MacAlister Gold Mine. Find the car flattened under a rockslide and open its trunk to get the card. |
-| [ ] ^0dfax7 | 277 | Top Hooker | Drake (Gold) | Moreau, the run-down burnt-out hut on the eastern edge of the MacAlister Gold Mine grounds. Go inside and check the wooden workbench. |
+| [ ] ^0dfax7 | 277 | Top Hooker | Drake (Gold) ❓ | Moreau, the run-down burnt-out hut on the eastern edge of the MacAlister Gold Mine grounds. Go inside and check the wooden workbench. |
 | [ ] ^ajcyn4 | 7 | VC Flamingos | Harold Toye (Silver) | Grayson in Lummox County, beside a wooden house near SR-45. The card lies on the ground under the rocking chair, below the US flag hung on the side of the house. |
-| [ ] ^l3o6rj | 60 | VC Manatees | Tusi Taufua (Green) | Grayson in South West Lummox County, at a weathered house on SR-45 with an open overhang. Under the cover, check the shelving unit; the card sits on the second shelf from the bottom. |
-| [ ] ^gwf2in | 61 | VC Manatees | Tusi Taufua (Silver) | East Lummox County, entryway of Overkeel Boatyard & Marina, on the side of the corkboard. Card sets only become available after the Chapter 1 mission " Gone Fishing ". |
+| [ ] ^l3o6rj | 60 | VC Manatees | Tusi Taufua (Green) ❓ | Grayson in South West Lummox County, at a weathered house on SR-45 with an open overhang. Under the cover, check the shelving unit; the card sits on the second shelf from the bottom. |
+| [ ] ^gwf2in | 61 | VC Manatees | Tusi Taufua (Silver) ❓ | East Lummox County, entryway of Overkeel Boatyard & Marina, on the side of the corkboard. Card sets only become available after the Chapter 1 mission " Gone Fishing ". |
 
-#### Ambrosia (16 cards)
+##### Ambrosia (16 cards)
 
-**Sets you finish here:** VC Flamingos, Club De Futbol, LC Swingers, LS Panic, Ratface.
+**Sets you finish here:** VC Flamingos, Club De Futbol, LC Swingers, LS Panic, LS Pounders, Ratface.
 
 | Got | Map # | Set | Card | Where |
 | --- | --- | --- | --- | --- |
@@ -906,9 +1375,9 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^yxr9xf | 63 | VC Manatees | Maleek Rivers (Silver) | Ambrosia, Vital Lines Telecommunications off Reservoir St in the north of town. Climb the radio tower above the building all the way to the summit, where the card sits on top of the electrical box. |
 | [ ] ^nkrc2c | 66 | VC Manatees | George Macklerath (Gold) | Detached garage of the light-blue house on the west side of Ambrosia. The card rests on a wooden ledge on the garage wall. |
 
-#### Grassrivers (7 cards)
+##### Grassrivers (6 cards)
 
-**Sets you finish here:** Backyard Wrestling, VC Manatees, LS Corkers, LS Pounders, Top Hooker, Ed Comics.
+**Sets you finish here:** Backyard Wrestling, VC Manatees, LS Corkers, Top Hooker, Ed Comics.
 
 | Got | Map # | Set | Card | Where |
 | --- | --- | --- | --- | --- |
@@ -916,7 +1385,6 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^vtezh6 | 449 | Ed Comics | Diagnosis (Orange) | Climb all the way up to the upper roof of the Grassrivers Visitor Center. A large bird's nest sits in a corner of the roof with the Orange card tucked inside. |
 | [ ] ^311tcr | 478 | Ed Comics | Vaccerine (Pink) | In northwestern Grassrivers, drive US-82 to the Lost Mines Souvenirs store and walk around the back to a small shed. The Pink card is on the second shelf of the shelving unit inside. |
 | [ ] ^sblbrs | 190 | LS Corkers | Samuel Buono (Silver) | Grassrivers, Mariana County Sheriff's Office on US-82. Climb the radio tower outside the station to the top and check on top of the electrical box. |
-| [ ] ^ztmr3j | 227 | LS Pounders | Laki Maivia (Bronze) | Locked in a safe on the mini-fridge inside the trailer on the southwest side of Cottonmouth Lake, on the northwest edge of the lake's southern island. The combination is 44017: interact with the photos on the wall to the left of the safe and zoom in on the highlighted numbers. The safe also holds some cash, and the Search The Burned Houses mission leads you to this trailer. |
 | [ ] ^y2eg2y | 271 | Top Hooker | Sapphire (Gold) | Grassrivers has a stone tower in its central west, and this card rests on a narrow ledge at the very top. The tower's ladder is broken and starts out of reach, so park a vehicle against the base and stand on its roof to grab it. |
 | [ ] ^rc3tsc | 50 | VC Manatees | Anthony Ross (Green) | Drive into western Pelican Valley and look for a small swamp outpost with an outdoor toilet. The Green card is tucked into a magazine sitting beside that toilet. |
 
