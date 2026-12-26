@@ -30,7 +30,7 @@ One section per county with everything you can tick off there: cards, Jason’s 
 
 #### Cards (175)
 
-**Sets you finish here** (if you go in the order of these sections): none yet.
+**Sets you finish here** (if you go in the order of these sections): none yet. Each card’s set is in its set chart on card day.
 
 | Got | Map # | Set | Card | Where |
 | --- | --- | --- | --- | --- |
@@ -378,214 +378,235 @@ Not Kenton’s wrecks (you have those). Dive close to each one and it counts.
 
 :::
 
-::: 📍 Leonida Keys (Mariana County): 62 cards, 4 Jason styles, 1 tattoo, 7 watches, 9 magazines, 24 WAiNK spots, 30 flamingo spots, 24 dives, 4 challenges
+::: 📍 Mariana County (the Keys and Grassrivers): 68 cards, 4 Jason styles, 1 tattoo, 7 watches, 9 magazines, 29 WAiNK spots, 37 flamingo spots, 25 dives, 5 challenges
 
-#### Cards (62)
+Every list here is sorted by area (Key Lento, Southwind, Mile Zero, the small keys, Watson Bay, Capri, then Grassrivers and the north), so everything in one place sits together. “Unclear” means the directions don’t name the area.
 
-**Sets you finish here** (if you go in the order of these sections): none yet.
+#### Cards (68)
 
-| Got | Map # | Set | Card | Where |
+**Sets you finish here** (if you go in the order of these sections): none yet. Each card’s set is in its set chart on card day.
+
+| Got | Area | Map # | Card | Where |
 | --- | --- | --- | --- | --- |
-| [ ] ^zab7lq | 248 | Backyard Wrestling | Cherry O'Glade | Breakwater Quarry in North Mariana County, at the southern corner along the rail tracks. The card is inside the derelict train car parked there, and is worth about $75. |
-| [ ] ^zfv0lu | 250 | Backyard Wrestling | Danny McLean | Watson Bay, the red house raised over a small outdoor workout area on the east side of the northern island. Duck underneath; the card lies by a magazine below the punching bag. |
-| [ ] ^jsx15x | 253 | Backyard Wrestling | L.Heavy | Watson Bay, northwestern waterfront. Look under the crane that overhangs the water, on the ledge beside a ladder. |
-| [ ] ^rbyaur | 93 | Club De Futbol | Oskar Wolff (Dusty Pink) | Capri, waterfront warehouse in the north, on the corkboard in the second-floor office. Collecting any 3 full sets unlocks the " Don't Touch My Deck " achievement or trophy. |
-| [ ] ^coyn14 | 98 | Club De Futbol | Renata Vasquez (Teal) | North Mariana County, rundown shed on the Pigeon Plum Rd farm, in the corner by a folding chair. |
-| [ ] ^o766mw | 101 | Club De Futbol | Leon Correo (Gold) | Mariana County: Mansion on Ravella Dr in southeast Capri. Go up to the second floor and take the card off the marble TV stand. |
-| [ ] ^hl0ji8 | 297 | Delights Dancers | Thelma | Key Lento, Mariana County: climb the tall Badger tower beside the Badger warehouse in the middle of the island, northeast of Donnie's Trailer. In the control room at the top, the card is on the desk next to a TV showing No Signal. |
-| [ ] ^ybplpl | 299 | Delights Dancers | Chip | Mariana County, Watson Bay: in a bedroom of the house on the west side of the north end. A cocaine flamingo stands behind the house next door. |
-| [ ] ^0bgkdt | 470 | Ed Comics | Rightwing (Bronze) | Found in northern Key Lento at the 247 gas station on Sunbelt Hwy, east of the Rusty Anchor, the one with a giant slushy cup over the pumps. Climb the ladder at the side to reach the roof, jump over to the cup and grab the card from the wooden boards underneath it. |
-| [ ] ^h3uzo0 | 477 | Ed Comics | Vaccerine (Orange) | Behind the Elegance hair salon on South Cunningham Dr in central Capri. Climb onto the small roof of the yellow building right behind it; the card is in a corner. |
-| [ ] ^i234rj | 138 | LC Penetrators | Lev Volkov (Silver) | Peninsula northwest of Capri, large villa with a detached garage. The garage is set up as a home gym; the card is on the corner of the counter. |
-| [ ] ^xepu0i | 140 | LC Penetrators | Remy Herbert (Bright Orange) | Key Lento, on Surfside Dr behind the Crastenburg resort, west of its poolside bar. Inside the small fenced basketball court, check the ground in the corner by the chain-link fence next to a white backpack. |
-| [ ] ^4h1ruk | 146 | LC Penetrators | Wenyen Deng | On Longship Dr in southwestern Watson Bay, step out onto the waterfront platform between the Yellow Jack Sports Bar and the small shed behind its ATM. The card sits on top of the electrical box in the corner and sells for only about $20. |
-| [ ] ^37leqm | 148 | LC Penetrators | Remy Herbert (Navy Blue) | Northwestern Capri, tan villa on Clovis Way just west of Volcano Coffee Co. Enter the garage, which is set up as a home gym, and check on top of the counter. |
-| [ ] ^2x1j7g | 149 | LC Penetrators | Noah Marcus (Gold) | Mariana County, Riquezas Keys: in the northern watchtower on the large southwestern island. Climb to the upper platform of the metal tower and look next to the blue plastic chair. |
-| [ ] ^y37xxn | 105 | LC Swingers | Blake Balls (Silver) | Capri, garage attached to a pink house on Clovis Way in the northwest of town. Look in the wall-mounted cabinet; the card is on the second shelf. |
-| [ ] ^i3fbn0 | 106 | LC Swingers | Christian Delgado | Head to the Shoeless Keys recreation area by the docks and find the stack of green lockers. The card is lying flat on top of them, above eye level. |
-| [ ] ^q0m0yu | 108 | LC Swingers | Christian Freeman (Navy Blue) | Watson Bay, behind a blue apartment on Longship Dr, on a ledge under the back wall. Card sets only become available after the Chapter 1 mission " Gone Fishing ". |
-| [ ] ^uvy2vk | 112 | LC Swingers | Duke King (Silver) | North Mariana County, Breakwater Quarry. Head to the center of the quarry, enter the modular office building and look on top of a filing cabinet. |
-| [ ] ^ktjtpb | 115 | LC Swingers | Lalo Velasco (Gold) | Lalo Velasco's Gold card is in Capri, in the villa on Ravella Dr, the first house east of the beach. Go into its garage and check the second shelf of the back storage area. |
-| [ ] ^tijx3z | 159 | LC Wrath | B'ryan Barnett (Silver) | Perry's Famous Wide Burgers food truck by the beach parking lot on Loggerhead Rd, Bobcat Key. The card sits on the exterior window ledge, so there is no need to get inside. |
-| [ ] ^xbv78b | 163 | LC Wrath | Christian Yee (Silver) | Jackals football field off US-183 in Capri. Climb to the top tier of the eastern bleachers to find the card. |
-| [ ] ^j1nd1e | 171 | LC Wrath | Thien Trinh (Gold) | Watson Bay, Mariana County: find the Bitehouse restaurant on Longship Drive and climb the tower on its roof. The card rests on the glass ledge at the very top and fetches about $3,150 at a pawn shop, one of the priciest in the set. |
-| [ ] ^jqond6 | 173 | LC Wrath | Dartanyon Pearson | Key Lento, Mariana County: on the fireplace of the break-in house in north-central Key Lento, the same house that holds Trigger Happy (Issue 99) . |
-| [ ] ^z8w22m | 189 | LS Corkers | Samuel Buono (Navy Blue) | Wooden house with a red banner and a garden gnome on Seabell Ave, Watson Bay. The card is on top of the outdoor patio bench beside the gnome. Pawn value is around $660. |
-| [ ] ^yjfuxp | 196 | LS Corkers | Franklin Turner (Gold) ❓ | Mariana County, Capri: upstairs in the mansion on Coconut Cove Ct at the start of the southeast finger, on top of the dresser beside the staircase. The High Bun and Mymy Clip hair magazine is in the same house. |
-| [ ] ^clh12o | 198 | LS Corkers | Jonah Clemmons (Silver) | Found in Watson Bay, Mariana County, at a small riverfront house on the northern island, southwest of the safehouse and south of the T-shaped dock. Check the table against the wall in the back bedroom. |
-| [ ] ^22av5f | 209 | LS Panic | Marquise Bernard | Found in Key Lento on the dock by Kenton's Island Dreams Boat Charters on Dolphin Dr. The card is on top of the barrel just left of the shop entrance. |
-| [ ] ^wa0cgj | 211 | LS Panic | Nikkander Orlov (Silver) | Found on the eastern edge of Watson Bay at a green house off Seabell Ave. Walk under the covered overhang beside the house and check the second shelf from the bottom of the storage cabinet. |
-| [ ] ^r0wf3n | 243 | LS Pounders | Lionel Taber | Key Lento, Mariana County: the party house on Dolphin Dr, up the outside stairs. The card sits on the toilet in the bathroom to the left of the entrance. |
-| [ ] ^zey9ug | 245 | LS Pounders | Granian Beach | Mariana County, at the north end of Watson Bay on Kingston Rd near the bridge leading out of town, just west of the Chip card house. Walk into the cluttered white house packed with hoarded junk and look on the bedroom floor. |
-| [ ] ^n0vpbo | 375 | Ratface | Death of Swallow (Blue) | Key Lento, crime scene house in the southeast, on the kitchen floor under a bookshelf. The Blue version is separate from the Maroon and Purple Death of Swallow cards, and every one counts toward The Legends of Ratface, a set of 36 cards. |
-| [ ] ^e0kcaw | 379 | Ratface | Diddler (Maroon) | East of Capri, Mariana County, in the cornfield just north of the Nehrling River: take Terrapin Rd to the corn maze and climb its watchtower. The card sits on the tower wall at a corner of the railing. |
-| [ ] ^wj801m | 383 | Ratface | Disastrous Duo (Purple) | North Mariana County: turn off Terrapin Rd into the campground in the northwest, north of the Nehrling River. Walk round behind Building #2 and check the top of the rear balcony railing. |
-| [ ] ^7szetu | 385 | Ratface | iFred (Maroon) | Watson Bay, white house in the north, on the windowsill of the backyard rabbit castle. You also need the Blue and Purple iFred cards to finish The Legends of Ratface, a set of 36 cards. |
-| [ ] ^hixqyr | 389 | Ratface | Ratface (Blue) | Marshland Animal Park in northern Gullet Marsh, Mariana County: on the ledge behind the coin-operated feed dispenser near the Burmese Python enclosure. |
-| [ ] ^eqjcdg | 390 | Ratface | Ratface (Maroon) | Found in Capri at the yellow villa on Coconut Cove Ct. Go into the backyard and look on the dog bed sitting on the roof of the dog house. |
-| [ ] ^qx8prv | 393 | Ratface | Silver Age Betrayal (Maroon) | Bobcat Key, the small seaside parking lot by Bobcat Bight on the north edge of the key, reached by a side road off Loggerhead Rd. The card is in the women's restroom there. |
-| [ ] ^n1lb77 | 403 | Ratface | Wokester (Blue) | Key Lento, outside The Wonder Whale clothing shop in the south. The card sits at the end of the bench on the northeast corner of the shop. |
-| [ ] ^c2kclx | 404 | Ratface | Wokester (Maroon) | Southern Watson Bay, inside Randy's Big Gas Mart . Break through the staff-only door at the back, follow the employee hallway and look in the open filing cabinet. |
-| [ ] ^ggfn8x | 407 | Ratface | Silver Age Betrayal (Purple) | Mariana County, Watson Bay: break into the garage of the rectangular house west of Top Fun Drones. The card sits on top of a chest freezer inside. |
-| [ ] ^sdj4s3 | 408 | Ratface | Captain Kreuks (Maroon) | Found on the central coast of Corsair Key, Mariana County, between the boat launch and Ocean Sound Rd. Enter the beachfront women's restroom and check the top of the soap dispenser. |
-| [ ] ^zmiw9a | 260 | Top Hooker | Angel (Silver) | Behind the Dome Depot buildings in Big Pine, Mariana County, find the small walled electrical enclosure close to the road. Step inside the enclosure and look under the chair for the Silver card. |
-| [ ] ^kapkxr | 274 | Top Hooker | Boris (Gold) | North-east of Grassrivers, Mariana County: in the large abandoned dock area, find the small white building by the perimeter fence. The card is on the ledge at the top of the short steps by its entrance. |
-| [ ] ^5k92v3 | 275 | Top Hooker | Kalisha (Gold) | Capri, the water tower in the southeast of the island. Climb the ladder all the way up; the card waits on the top platform. |
-| [ ] ^fji0hw | 276 | Top Hooker | Drake (Silver) ❓ | Mariana County: beside a tent on the small island east of the Key Lento Pay 'n' Spray. Take a boat across and walk to the north end of the beach, where the card lies on the ground near a deck chair and a magazine. The Silver version sells for $300. |
-| [ ] ^i2gba8 | 280 | Top Hooker | Beverly (Gold) | Mariana County, Riquezas Keys: on the sand beside a single deck chair on the large southwestern island, the one with the radome scan. The Gold version is separate from the Bronze and Silver Beverly cards, and every one counts toward America's Next Top Hooker, a set of 24 cards. |
-| [ ] ^rf1xh5 | 2 | VC Flamingos | Angel Cienfuegos (Pink) ❓ | Abismo Key, on the wooden decking behind the beach houses by the southern beachfront restroom. The card sits on a fence post at the back of the deck. |
-| [ ] ^fg19rx | 8 | VC Flamingos | Jude Flores | Key Lento, Bugners Getaways, on the first-floor patio outside Apartment 13. You can walk straight up to the patio. |
-| [ ] ^rh5oyz | 11 | VC Flamingos | Julian Cruz (Silver) | Watson Bay, on the balcony at the back of the commercial building on Sweetbay Rd. Climb the scaffolding stairs to reach the top-floor left apartment balcony. |
-| [ ] ^qpy7yy | 14 | VC Flamingos | Mateo Caballero (Gold) ❓ | Watson Bay water tower. Climb a long ladder followed by a shorter one to reach the eagle's nest at the top, where the card is. |
-| [ ] ^mflwd5 | 17 | VC Flamingos | Ulysses Whitlock (Bronze) | Capri, behind Nola and Oscar's Seafood on Beacon Cir. The card is in a small storage building squeezed between two others, on the side of the corkboard. |
-| [ ] ^lzcoqm | 22 | VC Flamingos | Elias Delgado (Silver) | Mariana County, Watson Bay: break into the detached garage along Beaumont Avenue, next to the JD's Fabrication warehouse across the river near Soaring Phoenix. The card lies on the workbench inside, and opening the garage sets off an alarm. It sells for about $1,200 at a pawn shop. |
-| [ ] ^20al72 | 54 | VC Manatees | Dominic Brizzolato (Silver) | North Mariana County, at the construction site by the Nehrling River. Go into the modular site building, walk the hallway to its far end and pick the card up from the desk there. |
-| [ ] ^4xji5w | 55 | VC Manatees | Gouwan Marcus | Water tank beside the Capri City Jackals stadium in Capri. Climb to the top of the tank; the card is tucked under the safety railing along the top edge. |
-| [ ] ^jvshb1 | 65 | VC Manatees | George Macklerath (Bronze) | Corsair Key: a house built out over the water on the docks in the northeastern bay. Climb to its upper patio and look between the two lawn chairs. |
-| [ ] ^dfhct9 | 67 | VC Manatees | George Macklerath (Silver) | Yellow waterfront house on Surfside Dr, Key Lento, at the kitchen fridge (reported on its side). Walking in triggers a crime report, so grab it and get out fast. Pawn value is about $500. |
-| [ ] ^pd1q7k | 35 | VC Narcos | Dylan Ezequiel Mack Jr. (Silver) | Capri, house on Azalea St that is being fumigated, on the TV stand. Collecting any 3 full sets unlocks the " Don't Touch My Deck " achievement or trophy. |
-| [ ] ^zve9pv | 36 | VC Narcos | Kyle Lewicki (Orange) | Capri, back corner between This Grace Boutique and the Antheia building. Take the stairs up behind the Hair by Clair salon; the card lies on a table wedged into the corner. |
-| [ ] ^9vwc7f | 39 | VC Narcos | Leroy Rook (Bronze) | Royal Bay Marina warehouse in Watson Bay, back office on the second floor. The card is locked in the safe there: the code is the last four digits of the marina company's phone number, or blow the safe with sticky bombs. Sells for around $4,800 at a pawn shop. |
-| [ ] ^ty3npy | 46 | VC Narcos | Carl Kasey | Key Lento, Mariana County: in Key Lento Public Park by the basketball court on Surfside Dr. The card is on the ground among some bags under the bench next to the court, close to a picnic table. |
-| [ ] ^8amt7w | 47 | VC Narcos | Nicky McVee (Silver) | Mariana County, Watson Bay: small blue house on Seabell Ave, south of the main road just outside downtown and southwest of Top Fun Drones. The card is on the side of the kitchen fridge. The door is alarmed, so breaking in sets off a crime alert. |
+| [ ] ^hl0ji8 | Key Lento | 297 | Thelma | Key Lento, Mariana County: climb the tall Badger tower beside the Badger warehouse in the middle of the island, northeast of Donnie's Trailer. In the control room at the top, the card is on the desk next to a TV showing No Signal. |
+| [ ] ^0bgkdt | Key Lento | 470 | Rightwing (Bronze) | Found in northern Key Lento at the 247 gas station on Sunbelt Hwy, east of the Rusty Anchor, the one with a giant slushy cup over the pumps. Climb the ladder at the side to reach the roof, jump over to the cup and grab the card from the wooden boards underneath it. |
+| [ ] ^xepu0i | Key Lento | 140 | Remy Herbert (Bright Orange) | Key Lento, on Surfside Dr behind the Crastenburg resort, west of its poolside bar. Inside the small fenced basketball court, check the ground in the corner by the chain-link fence next to a white backpack. |
+| [ ] ^jqond6 | Key Lento | 173 | Dartanyon Pearson | Key Lento, Mariana County: on the fireplace of the break-in house in north-central Key Lento, the same house that holds Trigger Happy (Issue 99) . |
+| [ ] ^22av5f | Key Lento | 209 | Marquise Bernard | Found in Key Lento on the dock by Kenton's Island Dreams Boat Charters on Dolphin Dr. The card is on top of the barrel just left of the shop entrance. |
+| [ ] ^r0wf3n | Key Lento | 243 | Lionel Taber | Key Lento, Mariana County: the party house on Dolphin Dr, up the outside stairs. The card sits on the toilet in the bathroom to the left of the entrance. |
+| [ ] ^n0vpbo | Key Lento | 375 | Death of Swallow (Blue) | Key Lento, crime scene house in the southeast, on the kitchen floor under a bookshelf. The Blue version is separate from the Maroon and Purple Death of Swallow cards, and every one counts toward The Legends of Ratface, a set of 36 cards. |
+| [ ] ^n1lb77 | Key Lento | 403 | Wokester (Blue) | Key Lento, outside The Wonder Whale clothing shop in the south. The card sits at the end of the bench on the northeast corner of the shop. |
+| [ ] ^fji0hw | Key Lento | 276 | Drake (Silver) ❓ | Mariana County: beside a tent on the small island east of the Key Lento Pay 'n' Spray. Take a boat across and walk to the north end of the beach, where the card lies on the ground near a deck chair and a magazine. The Silver version sells for $300. |
+| [ ] ^fg19rx | Key Lento | 8 | Jude Flores | Key Lento, Bugners Getaways, on the first-floor patio outside Apartment 13. You can walk straight up to the patio. |
+| [ ] ^dfhct9 | Key Lento | 67 | George Macklerath (Silver) | Yellow waterfront house on Surfside Dr, Key Lento, at the kitchen fridge (reported on its side). Walking in triggers a crime report, so grab it and get out fast. Pawn value is about $500. |
+| [ ] ^ty3npy | Key Lento | 46 | Carl Kasey | Key Lento, Mariana County: in Key Lento Public Park by the basketball court on Surfside Dr. The card is on the ground among some bags under the bench next to the court, close to a picnic table. |
+| [ ] ^rf1xh5 | Abismo Key | 2 | Angel Cienfuegos (Pink) ❓ | Abismo Key, on the wooden decking behind the beach houses by the southern beachfront restroom. The card sits on a fence post at the back of the deck. |
+| [ ] ^sdj4s3 | Corsair Key | 408 | Captain Kreuks (Maroon) | Found on the central coast of Corsair Key, Mariana County, between the boat launch and Ocean Sound Rd. Enter the beachfront women's restroom and check the top of the soap dispenser. |
+| [ ] ^jvshb1 | Corsair Key | 65 | George Macklerath (Bronze) | Corsair Key: a house built out over the water on the docks in the northeastern bay. Climb to its upper patio and look between the two lawn chairs. |
+| [ ] ^2x1j7g | Riquezas Keys | 149 | Noah Marcus (Gold) | Mariana County, Riquezas Keys: in the northern watchtower on the large southwestern island. Climb to the upper platform of the metal tower and look next to the blue plastic chair. |
+| [ ] ^i2gba8 | Riquezas Keys | 280 | Beverly (Gold) | Mariana County, Riquezas Keys: on the sand beside a single deck chair on the large southwestern island, the one with the radome scan. The Gold version is separate from the Bronze and Silver Beverly cards, and every one counts toward America's Next Top Hooker, a set of 24 cards. |
+| [ ] ^i3fbn0 | Shoeless Keys | 106 | Christian Delgado | Head to the Shoeless Keys recreation area by the docks and find the stack of green lockers. The card is lying flat on top of them, above eye level. |
+| [ ] ^tijx3z | Bobcat Key | 159 | B'ryan Barnett (Silver) | Perry's Famous Wide Burgers food truck by the beach parking lot on Loggerhead Rd, Bobcat Key. The card sits on the exterior window ledge, so there is no need to get inside. |
+| [ ] ^qx8prv | Bobcat Key | 393 | Silver Age Betrayal (Maroon) | Bobcat Key, the small seaside parking lot by Bobcat Bight on the north edge of the key, reached by a side road off Loggerhead Rd. The card is in the women's restroom there. |
+| [ ] ^zfv0lu | Watson Bay | 250 | Danny McLean | Watson Bay, the red house raised over a small outdoor workout area on the east side of the northern island. Duck underneath; the card lies by a magazine below the punching bag. |
+| [ ] ^jsx15x | Watson Bay | 253 | L.Heavy | Watson Bay, northwestern waterfront. Look under the crane that overhangs the water, on the ledge beside a ladder. |
+| [ ] ^ybplpl | Watson Bay | 299 | Chip | Mariana County, Watson Bay: in a bedroom of the house on the west side of the north end. A cocaine flamingo stands behind the house next door. |
+| [ ] ^4h1ruk | Watson Bay | 146 | Wenyen Deng | On Longship Dr in southwestern Watson Bay, step out onto the waterfront platform between the Yellow Jack Sports Bar and the small shed behind its ATM. The card sits on top of the electrical box in the corner and sells for only about $20. |
+| [ ] ^q0m0yu | Watson Bay | 108 | Christian Freeman (Navy Blue) | Watson Bay, behind a blue apartment on Longship Dr, on a ledge under the back wall. Card sets only become available after the Chapter 1 mission " Gone Fishing ". |
+| [ ] ^j1nd1e | Watson Bay | 171 | Thien Trinh (Gold) | Watson Bay, Mariana County: find the Bitehouse restaurant on Longship Drive and climb the tower on its roof. The card rests on the glass ledge at the very top and fetches about $3,150 at a pawn shop, one of the priciest in the set. |
+| [ ] ^z8w22m | Watson Bay | 189 | Samuel Buono (Navy Blue) | Wooden house with a red banner and a garden gnome on Seabell Ave, Watson Bay. The card is on top of the outdoor patio bench beside the gnome. Pawn value is around $660. |
+| [ ] ^clh12o | Watson Bay | 198 | Jonah Clemmons (Silver) | Found in Watson Bay, Mariana County, at a small riverfront house on the northern island, southwest of the safehouse and south of the T-shaped dock. Check the table against the wall in the back bedroom. |
+| [ ] ^wa0cgj | Watson Bay | 211 | Nikkander Orlov (Silver) | Found on the eastern edge of Watson Bay at a green house off Seabell Ave. Walk under the covered overhang beside the house and check the second shelf from the bottom of the storage cabinet. |
+| [ ] ^zey9ug | Watson Bay | 245 | Granian Beach | Mariana County, at the north end of Watson Bay on Kingston Rd near the bridge leading out of town, just west of the Chip card house. Walk into the cluttered white house packed with hoarded junk and look on the bedroom floor. |
+| [ ] ^7szetu | Watson Bay | 385 | iFred (Maroon) | Watson Bay, white house in the north, on the windowsill of the backyard rabbit castle. You also need the Blue and Purple iFred cards to finish The Legends of Ratface, a set of 36 cards. |
+| [ ] ^c2kclx | Watson Bay | 404 | Wokester (Maroon) | Southern Watson Bay, inside Randy's Big Gas Mart . Break through the staff-only door at the back, follow the employee hallway and look in the open filing cabinet. |
+| [ ] ^ggfn8x | Watson Bay | 407 | Silver Age Betrayal (Purple) | Mariana County, Watson Bay: break into the garage of the rectangular house west of Top Fun Drones. The card sits on top of a chest freezer inside. |
+| [ ] ^rh5oyz | Watson Bay | 11 | Julian Cruz (Silver) | Watson Bay, on the balcony at the back of the commercial building on Sweetbay Rd. Climb the scaffolding stairs to reach the top-floor left apartment balcony. |
+| [ ] ^qpy7yy | Watson Bay | 14 | Mateo Caballero (Gold) ❓ | Watson Bay water tower. Climb a long ladder followed by a shorter one to reach the eagle's nest at the top, where the card is. |
+| [ ] ^lzcoqm | Watson Bay | 22 | Elias Delgado (Silver) | Mariana County, Watson Bay: break into the detached garage along Beaumont Avenue, next to the JD's Fabrication warehouse across the river near Soaring Phoenix. The card lies on the workbench inside, and opening the garage sets off an alarm. It sells for about $1,200 at a pawn shop. |
+| [ ] ^9vwc7f | Watson Bay | 39 | Leroy Rook (Bronze) | Royal Bay Marina warehouse in Watson Bay, back office on the second floor. The card is locked in the safe there: the code is the last four digits of the marina company's phone number, or blow the safe with sticky bombs. Sells for around $4,800 at a pawn shop. |
+| [ ] ^8amt7w | Watson Bay | 47 | Nicky McVee (Silver) | Mariana County, Watson Bay: small blue house on Seabell Ave, south of the main road just outside downtown and southwest of Top Fun Drones. The card is on the side of the kitchen fridge. The door is alarmed, so breaking in sets off a crime alert. |
+| [ ] ^rbyaur | Capri | 93 | Oskar Wolff (Dusty Pink) | Capri, waterfront warehouse in the north, on the corkboard in the second-floor office. Collecting any 3 full sets unlocks the " Don't Touch My Deck " achievement or trophy. |
+| [ ] ^o766mw | Capri | 101 | Leon Correo (Gold) | Mariana County: Mansion on Ravella Dr in southeast Capri. Go up to the second floor and take the card off the marble TV stand. |
+| [ ] ^h3uzo0 | Capri | 477 | Vaccerine (Orange) | Behind the Elegance hair salon on South Cunningham Dr in central Capri. Climb onto the small roof of the yellow building right behind it; the card is in a corner. |
+| [ ] ^i234rj | Capri | 138 | Lev Volkov (Silver) | Peninsula northwest of Capri, large villa with a detached garage. The garage is set up as a home gym; the card is on the corner of the counter. |
+| [ ] ^37leqm | Capri | 148 | Remy Herbert (Navy Blue) | Northwestern Capri, tan villa on Clovis Way just west of Volcano Coffee Co. Enter the garage, which is set up as a home gym, and check on top of the counter. |
+| [ ] ^y37xxn | Capri | 105 | Blake Balls (Silver) | Capri, garage attached to a pink house on Clovis Way in the northwest of town. Look in the wall-mounted cabinet; the card is on the second shelf. |
+| [ ] ^ktjtpb | Capri | 115 | Lalo Velasco (Gold) | Lalo Velasco's Gold card is in Capri, in the villa on Ravella Dr, the first house east of the beach. Go into its garage and check the second shelf of the back storage area. |
+| [ ] ^xbv78b | Capri | 163 | Christian Yee (Silver) | Jackals football field off US-183 in Capri. Climb to the top tier of the eastern bleachers to find the card. |
+| [ ] ^yjfuxp | Capri | 196 | Franklin Turner (Gold) ❓ | Mariana County, Capri: upstairs in the mansion on Coconut Cove Ct at the start of the southeast finger, on top of the dresser beside the staircase. The High Bun and Mymy Clip hair magazine is in the same house. |
+| [ ] ^e0kcaw | Capri | 379 | Diddler (Maroon) | East of Capri, Mariana County, in the cornfield just north of the Nehrling River: take Terrapin Rd to the corn maze and climb its watchtower. The card sits on the tower wall at a corner of the railing. |
+| [ ] ^eqjcdg | Capri | 390 | Ratface (Maroon) | Found in Capri at the yellow villa on Coconut Cove Ct. Go into the backyard and look on the dog bed sitting on the roof of the dog house. |
+| [ ] ^5k92v3 | Capri | 275 | Kalisha (Gold) | Capri, the water tower in the southeast of the island. Climb the ladder all the way up; the card waits on the top platform. |
+| [ ] ^mflwd5 | Capri | 17 | Ulysses Whitlock (Bronze) | Capri, behind Nola and Oscar's Seafood on Beacon Cir. The card is in a small storage building squeezed between two others, on the side of the corkboard. |
+| [ ] ^4xji5w | Capri | 55 | Gouwan Marcus | Water tank beside the Capri City Jackals stadium in Capri. Climb to the top of the tank; the card is tucked under the safety railing along the top edge. |
+| [ ] ^pd1q7k | Capri | 35 | Dylan Ezequiel Mack Jr. (Silver) | Capri, house on Azalea St that is being fumigated, on the TV stand. Collecting any 3 full sets unlocks the " Don't Touch My Deck " achievement or trophy. |
+| [ ] ^zve9pv | Capri | 36 | Kyle Lewicki (Orange) | Capri, back corner between This Grace Boutique and the Antheia building. Take the stairs up behind the Hair by Clair salon; the card lies on a table wedged into the corner. |
+| [ ] ^iujwtm | Pelican Valley | 251 | J.D. Wild | One copy sits in Pelican Valley, Grassrivers, in a shack where the card rests in the jaws of an alligator head, northeast of the Manatee Motel Kingfishers spot. Another can be found in Grayson, in a yellow box on the back deck of a house north of the Pay 'n' Spray. |
+| [ ] ^rc3tsc | Pelican Valley | 50 | Anthony Ross (Green) | Drive into western Pelican Valley and look for a small swamp outpost with an outdoor toilet. The Green card is tucked into a magazine sitting beside that toilet. |
+| [ ] ^vtezh6 | Grassrivers | 449 | Diagnosis (Orange) | Climb all the way up to the upper roof of the Grassrivers Visitor Center. A large bird's nest sits in a corner of the roof with the Orange card tucked inside. |
+| [ ] ^311tcr | Grassrivers | 478 | Vaccerine (Pink) | In northwestern Grassrivers, drive US-82 to the Lost Mines Souvenirs store and walk around the back to a small shed. The Pink card is on the second shelf of the shelving unit inside. |
+| [ ] ^sblbrs | Grassrivers | 190 | Samuel Buono (Silver) | Grassrivers, Mariana County Sheriff's Office on US-82. Climb the radio tower outside the station to the top and check on top of the electrical box. |
+| [ ] ^y2eg2y | Grassrivers | 271 | Sapphire (Gold) | Grassrivers has a stone tower in its central west, and this card rests on a narrow ledge at the very top. The tower's ladder is broken and starts out of reach, so park a vehicle against the base and stand on its roof to grab it. |
+| [ ] ^kapkxr | Grassrivers | 274 | Boris (Gold) | North-east of Grassrivers, Mariana County: in the large abandoned dock area, find the small white building by the perimeter fence. The card is on the ledge at the top of the short steps by its entrance. |
+| [ ] ^zmiw9a | Big Pine | 260 | Angel (Silver) | Behind the Dome Depot buildings in Big Pine, Mariana County, find the small walled electrical enclosure close to the road. Step inside the enclosure and look under the chair for the Silver card. |
+| [ ] ^hixqyr | Gullet Marsh | 389 | Ratface (Blue) | Marshland Animal Park in northern Gullet Marsh, Mariana County: on the ledge behind the coin-operated feed dispenser near the Burmese Python enclosure. |
+| [ ] ^zab7lq | Breakwater Quarry | 248 | Cherry O'Glade | Breakwater Quarry in North Mariana County, at the southern corner along the rail tracks. The card is inside the derelict train car parked there, and is worth about $75. |
+| [ ] ^coyn14 | North Mariana County | 98 | Renata Vasquez (Teal) | North Mariana County, rundown shed on the Pigeon Plum Rd farm, in the corner by a folding chair. |
+| [ ] ^uvy2vk | North Mariana County | 112 | Duke King (Silver) | North Mariana County, Breakwater Quarry. Head to the center of the quarry, enter the modular office building and look on top of a filing cabinet. |
+| [ ] ^wj801m | North Mariana County | 383 | Disastrous Duo (Purple) | North Mariana County: turn off Terrapin Rd into the campground in the northwest, north of the Nehrling River. Walk round behind Building #2 and check the top of the rear balcony railing. |
+| [ ] ^20al72 | North Mariana County | 54 | Dominic Brizzolato (Silver) | North Mariana County, at the construction site by the Nehrling River. Go into the modular site building, walk the hallway to its far end and pick the card up from the desk there. |
 
 #### Jason’s magazine styles (play as Jason)
 
-| Got | Style | Where |
-| --- | --- | --- |
-| [ ] ^k57nj7 | Square Goatee Facial Hair | Jason facial hair style priced at $45 ($40 with GTA+). The magazine lies on the bed in the bedroom of the trailer east of The Rusty Anchor on Key Lento, Mariana County; turn left after entering… |
-| [ ] ^rztyr1 | Red Braided Cornrows Top Knot Hair | Jason hairstyle costing $175 at the barber ($157 with GTA+). The magazine sits next to a wooden table near sun loungers on the roof of the round building north of Manatee's Rest on Key Lento, south of the spot where you… |
-| [ ] ^nk3qpy | Cowboy Horseshoe Facial Hair | Jason mustache style. Head northeast of Jim's Mini Mart in Watson Bay, Mariana County, and scan the magazine lying on a chair. The horseshoe mustache then shows up at barber shops. |
-| [ ] ^iviia4 | Mutton Chops Facial Hair | Sideburn style for Jason. Head to the Plaza Island Motel on the west side of the southern Watson Bay island in Mariana County and walk into the reception office; the magazine lies on a table to your left. |
+| Got | Area | Style | Where |
+| --- | --- | --- | --- |
+| [ ] ^k57nj7 | Key Lento | Square Goatee Facial Hair | Jason facial hair style priced at $45 ($40 with GTA+). The magazine lies on the bed in the bedroom of the trailer east of The Rusty Anchor on Key Lento, Mariana County; turn left after entering… |
+| [ ] ^rztyr1 | Key Lento | Red Braided Cornrows Top Knot Hair | Jason hairstyle costing $175 at the barber ($157 with GTA+). The magazine sits next to a wooden table near sun loungers on the roof of the round building north of Manatee's Rest on Key Lento, south of the spot where you… |
+| [ ] ^nk3qpy | Watson Bay | Cowboy Horseshoe Facial Hair | Jason mustache style. Head northeast of Jim's Mini Mart in Watson Bay, Mariana County, and scan the magazine lying on a chair. The horseshoe mustache then shows up at barber shops. |
+| [ ] ^iviia4 | Watson Bay | Mutton Chops Facial Hair | Sideburn style for Jason. Head to the Plaza Island Motel on the west side of the southern Watson Bay island in Mariana County and walk into the reception office; the magazine lies on a table to your left. |
 
 #### Tattoo magazines
 
-| Got | Style | Where |
-| --- | --- | --- |
-| [ ] ^st5lrr | The Freedom Raft Tattoo | Found at the beach party area on the north side of the largest island in Permit Keys, off Mile Zero in Mariana County. The magazine is on the ground on a low wooden platform by the beach shack; arrive by boat. |
+| Got | Area | Style | Where |
+| --- | --- | --- | --- |
+| [ ] ^st5lrr | Permit Keys | The Freedom Raft Tattoo | Found at the beach party area on the north side of the largest island in Permit Keys, off Mile Zero in Mariana County. The magazine is on the ground on a low wooden platform by the beach shack; arrive by boat. |
 
 #### Luxury watches (you have 6 of the 27 outside robberies; skip those)
 
-| Got | Style | Where |
-| --- | --- | --- |
-| [ ] ^wd737o | Novak Laurent Alcazar | On the table by the window in the first bedroom on the left of the party house on Dolphin Dr, Key Lento. Enter through the upstairs door; a Pêche magazine lies in the same room. |
-| [ ] ^20gygk | Crowex Octane Elite | Gold Crowex Octane, also called 'Bobby Ambrose'. It sits on the coffee table in the second-floor office of the northern Palmer Fisheries building, on the small island west of Watson Bay that a bridge links to town… |
-| [ ] ^f2ihcv | Novak Laurent Argonaut Steel (NW of Capri) | North-west of Capri, Mariana County: a single-story yellow house with a circular driveway on Clovis Way in the northern part of town… |
-| [ ] ^y2kgyf | B&G Ark Royal Ashore (Capri) | Found in an upstairs bedroom of a Capri mansion, Mariana County. Capri holds several watches in different homes, so match this one to the bedroom pickup rather than the safes nearby. |
-| [ ] ^3d8qm3 | Crowex Ambassador Diamonds & Platinum (NW of Capri) | North-west of Capri, Mariana County, in the last house on the right at the end of Coconut Cove Court, just short of the construction site. Go upstairs and look on the TV stand. |
-| [ ] ^mhxmid | B&G Ark Royal Ashore Navy (Belpoint) | B&G Ark Royal Ashore in the Navy finish, kept in the floor safe of the capsized yacht at Belpoint, Mariana County, about 400 m north-west of Belpoint Lighthouse . Dive down to the wreck and bring a way to open the safe. |
-| [ ] ^2iik6i | B&G Ark Royal Ashore White Gold & Emerald Pavé (Capri) | On the bedside table in the second-floor bedroom of a white and green villa on Coconut Cove Ct, Capri, Mariana County. |
+| Got | Area | Style | Where |
+| --- | --- | --- | --- |
+| [ ] ^wd737o | Key Lento | Novak Laurent Alcazar | On the table by the window in the first bedroom on the left of the party house on Dolphin Dr, Key Lento. Enter through the upstairs door; a Pêche magazine lies in the same room. |
+| [ ] ^20gygk | Watson Bay | Crowex Octane Elite | Gold Crowex Octane, also called 'Bobby Ambrose'. It sits on the coffee table in the second-floor office of the northern Palmer Fisheries building, on the small island west of Watson Bay that a bridge links to town… |
+| [ ] ^f2ihcv | Capri | Novak Laurent Argonaut Steel (NW of Capri) | North-west of Capri, Mariana County: a single-story yellow house with a circular driveway on Clovis Way in the northern part of town… |
+| [ ] ^y2kgyf | Capri | B&G Ark Royal Ashore (Capri) | Found in an upstairs bedroom of a Capri mansion, Mariana County. Capri holds several watches in different homes, so match this one to the bedroom pickup rather than the safes nearby. |
+| [ ] ^3d8qm3 | Capri | Crowex Ambassador Diamonds & Platinum (NW of Capri) | North-west of Capri, Mariana County, in the last house on the right at the end of Coconut Cove Court, just short of the construction site. Go upstairs and look on the TV stand. |
+| [ ] ^2iik6i | Capri | B&G Ark Royal Ashore White Gold & Emerald Pavé (Capri) | On the bedside table in the second-floor bedroom of a white and green villa on Coconut Cove Ct, Capri, Mariana County. |
+| [ ] ^mhxmid | Belpoint | B&G Ark Royal Ashore Navy (Belpoint) | B&G Ark Royal Ashore in the Navy finish, kept in the floor safe of the capsized yacht at Belpoint, Mariana County, about 400 m north-west of Belpoint Lighthouse . Dive down to the wreck and bring a way to open the safe. |
 
 #### Magazines, books and comics
 
-| Got | Item | Where |
-| --- | --- | --- |
-| [ ] ^ljrax8 | Orca A Whole Different Animal | Chicky’s Tiki Bar, south of Southwind |
-| [ ] ^ugvc0w | RX Men | On the magazine stand in the 247 convenience store on Key Lento. It is not tied to Jason's house, so it can still be read after Chapter 1 if you missed it early on. |
-| [ ] ^nslyzb | Two Pricks in the Bush | Capri house on the northwest road |
-| [ ] ^saoffp | Remote Strike | Dock building northeast of Chicky’s Tiki Bar |
-| [ ] ^ejxlp3 | Trigger Happy (Issue 99) | Lies on a corner of the dining table in a waterfront beach house on Sunset Dr, Key Lento, near the Christmas House ; climb the outside stairs to get in, and grab the Dartanyon Pearson card from the fireplace… |
-| [ ] ^zgf1az | Pêche (Issue 69) | Location: Southeast Party House, Key Lento. Inside the party house in the southeast corner of Key Lento… |
-| [ ] ^w0qewx | Killer Prom Book Swap | Book swap in northeastern Key Lento, Mariana County. Look for the turtle-shaped little library by the road on Dolphin Dr, in front of a blue house two doors down from the home with swordfish decorations. |
-| [ ] ^wdrg4n | The Wizard's Ruin: Loud Clap of the Night Book Swap | Book swap in Watson Bay, Mariana County. The book box stands outside a white house with a flag and a sign in front, at the corner of Beaumont Ave and Longship Dr, with the book left in the box out front. |
-| [ ] ^y73s8c | Badlands Revenge: Ride Like Hell Book Swap | Book swap in downtown Capri, Mariana County. The casket-shaped bookcase is in front of the Halloween House at the corner of Fortuna St and Viola St. |
+| Got | Area | Item | Where |
+| --- | --- | --- | --- |
+| [ ] ^ugvc0w | Key Lento | RX Men | On the magazine stand in the 247 convenience store on Key Lento. It is not tied to Jason's house, so it can still be read after Chapter 1 if you missed it early on. |
+| [ ] ^ejxlp3 | Key Lento | Trigger Happy (Issue 99) | Lies on a corner of the dining table in a waterfront beach house on Sunset Dr, Key Lento, near the Christmas House ; climb the outside stairs to get in, and grab the Dartanyon Pearson card from the fireplace… |
+| [ ] ^zgf1az | Key Lento | Pêche (Issue 69) | Location: Southeast Party House, Key Lento. Inside the party house in the southeast corner of Key Lento… |
+| [ ] ^w0qewx | Key Lento | Killer Prom Book Swap | Book swap in northeastern Key Lento, Mariana County. Look for the turtle-shaped little library by the road on Dolphin Dr, in front of a blue house two doors down from the home with swordfish decorations. |
+| [ ] ^ljrax8 | Southwind | Orca A Whole Different Animal | Chicky’s Tiki Bar, south of Southwind |
+| [ ] ^saoffp | Southwind | Remote Strike | Dock building northeast of Chicky’s Tiki Bar |
+| [ ] ^wdrg4n | Watson Bay | The Wizard's Ruin: Loud Clap of the Night Book Swap | Book swap in Watson Bay, Mariana County. The book box stands outside a white house with a flag and a sign in front, at the corner of Beaumont Ave and Longship Dr, with the book left in the box out front. |
+| [ ] ^nslyzb | Capri | Two Pricks in the Bush | Capri house on the northwest road |
+| [ ] ^y73s8c | Capri | Badlands Revenge: Ride Like Hell Book Swap | Book swap in downtown Capri, Mariana County. The casket-shaped bookcase is in front of the Halloween House at the corner of Fortuna St and Viola St. |
 
-#### WAiNK spots (24)
+#### WAiNK spots (29)
 
-| Got | # | Type | Area | Scan |
+| Got | Area | # | Type | Scan |
 | --- | --- | --- | --- | --- |
-| [ ] ^8srdfu | 4 | Landmark | Bobcat Key | Bobcat Key Experimental Home, concrete dome house in the sea |
-| [ ] ^ze7p7u | 8 | Landmark | Sharktooth Island | Unidentified Building, tunnel door on the southernmost island |
-| [ ] ^4mfxuy | 9 | Landmark | Abismo Key | Thicc Herbie, tethered blimp over Maroon Key |
-| [ ] ^8jbyi8 | 10 | Landmark | Riquezas Keys | Riquezas Keys Radome, radar ball at the small base |
-| [ ] ^p60q91 | 17 | Landmark | Belpoint | Belpoint Lighthouse, metal lighthouse at the south tip |
-| [ ] ^9p4t0v | 23 | Landmark | Wild Hog Point | Wild Hog Point Radar Base, white ball atop the radar tower |
-| [ ] ^ip8jfw | 25 | Landmark | Key Lento | Badger R&D Tower, tall concrete tower on the west side of the island |
-| [ ] ^oc8bh6 | 32 | Curiosity | Sandbars | Hovercraft Crash, broken hovercraft on the sandbar |
-| [ ] ^zy94pa | 35 | Curiosity | Permit Keys | Derelict Spy Vessel, stranded boat on the south beach |
-| [ ] ^c78afo | 39 | Curiosity | Permit Keys | Beach Party Site, wooden platform by the small dock on the middle island |
-| [ ] ^1y2xse | 44 | Curiosity | Capri | Halloween House, giant skeleton on the roof |
-| [ ] ^f468e2 | 45 | Curiosity | Key Lento | Christmas House, covered in lights and figures |
-| [ ] ^beo7rf | 51 | Curiosity | Shoeless Keys | Desert Island Piano, piano on a tiny far-west island |
-| [ ] ^z92aid | 54 | Curiosity | Abismo Key | Abismo Key Carcass, strange bones on the south shore |
-| [ ] ^mwrah5 | 56 | Curiosity | Mile Zero Air Station | Goose Key Carcass, strange bones on the north shore |
-| [ ] ^kw7ms0 | 61 | Curiosity | Permit Keys | Fingerpost, signpost on the large middle island |
-| [ ] ^n1nvm0 | 64 | Curiosity | Watson Bay | Unidentified Animal Pen (UAP), flying-saucer animal shed in a yard on Kingston Road |
-| [ ] ^95xcky | 66 | Curiosity | Key Lento | Plunge Masters Deep Sea Chalet, painting on the dive center's outside wall |
-| [ ] ^ozu5vw | 70 | Sculpture | Shoeless Keys | Grassrivers Visitor Center Statue, animal statue on Old Fort Road |
-| [ ] ^mwqw2z | 72 | Sculpture | Key Lento | Fatal Incursion Plaque, metal figures by the two plaques at the water |
-| [ ] ^idu2k7 | 73 | Sculpture | Corsair Key | Triangler Sculpture, leaping fish in the water |
-| [ ] ^7tzgso | 84 | Sculpture | Capri | The Grand Turkey of Capri, turkey statue in the waterfront park |
-| [ ] ^yc4gat | 87 | Sculpture | Key Lento | The Wonder Whale, big whale at Sunbelt Highway and Lemon Street |
-| [ ] ^gbqk2o | 90 | Billboard | Mariana County | Peewees Billboard, beside US-82 (scan from the west side) |
+| [ ] ^ip8jfw | Key Lento | 25 | Landmark | Badger R&D Tower, tall concrete tower on the west side of the island |
+| [ ] ^f468e2 | Key Lento | 45 | Curiosity | Christmas House, covered in lights and figures |
+| [ ] ^95xcky | Key Lento | 66 | Curiosity | Plunge Masters Deep Sea Chalet, painting on the dive center's outside wall |
+| [ ] ^mwqw2z | Key Lento | 72 | Sculpture | Fatal Incursion Plaque, metal figures by the two plaques at the water |
+| [ ] ^yc4gat | Key Lento | 87 | Sculpture | The Wonder Whale, big whale at Sunbelt Highway and Lemon Street |
+| [ ] ^mwrah5 | Mile Zero Air Station | 56 | Curiosity | Goose Key Carcass, strange bones on the north shore |
+| [ ] ^4mfxuy | Abismo Key | 9 | Landmark | Thicc Herbie, tethered blimp over Maroon Key |
+| [ ] ^z92aid | Abismo Key | 54 | Curiosity | Abismo Key Carcass, strange bones on the south shore |
+| [ ] ^idu2k7 | Corsair Key | 73 | Sculpture | Triangler Sculpture, leaping fish in the water |
+| [ ] ^8jbyi8 | Riquezas Keys | 10 | Landmark | Riquezas Keys Radome, radar ball at the small base |
+| [ ] ^beo7rf | Shoeless Keys | 51 | Curiosity | Desert Island Piano, piano on a tiny far-west island |
+| [ ] ^ozu5vw | Shoeless Keys | 70 | Sculpture | Grassrivers Visitor Center Statue, animal statue on Old Fort Road |
+| [ ] ^ze7p7u | Sharktooth Island | 8 | Landmark | Unidentified Building, tunnel door on the southernmost island |
+| [ ] ^zy94pa | Permit Keys | 35 | Curiosity | Derelict Spy Vessel, stranded boat on the south beach |
+| [ ] ^c78afo | Permit Keys | 39 | Curiosity | Beach Party Site, wooden platform by the small dock on the middle island |
+| [ ] ^kw7ms0 | Permit Keys | 61 | Curiosity | Fingerpost, signpost on the large middle island |
+| [ ] ^oc8bh6 | Sandbars | 32 | Curiosity | Hovercraft Crash, broken hovercraft on the sandbar |
+| [ ] ^8srdfu | Bobcat Key | 4 | Landmark | Bobcat Key Experimental Home, concrete dome house in the sea |
+| [ ] ^n1nvm0 | Watson Bay | 64 | Curiosity | Unidentified Animal Pen (UAP), flying-saucer animal shed in a yard on Kingston Road |
+| [ ] ^1y2xse | Capri | 44 | Curiosity | Halloween House, giant skeleton on the roof |
+| [ ] ^7tzgso | Capri | 84 | Sculpture | The Grand Turkey of Capri, turkey statue in the waterfront park |
+| [ ] ^p60q91 | Belpoint | 17 | Landmark | Belpoint Lighthouse, metal lighthouse at the south tip |
+| [ ] ^9p4t0v | Wild Hog Point | 23 | Landmark | Wild Hog Point Radar Base, white ball atop the radar tower |
+| [ ] ^r2der7 | Pelican Valley | 15 | Landmark | Pelican Valley Observation Tower, lookout off Sweetbay Road |
+| [ ] ^nbjhh9 | Wetman Bay | 37 | Curiosity | Dead Sharks, on the beach of the long island |
+| [ ] ^xr74jg | Wetman Bay | 47 | Curiosity | NoFlusher Homestead, main house on the Y-shaped island |
+| [ ] ^pke6zs | Wetman Bay | 55 | Curiosity | Wetman Bay Carcass, strange bones on a middle island |
+| [ ] ^m9c786 | Cottonmouth Lake | 63 | Curiosity | Vibrant Pond, warning sign on the shore where dead fish float |
+| [ ] ^gbqk2o | Unclear | 90 | Billboard | Peewees Billboard, beside US-82 (scan from the west side) |
 
-#### Cocaine flamingos (30 spots)
+#### Cocaine flamingos (37 spots)
 
 White-beaked lawn flamingos; shoot one and the notification says if it counted.
 
-| Got | # | Where |
-| --- | --- | --- |
-| [ ] ^d8vpc9 | 1 | Belpoint southeast docks |
-| [ ] ^s90qlp | 2 | Belpoint big white house, front |
-| [ ] ^kv06uv | 3 | Belpoint small white house, corner |
-| [ ] ^zq4525 | 4 | Belpoint beach, inside the burning container |
-| [ ] ^uvls3a | 5 | Belpoint beach campfire |
-| [ ] ^5gg31z | 6 | Belpoint, yellow container in the water |
-| [ ] ^mzkogv | 7 | Watson Bay motel trash pile |
-| [ ] ^minzmg | 8 | Key Lento, eccentric house garden |
-| [ ] ^j9dolk | 9 | Capri Halloween house garden |
-| [ ] ^0x6h9c | 10 | Capri, house west of Volcano Coffee Co. |
-| [ ] ^szzdpo | 11 | Capri, La Costa |
-| [ ] ^6fm06e | 12 | Watson Bay north end, backyard |
-| [ ] ^xswwiz | 13 | Abismo Key southeast coast |
-| [ ] ^4tb76v | 14 | Key Lento, east of the Rusty Anchor |
-| [ ] ^971i80 | 15 | Key Lento, Surfside Dr white house corner |
-| [ ] ^qkrwnp | 16 | Key Lento, Sunset Dr lawn |
-| [ ] ^58vaak | 17 | Key Lento rocks, north of The Wonder Whale |
-| [ ] ^ywn0po | 18 | Mile Zero, Southwind rock pool |
-| [ ] ^pi7a57 | 19 | Key Lento west shore, blue house garden |
-| [ ] ^pvtuje | 20 | Mile Zero, Southwind stone shack |
-| [ ] ^fjwku9 | 21 | Belpoint Lighthouse, top |
-| [ ] ^ks5fvp | 23 | Roadside shop northwest of Capri |
-| [ ] ^fendpi | 25 | Watson Bay alley |
-| [ ] ^tj77sa | 28 | South of Shoeless Keys |
-| [ ] ^sht4sm | 30 | Shoeless Keys, in the water |
-| [ ] ^5qownv | 31 | Belpoint northern pier |
-| [ ] ^j37s68 | 32 | Capri bridge, northeast corner |
-| [ ] ^dalmq8 | 33 | Capri painted house, west side |
-| [ ] ^xz955z | 34 | Belpoint, tipped-over boat |
-| [ ] ^q169ht | 73 | Riquezas Keys, southwest building |
+| Got | Area | # | Where |
+| --- | --- | --- | --- |
+| [ ] ^minzmg | Key Lento | 8 | Key Lento, eccentric house garden |
+| [ ] ^4tb76v | Key Lento | 14 | Key Lento, east of the Rusty Anchor |
+| [ ] ^971i80 | Key Lento | 15 | Key Lento, Surfside Dr white house corner |
+| [ ] ^qkrwnp | Key Lento | 16 | Key Lento, Sunset Dr lawn |
+| [ ] ^58vaak | Key Lento | 17 | Key Lento rocks, north of The Wonder Whale |
+| [ ] ^pi7a57 | Key Lento | 19 | Key Lento west shore, blue house garden |
+| [ ] ^ywn0po | Mile Zero Air Station | 18 | Mile Zero, Southwind rock pool |
+| [ ] ^pvtuje | Mile Zero Air Station | 20 | Mile Zero, Southwind stone shack |
+| [ ] ^xswwiz | Abismo Key | 13 | Abismo Key southeast coast |
+| [ ] ^q169ht | Riquezas Keys | 73 | Riquezas Keys, southwest building |
+| [ ] ^tj77sa | Shoeless Keys | 28 | South of Shoeless Keys |
+| [ ] ^sht4sm | Shoeless Keys | 30 | Shoeless Keys, in the water |
+| [ ] ^c9xout | Permit Keys | 22 | Permit Keys, Beach Party Site sunflower shack |
+| [ ] ^mzkogv | Watson Bay | 7 | Watson Bay motel trash pile |
+| [ ] ^6fm06e | Watson Bay | 12 | Watson Bay north end, backyard |
+| [ ] ^fendpi | Watson Bay | 25 | Watson Bay alley |
+| [ ] ^j9dolk | Capri | 9 | Capri Halloween house garden |
+| [ ] ^0x6h9c | Capri | 10 | Capri, house west of Volcano Coffee Co. |
+| [ ] ^szzdpo | Capri | 11 | Capri, La Costa |
+| [ ] ^ks5fvp | Capri | 23 | Roadside shop northwest of Capri |
+| [ ] ^j37s68 | Capri | 32 | Capri bridge, northeast corner |
+| [ ] ^dalmq8 | Capri | 33 | Capri painted house, west side |
+| [ ] ^d8vpc9 | Belpoint | 1 | Belpoint southeast docks |
+| [ ] ^s90qlp | Belpoint | 2 | Belpoint big white house, front |
+| [ ] ^kv06uv | Belpoint | 3 | Belpoint small white house, corner |
+| [ ] ^zq4525 | Belpoint | 4 | Belpoint beach, inside the burning container |
+| [ ] ^uvls3a | Belpoint | 5 | Belpoint beach campfire |
+| [ ] ^5gg31z | Belpoint | 6 | Belpoint, yellow container in the water |
+| [ ] ^fjwku9 | Belpoint | 21 | Belpoint Lighthouse, top |
+| [ ] ^5qownv | Belpoint | 31 | Belpoint northern pier |
+| [ ] ^xz955z | Belpoint | 34 | Belpoint, tipped-over boat |
+| [ ] ^v3ng08 | Pelican Valley | 27 | Southwest Pelican Valley |
+| [ ] ^v0ltkl | Grassrivers | 24 | Southwest Grassrivers, front door |
+| [ ] ^7p30vg | Grassrivers | 26 | Southeast Grassrivers |
+| [ ] ^3g8gwe | Grassrivers | 29 | Northwest Grassrivers |
+| [ ] ^cop7qx | Cottonmouth Lake | 74 | Cottonmouth Lake sandbar island |
+| [ ] ^fz44bh | Gullet Marsh | 35 | North Gullet Marsh crate |
 
-#### Underwater discoveries (24)
+#### Underwater discoveries (25)
 
 Not Kenton’s wrecks (you have those). Dive close to each one and it counts.
 
-| Got | Discovery | Where |
-| --- | --- | --- |
-| [ ] ^u43po9 | BURG Facility 1 | Offshore, west of Mile Zero Air Station, below the yellow platform |
-| [ ] ^pr5waa | Underwater Hotel | West side of Key Lento, just offshore |
-| [ ] ^izawws | Trolley Car Reefs | Along the row of sunken trolley cars in the Keys |
-| [ ] ^wwhuwo | BURG Facility 4 | North of Mile Zero Air Station, below the isolated yellow platform |
-| [ ] ^4fb7es | Wrecked Galleon | Open water south of the Keys, on the seabed |
-| [ ] ^5xim5i | Downed Private Jet | Open water southwest of Key Lento |
-| [ ] ^ypqsfc | Coral Farm | South of the Keys, at seabed level |
-| [ ] ^6kx5d7 | Sunken Fishing Vessel | South of Key Lento, on the seabed |
-| [ ] ^a9w8fm | Wrecked Submarine | Beyond Key Lento’s southeast shore |
-| [ ] ^gf6bb4 | BURG Facility 5 | East of Key Lento, below the yellow platform |
-| [ ] ^ptq5im | Sunken Passenger Jet | Offshore east of Key Lento |
-| [ ] ^guxds4 | Old Shipwreck | East of Key Lento, on the seabed |
-| [ ] ^6x8dyr | Submerged Fishing Boat | East of Key Lento, on the bottom |
-| [ ] ^61f5j1 | Freighter Wreck | East of Key Lento, on the seabed |
-| [ ] ^qs6e35 | Sunken Helicopter | Just off Key Lento’s east side |
-| [ ] ^gvromt | Wrecked Sailing Ship | East of Key Lento, south of Corsair Key |
-| [ ] ^o3bymp | Sunken Yacht | Northeast of Key Lento |
-| [ ] ^12ylpk | Sailboat Wreck | South of Corsair Key’s south shore |
-| [ ] ^zii95l | Sunken Fighter Plane | Northeast of Key Lento, toward the south side of Peregrine Bay |
-| [ ] ^84mh75 | Leonida Bay Carcass | Southwest of Watson Bay, on the seabed |
-| [ ] ^5qa89i | Bobcat Key Carcass | Northwest of Watson Bay |
-| [ ] ^pjg6cg | Capri Sound Carcass | Southwest of Capri, below the sound |
-| [ ] ^fl706w | BURG Facility 3 | West of Wild Hog Point, below the yellow platform |
-| [ ] ^jdpdqd | Selfie Circle | South of Wild Hog Point, on the seafloor |
+| Got | Area | Discovery | Where |
+| --- | --- | --- | --- |
+| [ ] ^pr5waa | Key Lento | Underwater Hotel | West side of Key Lento, just offshore |
+| [ ] ^5xim5i | Key Lento | Downed Private Jet | Open water southwest of Key Lento |
+| [ ] ^6kx5d7 | Key Lento | Sunken Fishing Vessel | South of Key Lento, on the seabed |
+| [ ] ^a9w8fm | Key Lento | Wrecked Submarine | Beyond Key Lento’s southeast shore |
+| [ ] ^gf6bb4 | Key Lento | BURG Facility 5 | East of Key Lento, below the yellow platform |
+| [ ] ^ptq5im | Key Lento | Sunken Passenger Jet | Offshore east of Key Lento |
+| [ ] ^guxds4 | Key Lento | Old Shipwreck | East of Key Lento, on the seabed |
+| [ ] ^6x8dyr | Key Lento | Submerged Fishing Boat | East of Key Lento, on the bottom |
+| [ ] ^61f5j1 | Key Lento | Freighter Wreck | East of Key Lento, on the seabed |
+| [ ] ^qs6e35 | Key Lento | Sunken Helicopter | Just off Key Lento’s east side |
+| [ ] ^gvromt | Key Lento | Wrecked Sailing Ship | East of Key Lento, south of Corsair Key |
+| [ ] ^o3bymp | Key Lento | Sunken Yacht | Northeast of Key Lento |
+| [ ] ^zii95l | Key Lento | Sunken Fighter Plane | Northeast of Key Lento, toward the south side of Peregrine Bay |
+| [ ] ^u43po9 | Mile Zero Air Station | BURG Facility 1 | Offshore, west of Mile Zero Air Station, below the yellow platform |
+| [ ] ^wwhuwo | Mile Zero Air Station | BURG Facility 4 | North of Mile Zero Air Station, below the isolated yellow platform |
+| [ ] ^12ylpk | Corsair Key | Sailboat Wreck | South of Corsair Key’s south shore |
+| [ ] ^84mh75 | Watson Bay | Leonida Bay Carcass | Southwest of Watson Bay, on the seabed |
+| [ ] ^5qa89i | Watson Bay | Bobcat Key Carcass | Northwest of Watson Bay |
+| [ ] ^pjg6cg | Capri | Capri Sound Carcass | Southwest of Capri, below the sound |
+| [ ] ^fl706w | Wild Hog Point | BURG Facility 3 | West of Wild Hog Point, below the yellow platform |
+| [ ] ^jdpdqd | Wild Hog Point | Selfie Circle | South of Wild Hog Point, on the seafloor |
+| [ ] ^jvqgjq | Big Pine | Aquatic Bones | Sea southwest of Big Pine |
+| [ ] ^izawws | Unclear | Trolley Car Reefs | Along the row of sunken trolley cars in the Keys |
+| [ ] ^4fb7es | Unclear | Wrecked Galleon | Open water south of the Keys, on the seabed |
+| [ ] ^ypqsfc | Unclear | Coral Farm | South of the Keys, at seabed level |
 
 #### Challenges you can do here
 
@@ -593,6 +614,7 @@ Not Kenton’s wrecks (you have those). Dive close to each one and it counts.
 - [ ] ^1k3cvi **Underwater Treasures:** Find 85 underwater treasures.
 - [ ] ^q9oomd **Black Hole Wrecks:** Find all 11 black hole wrecks on the sea floor.
 - [ ] ^nrp1tj **Southwind Cycle:** Ride a bicycle from Williams Guest House in Grayson to Chicky's Tiki Bar in Southwind within 22 minutes, without falling off.
+- [ ] ^trla6e **Alligator Kills:** Kill 3 wild alligators. (swamps)
 
 :::
 
@@ -600,7 +622,7 @@ Not Kenton’s wrecks (you have those). Dive close to each one and it counts.
 
 #### Cards (29)
 
-**Sets you finish here** (if you go in the order of these sections): none yet.
+**Sets you finish here** (if you go in the order of these sections): none yet. Each card’s set is in its set chart on card day.
 
 | Got | Map # | Set | Card | Where |
 | --- | --- | --- | --- | --- |
@@ -718,7 +740,7 @@ White-beaked lawn flamingos; shoot one and the notification says if it counted.
 
 #### Cards (33)
 
-**Sets you finish here** (if you go in the order of these sections): VC Narcos, LC Penetrators.
+**Sets you finish here** (if you go in the order of these sections): VC Narcos, LC Penetrators. Each card’s set is in its set chart on card day.
 
 | Got | Map # | Set | Card | Where |
 | --- | --- | --- | --- | --- |
@@ -819,7 +841,7 @@ Not Kenton’s wrecks (you have those). Dive close to each one and it counts.
 
 #### Cards (26)
 
-**Sets you finish here** (if you go in the order of these sections): Delights Dancers, LC Wrath.
+**Sets you finish here** (if you go in the order of these sections): Delights Dancers, LC Wrath, LS Corkers. Each card’s set is in its set chart on card day.
 
 | Got | Map # | Set | Card | Where |
 | --- | --- | --- | --- | --- |
@@ -931,7 +953,7 @@ White-beaked lawn flamingos; shoot one and the notification says if it counted.
 
 #### Cards (16)
 
-**Sets you finish here** (if you go in the order of these sections): VC Flamingos, Club De Futbol, LC Swingers, LS Panic, LS Pounders, Ratface.
+**Sets you finish here** (if you go in the order of these sections): Backyard Wrestling, VC Flamingos, VC Manatees, Club De Futbol, LC Swingers, LS Panic, LS Pounders, Top Hooker, Ratface, Ed Comics. Each card’s set is in its set chart on card day.
 
 | Got | Map # | Set | Card | Where |
 | --- | --- | --- | --- | --- |
@@ -990,59 +1012,6 @@ White-beaked lawn flamingos; shoot one and the notification says if it counted.
 | [ ] ^ddobml | 101 | Southeast of Ambrosia, second |
 | [ ] ^spfbmk | 102 | Southwest of Ambrosia |
 | [ ] ^eo3h6o | 103 | Ambrosia, Magnolia Rd green house |
-
-:::
-
-::: 📍 Grassrivers (Mariana County): 6 cards, 5 WAiNK spots, 7 flamingo spots, 1 dive, 1 challenge
-
-#### Cards (6)
-
-**Sets you finish here** (if you go in the order of these sections): Backyard Wrestling, VC Manatees, LS Corkers, Top Hooker, Ed Comics.
-
-| Got | Map # | Set | Card | Where |
-| --- | --- | --- | --- | --- |
-| [ ] ^iujwtm | 251 | Backyard Wrestling | J.D. Wild | One copy sits in Pelican Valley, Grassrivers, in a shack where the card rests in the jaws of an alligator head, northeast of the Manatee Motel Kingfishers spot. Another can be found in Grayson, in a yellow box on the back deck of a house north of the Pay 'n' Spray. |
-| [ ] ^vtezh6 | 449 | Ed Comics | Diagnosis (Orange) | Climb all the way up to the upper roof of the Grassrivers Visitor Center. A large bird's nest sits in a corner of the roof with the Orange card tucked inside. |
-| [ ] ^311tcr | 478 | Ed Comics | Vaccerine (Pink) | In northwestern Grassrivers, drive US-82 to the Lost Mines Souvenirs store and walk around the back to a small shed. The Pink card is on the second shelf of the shelving unit inside. |
-| [ ] ^sblbrs | 190 | LS Corkers | Samuel Buono (Silver) | Grassrivers, Mariana County Sheriff's Office on US-82. Climb the radio tower outside the station to the top and check on top of the electrical box. |
-| [ ] ^y2eg2y | 271 | Top Hooker | Sapphire (Gold) | Grassrivers has a stone tower in its central west, and this card rests on a narrow ledge at the very top. The tower's ladder is broken and starts out of reach, so park a vehicle against the base and stand on its roof to grab it. |
-| [ ] ^rc3tsc | 50 | VC Manatees | Anthony Ross (Green) | Drive into western Pelican Valley and look for a small swamp outpost with an outdoor toilet. The Green card is tucked into a magazine sitting beside that toilet. |
-
-#### WAiNK spots (5)
-
-| Got | # | Type | Area | Scan |
-| --- | --- | --- | --- | --- |
-| [ ] ^r2der7 | 15 | Landmark | Pelican Valley | Pelican Valley Observation Tower, lookout off Sweetbay Road |
-| [ ] ^nbjhh9 | 37 | Curiosity | Wetman Bay | Dead Sharks, on the beach of the long island |
-| [ ] ^xr74jg | 47 | Curiosity | Wetman Bay | NoFlusher Homestead, main house on the Y-shaped island |
-| [ ] ^pke6zs | 55 | Curiosity | Wetman Bay | Wetman Bay Carcass, strange bones on a middle island |
-| [ ] ^m9c786 | 63 | Curiosity | Cottonmouth Lake | Vibrant Pond, warning sign on the shore where dead fish float |
-
-#### Cocaine flamingos (7 spots)
-
-White-beaked lawn flamingos; shoot one and the notification says if it counted.
-
-| Got | # | Where |
-| --- | --- | --- |
-| [ ] ^c9xout | 22 | Permit Keys, Beach Party Site sunflower shack |
-| [ ] ^v0ltkl | 24 | Southwest Grassrivers, front door |
-| [ ] ^7p30vg | 26 | Southeast Grassrivers |
-| [ ] ^v3ng08 | 27 | Southwest Pelican Valley |
-| [ ] ^3g8gwe | 29 | Northwest Grassrivers |
-| [ ] ^fz44bh | 35 | North Gullet Marsh crate |
-| [ ] ^cop7qx | 74 | Cottonmouth Lake sandbar island |
-
-#### Underwater discoveries (1)
-
-Not Kenton’s wrecks (you have those). Dive close to each one and it counts.
-
-| Got | Discovery | Where |
-| --- | --- | --- |
-| [ ] ^jvqgjq | Aquatic Bones | Sea southwest of Big Pine |
-
-#### Challenges you can do here
-
-- [ ] ^trla6e **Alligator Kills:** Kill 3 wild alligators. (swamps)
 
 :::
 
