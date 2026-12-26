@@ -24,9 +24,9 @@ Challenges (25 of 70, so 45 left) mostly fill in as you play; check them after t
 
 ### County by county
 
-One section per county with everything you can tick off there: cards, Jason’s magazines, tattoo magazines, watches, magazines and comics, and the challenges tied to a place. Do one county at a time and center your map on it. Card boxes are shared with the set charts on card day, so a tick counts in both. Already-owned cards and Lucia’s magazines (all done) aren’t listed.
+One section per county with everything you can tick off there: cards, Jason’s magazines, tattoo magazines, watches, magazines and comics, WAiNK spots, cocaine flamingos, underwater discoveries, and the challenges tied to a place. Do one county at a time and center your map on it. Card boxes are shared with the set charts on card day, so a tick counts in both. Already-owned cards and Lucia’s magazines (all done) aren’t listed.
 
-::: 📍 Vice City (Vice-Dale County): 175 cards, 8 Jason styles, 3 tattoos, 16 watches, 15 magazines, 6 challenges
+::: 📍 Vice City (Vice-Dale County): 175 cards, 8 Jason styles, 3 tattoos, 16 watches, 15 magazines, 38 WAiNK spots, 37 flamingo spots, 1 dive, 6 challenges
 
 #### Cards (175)
 
@@ -43,7 +43,7 @@ One section per county with everything you can tick off there: cards, Jason’s 
 | [ ] ^g9074b | 77 | Club De Futbol | Badge (Bronze) | Tequesta, in the north of the district, on the rooftop soccer pitch of The Place building. The card is along the pitch next to a bench and backpack. |
 | [ ] ^e2g31k | 78 | Club De Futbol | Badge (Dusty Pink) | Southern Balsero, blue house at the corner of NW 25th Pl and NW 26th St. Go into the bedroom and check the nightstand by the bed. |
 | [ ] ^zypoc0 | 81 | Club De Futbol | Badge (Teal) | La Perle, white house on NW 10th Ave. Step inside, go to the bedroom and look on the top shelf of the bookshelf. |
-| [ ] ^yqjpls | 84 | Club De Futbol | Ellie Burke (Teal) | Little Cuba, red apartment on NW 4th Ave, on the side of the kitchen fridge. Each card has to be sold at a Pawn Shop around Leonida before it counts toward its set. |
+| [ ] ^yqjpls | 84 | Club De Futbol | Ellie Burke (Teal) | Little Cuba, red apartment on NW 4th Ave, on the side of the kitchen fridge. |
 | [ ] ^mcagvc | 86 | Club De Futbol | Emma Croydon (Gold) | Downtown, on the roof of the Badger building along NW 6th St in the north of the district. Walk under the giant white sphere up top and check the base of the roof access door. |
 | [ ] ^hzhdr0 | 89 | Club De Futbol | Ian Harris (Dusty Pink) | Ocean Beach, in the Adella Whittaker Condominium, a square apartment block southwest of the WHS shoe store. Go to the top floor and the fifth-floor storage closet, where the card lies on the desk. |
 | [ ] ^jvnf6r | 90 | Club De Futbol | Ian Harris (Silver) | On Ocean Beach, find the orange lifeguard stand in the middle of the beach, east of the Ocean View Rooftop Bar. Go inside and check the top wall shelf to pick up the card. |
@@ -272,6 +272,101 @@ One section per county with everything you can tick off there: cards, Jason’s 
 | [ ] ^0imu69 | Thighlander: A Tale of True Scotsmen Book Swap | Book swap in Southside, Vice-Dale County. It stands in front of a red house on the corner of SW 3rd Ave and SW 12th Ave. |
 | [ ] ^eucrjj | Goodnight, Dollface, Goodnight Book Swap | Book swap shaped like a lighthouse, outside a villa at the corner of Neptune Cir and Rialto Cswy in the middle of Vespucci Island, Vice-Dale County. |
 
+#### WAiNK spots (38)
+
+| Got | # | Type | Area | Scan |
+| --- | --- | --- | --- | --- |
+| [ ] ^lzundo | 2 | Landmark | Vice City | Vice City Sign, city sign between the lake and the airport |
+| [ ] ^93slca | 7 | Landmark | Vice City | IAA's Friends of Freedom, curved memorial wall in a small park |
+| [ ] ^d6ielj | 12 | Landmark | Vice City | Downtown Periscope, lookout tower at Mariner's Highway and Catalan Boulevard |
+| [ ] ^t0qhsj | 21 | Landmark | Vice City | Dock Ring, big wheel over the bay where the pier ends |
+| [ ] ^77diyq | 26 | Landmark | Gloriana Key | Aqua Stadium, long stadium on the bay shore |
+| [ ] ^0z8akf | 28 | Landmark | Vice City | Sahara Arena, name sign at the entrance (the building doesn't scan) |
+| [ ] ^f98fub | 29 | Landmark | Vice City | Fleeca Field, name sign by the main gate (the building doesn't scan) |
+| [ ] ^5x84cr | 31 | Landmark | Catalan Key | Courtland Park Stadium, name sign at the tennis stadium entrance (the building doesn't scan) |
+| [ ] ^73hs24 | 41 | Curiosity | Catalan Key | Mermaid Display, tank in the Oceanarium's loading yard warehouse |
+| [ ] ^j9fui1 | 52 | Curiosity | Ocean Beach | Promotional Sand Vehicles, cars built of sand on the beach |
+| [ ] ^b47vu3 | 60 | Curiosity | Dalton Island | Big Entrance, information plaque below the large sculpture |
+| [ ] ^ejfpxw | 67 | Sculpture | Vice City | Leonida Snow, black crossed beams in the park at Mariner's Highway and Catalan Boulevard |
+| [ ] ^tbgb8m | 68 | Sculpture | Vice City | Gimme All Your Oil, giant red pistol pointing at a painting on the ground |
+| [ ] ^f3w9mh | 69 | Sculpture | Vice City | Flam Gummies, giant gummy bears in the water off Panos Plaza |
+| [ ] ^ev1rwv | 77 | Sculpture | Vice Beach | Large Lure, huge fishing lure at the south tip of the park |
+| [ ] ^t9g4wf | 78 | Sculpture | Vice City | Catalan Blvd Garden, large hand holding a bird in the waterfront park |
+| [ ] ^p0u0ea | 79 | Sculpture | Vice City | Colossus, bronze pile-of-rocks statue at Marina Vista Circle |
+| [ ] ^3xzz91 | 80 | Sculpture | Vice-Dale County | Blanco Memorial, tall monument in the middle of the island |
+| [ ] ^j6yuy5 | 82 | Sculpture | Vice City | Pixel Fountain, cube fountain at Catalan Boulevard and South Vice Avenue |
+| [ ] ^w1j0br | 85 | Sculpture | Vice Beach | Neptune Rises, big Neptune under the Flamingo Parkway bridge |
+| [ ] ^tumopp | 86 | Sculpture | Vice Beach | Vice Museum of Art Sculpture, stack of smiley faces outside the museum |
+| [ ] ^5nlro7 | 88 | Sculpture | Vice Beach | Princess Robot Bubblegum Statue, three figures at the Y Hotel |
+| [ ] ^g9cqcw | 91 | Billboard | Vice-Dale County | Peewees Billboard, south of the highway by the ramp |
+| [ ] ^a0mmxd | 94 | No Flusher tag | Ocean Beach | Positano Towers, sidewalk in front |
+| [ ] ^cqyyt2 | 95 | No Flusher tag | Ocean Beach | Hathaway Apartments, faint paint by the parked bicycles |
+| [ ] ^tifpqh | 96 | No Flusher tag | Ocean Beach | The Banana Hole bar, sidewalk east of the bar |
+| [ ] ^fc2hs3 | 97 | No Flusher tag | Ocean Beach | Bean Machine Coffee, round manhole cover |
+| [ ] ^mruatz | 98 | No Flusher tag | Ocean Beach | Jollies, sidewalk by the corner pole |
+| [ ] ^xlt612 | 99 | No Flusher tag | Ocean Beach | Luxx Artemis Heights, around a manhole cover |
+| [ ] ^b7qgsg | 100 | No Flusher tag | Ocean Beach | Portside Lane bend, on the road by the blue and white apartments |
+| [ ] ^6a0j0m | 101 | No Flusher tag | Ocean Beach | Maritime Court apartments, sidewalk by the entrance |
+| [ ] ^hkxzt1 | 102 | No Flusher tag | Ocean Beach | Tootsie Katz Shrimp House, square cover by the outdoor tables |
+| [ ] ^ddv4ac | 103 | No Flusher tag | Ocean Beach | Fuji Kitchen, sidewalk by the restaurant |
+| [ ] ^ro9sr9 | 104 | No Flusher tag | Washington Beach | Sea Scoop Cafe, pavement by the entrance |
+| [ ] ^ej0qzz | 105 | No Flusher tag | Oldby Island | Hotel Sapphire, pavement in front |
+| [ ] ^yofpuq | 106 | No Flusher tag | Washington Beach | High Tide Hotel, sidewalk by the hotel |
+| [ ] ^5n87u9 | 107 | No Flusher tag | Washington Beach | Wash Haus, manhole cover by the grass |
+| [ ] ^c0f4ch | 108 | No Flusher tag | Washington Beach | Tan and teal apartments, sidewalk in front |
+
+#### Cocaine flamingos (37 spots)
+
+White-beaked lawn flamingos; shoot one and the notification says if it counted.
+
+| Got | # | Where |
+| --- | --- | --- |
+| [ ] ^lpjgim | 36 | La Perle, C-shaped building courtyard |
+| [ ] ^5c27p1 | 37 | Decor District food stalls |
+| [ ] ^7dx8ib | 38 | Northeast of Catalan Key |
+| [ ] ^xbp0b7 | 39 | Crosstown yellow house |
+| [ ] ^cyeuq6 | 40 | West of Rockridge, river |
+| [ ] ^xmnp9e | 41 | Crosstown garbage bins |
+| [ ] ^m77z5a | 42 | Southside, front of a house |
+| [ ] ^s9v9lt | 43 | Hamlet, front of a house |
+| [ ] ^98zxvx | 44 | Crosstown fence |
+| [ ] ^agtiiz | 45 | Balsero, outside Zotico's |
+| [ ] ^9a3mpm | 46 | Little Cuba basketball hoop |
+| [ ] ^jxga3l | 47 | Balsero walkway |
+| [ ] ^473mtu | 48 | Emory Ave, southwest of Peacock Bay |
+| [ ] ^rjb41m | 49 | Bayside chess game |
+| [ ] ^q5nma6 | 50 | Balsero, second one |
+| [ ] ^ixm3xj | 51 | Washington Beach |
+| [ ] ^64b7x8 | 52 | Northwest of Tequesta |
+| [ ] ^9he96t | 53 | Southeast Hamlet shoreline |
+| [ ] ^dxqnso | 54 | Southwest Southside |
+| [ ] ^js4b6o | 55 | Southside, near the hospital |
+| [ ] ^qj5nh7 | 56 | Peacock Bay, Payo Canal |
+| [ ] ^hya5g0 | 57 | North of Gloriana Key |
+| [ ] ^9h96ad | 58 | Tequesta |
+| [ ] ^m2gpa8 | 59 | Northwest of Tequesta, second one |
+| [ ] ^5dg2j4 | 60 | West Vice-Dale County |
+| [ ] ^qlgzps | 61 | Ocean Beach |
+| [ ] ^xp69l8 | 62 | Ocean Beach, second |
+| [ ] ^1offo4 | 63 | Ocean Beach, third |
+| [ ] ^x97vdy | 64 | West of La Perle, by the drawbridge |
+| [ ] ^x5f41y | 65 | Northwest of Hamlet |
+| [ ] ^lbcorl | 66 | Rockridge stockroom |
+| [ ] ^7aj8t8 | 67 | Southside, second |
+| [ ] ^jxjpfh | 68 | Hamlet, near the penitentiary |
+| [ ] ^zcszfo | 69 | Shoreline boardwalk |
+| [ ] ^83mn3j | 70 | Vespucci Island |
+| [ ] ^n2t4jl | 71 | Balsero alley bookshelf |
+| [ ] ^z3koi4 | 72 | Catalan Key souvenir cart |
+
+#### Underwater discoveries (1)
+
+Not Kenton’s wrecks (you have those). Dive close to each one and it counts.
+
+| Got | Discovery | Where |
+| --- | --- | --- |
+| [ ] ^3603iu | Kraken Sculpture | Southeast of the South Beach district, on the seabed |
+
 #### Challenges you can do here
 
 - [ ] ^lydnwx **Skyscrapers:** Reach the top of the 5 tallest skyscrapers in Vice-Dale County.
@@ -283,7 +378,7 @@ One section per county with everything you can tick off there: cards, Jason’s 
 
 :::
 
-::: 📍 Leonida Keys (Mariana County): 62 cards, 4 Jason styles, 1 tattoo, 7 watches, 9 magazines, 4 challenges
+::: 📍 Leonida Keys (Mariana County): 62 cards, 4 Jason styles, 1 tattoo, 7 watches, 9 magazines, 24 WAiNK spots, 30 flamingo spots, 24 dives, 4 challenges
 
 #### Cards (62)
 
@@ -395,6 +490,103 @@ One section per county with everything you can tick off there: cards, Jason’s 
 | [ ] ^wdrg4n | The Wizard's Ruin: Loud Clap of the Night Book Swap | Book swap in Watson Bay, Mariana County. The book box stands outside a white house with a flag and a sign in front, at the corner of Beaumont Ave and Longship Dr, with the book left in the box out front. |
 | [ ] ^y73s8c | Badlands Revenge: Ride Like Hell Book Swap | Book swap in downtown Capri, Mariana County. The casket-shaped bookcase is in front of the Halloween House at the corner of Fortuna St and Viola St. |
 
+#### WAiNK spots (24)
+
+| Got | # | Type | Area | Scan |
+| --- | --- | --- | --- | --- |
+| [ ] ^8srdfu | 4 | Landmark | Bobcat Key | Bobcat Key Experimental Home, concrete dome house in the sea |
+| [ ] ^ze7p7u | 8 | Landmark | Sharktooth Island | Unidentified Building, tunnel door on the southernmost island |
+| [ ] ^4mfxuy | 9 | Landmark | Abismo Key | Thicc Herbie, tethered blimp over Maroon Key |
+| [ ] ^8jbyi8 | 10 | Landmark | Riquezas Keys | Riquezas Keys Radome, radar ball at the small base |
+| [ ] ^p60q91 | 17 | Landmark | Belpoint | Belpoint Lighthouse, metal lighthouse at the south tip |
+| [ ] ^9p4t0v | 23 | Landmark | Wild Hog Point | Wild Hog Point Radar Base, white ball atop the radar tower |
+| [ ] ^ip8jfw | 25 | Landmark | Key Lento | Badger R&D Tower, tall concrete tower on the west side of the island |
+| [ ] ^oc8bh6 | 32 | Curiosity | Sandbars | Hovercraft Crash, broken hovercraft on the sandbar |
+| [ ] ^zy94pa | 35 | Curiosity | Permit Keys | Derelict Spy Vessel, stranded boat on the south beach |
+| [ ] ^c78afo | 39 | Curiosity | Permit Keys | Beach Party Site, wooden platform by the small dock on the middle island |
+| [ ] ^1y2xse | 44 | Curiosity | Capri | Halloween House, giant skeleton on the roof |
+| [ ] ^f468e2 | 45 | Curiosity | Key Lento | Christmas House, covered in lights and figures |
+| [ ] ^beo7rf | 51 | Curiosity | Shoeless Keys | Desert Island Piano, piano on a tiny far-west island |
+| [ ] ^z92aid | 54 | Curiosity | Abismo Key | Abismo Key Carcass, strange bones on the south shore |
+| [ ] ^mwrah5 | 56 | Curiosity | Mile Zero Air Station | Goose Key Carcass, strange bones on the north shore |
+| [ ] ^kw7ms0 | 61 | Curiosity | Permit Keys | Fingerpost, signpost on the large middle island |
+| [ ] ^n1nvm0 | 64 | Curiosity | Watson Bay | Unidentified Animal Pen (UAP), flying-saucer animal shed in a yard on Kingston Road |
+| [ ] ^95xcky | 66 | Curiosity | Key Lento | Plunge Masters Deep Sea Chalet, painting on the dive center's outside wall |
+| [ ] ^ozu5vw | 70 | Sculpture | Shoeless Keys | Grassrivers Visitor Center Statue, animal statue on Old Fort Road |
+| [ ] ^mwqw2z | 72 | Sculpture | Key Lento | Fatal Incursion Plaque, metal figures by the two plaques at the water |
+| [ ] ^idu2k7 | 73 | Sculpture | Corsair Key | Triangler Sculpture, leaping fish in the water |
+| [ ] ^7tzgso | 84 | Sculpture | Capri | The Grand Turkey of Capri, turkey statue in the waterfront park |
+| [ ] ^yc4gat | 87 | Sculpture | Key Lento | The Wonder Whale, big whale at Sunbelt Highway and Lemon Street |
+| [ ] ^gbqk2o | 90 | Billboard | Mariana County | Peewees Billboard, beside US-82 (scan from the west side) |
+
+#### Cocaine flamingos (30 spots)
+
+White-beaked lawn flamingos; shoot one and the notification says if it counted.
+
+| Got | # | Where |
+| --- | --- | --- |
+| [ ] ^d8vpc9 | 1 | Belpoint southeast docks |
+| [ ] ^s90qlp | 2 | Belpoint big white house, front |
+| [ ] ^kv06uv | 3 | Belpoint small white house, corner |
+| [ ] ^zq4525 | 4 | Belpoint beach, inside the burning container |
+| [ ] ^uvls3a | 5 | Belpoint beach campfire |
+| [ ] ^5gg31z | 6 | Belpoint, yellow container in the water |
+| [ ] ^mzkogv | 7 | Watson Bay motel trash pile |
+| [ ] ^minzmg | 8 | Key Lento, eccentric house garden |
+| [ ] ^j9dolk | 9 | Capri Halloween house garden |
+| [ ] ^0x6h9c | 10 | Capri, house west of Volcano Coffee Co. |
+| [ ] ^szzdpo | 11 | Capri, La Costa |
+| [ ] ^6fm06e | 12 | Watson Bay north end, backyard |
+| [ ] ^xswwiz | 13 | Abismo Key southeast coast |
+| [ ] ^4tb76v | 14 | Key Lento, east of the Rusty Anchor |
+| [ ] ^971i80 | 15 | Key Lento, Surfside Dr white house corner |
+| [ ] ^qkrwnp | 16 | Key Lento, Sunset Dr lawn |
+| [ ] ^58vaak | 17 | Key Lento rocks, north of The Wonder Whale |
+| [ ] ^ywn0po | 18 | Mile Zero, Southwind rock pool |
+| [ ] ^pi7a57 | 19 | Key Lento west shore, blue house garden |
+| [ ] ^pvtuje | 20 | Mile Zero, Southwind stone shack |
+| [ ] ^fjwku9 | 21 | Belpoint Lighthouse, top |
+| [ ] ^ks5fvp | 23 | Roadside shop northwest of Capri |
+| [ ] ^fendpi | 25 | Watson Bay alley |
+| [ ] ^tj77sa | 28 | South of Shoeless Keys |
+| [ ] ^sht4sm | 30 | Shoeless Keys, in the water |
+| [ ] ^5qownv | 31 | Belpoint northern pier |
+| [ ] ^j37s68 | 32 | Capri bridge, northeast corner |
+| [ ] ^dalmq8 | 33 | Capri painted house, west side |
+| [ ] ^xz955z | 34 | Belpoint, tipped-over boat |
+| [ ] ^q169ht | 73 | Riquezas Keys, southwest building |
+
+#### Underwater discoveries (24)
+
+Not Kenton’s wrecks (you have those). Dive close to each one and it counts.
+
+| Got | Discovery | Where |
+| --- | --- | --- |
+| [ ] ^u43po9 | BURG Facility 1 | Offshore, west of Mile Zero Air Station, below the yellow platform |
+| [ ] ^pr5waa | Underwater Hotel | West side of Key Lento, just offshore |
+| [ ] ^izawws | Trolley Car Reefs | Along the row of sunken trolley cars in the Keys |
+| [ ] ^wwhuwo | BURG Facility 4 | North of Mile Zero Air Station, below the isolated yellow platform |
+| [ ] ^4fb7es | Wrecked Galleon | Open water south of the Keys, on the seabed |
+| [ ] ^5xim5i | Downed Private Jet | Open water southwest of Key Lento |
+| [ ] ^ypqsfc | Coral Farm | South of the Keys, at seabed level |
+| [ ] ^6kx5d7 | Sunken Fishing Vessel | South of Key Lento, on the seabed |
+| [ ] ^a9w8fm | Wrecked Submarine | Beyond Key Lento’s southeast shore |
+| [ ] ^gf6bb4 | BURG Facility 5 | East of Key Lento, below the yellow platform |
+| [ ] ^ptq5im | Sunken Passenger Jet | Offshore east of Key Lento |
+| [ ] ^guxds4 | Old Shipwreck | East of Key Lento, on the seabed |
+| [ ] ^6x8dyr | Submerged Fishing Boat | East of Key Lento, on the bottom |
+| [ ] ^61f5j1 | Freighter Wreck | East of Key Lento, on the seabed |
+| [ ] ^qs6e35 | Sunken Helicopter | Just off Key Lento’s east side |
+| [ ] ^gvromt | Wrecked Sailing Ship | East of Key Lento, south of Corsair Key |
+| [ ] ^o3bymp | Sunken Yacht | Northeast of Key Lento |
+| [ ] ^12ylpk | Sailboat Wreck | South of Corsair Key’s south shore |
+| [ ] ^zii95l | Sunken Fighter Plane | Northeast of Key Lento, toward the south side of Peregrine Bay |
+| [ ] ^84mh75 | Leonida Bay Carcass | Southwest of Watson Bay, on the seabed |
+| [ ] ^5qa89i | Bobcat Key Carcass | Northwest of Watson Bay |
+| [ ] ^pjg6cg | Capri Sound Carcass | Southwest of Capri, below the sound |
+| [ ] ^fl706w | BURG Facility 3 | West of Wild Hog Point, below the yellow platform |
+| [ ] ^jdpdqd | Selfie Circle | South of Wild Hog Point, on the seafloor |
+
 #### Challenges you can do here
 
 - [ ] ^1viw0h **Underwater Discoveries:** Find any 25 underwater discoveries.
@@ -404,7 +596,7 @@ One section per county with everything you can tick off there: cards, Jason’s 
 
 :::
 
-::: 📍 Port Gellhorn (Kelly County): 29 cards, 1 Jason style, 6 tattoos, 5 magazines, 7 challenges
+::: 📍 Port Gellhorn (Kelly County): 29 cards, 1 Jason style, 6 tattoos, 5 magazines, 14 WAiNK spots, 15 flamingo spots, 7 challenges
 
 #### Cards (29)
 
@@ -469,6 +661,47 @@ One section per county with everything you can tick off there: cards, Jason’s 
 | [ ] ^8o62uv | 11:59 Survivalist Culture | Eager Beaver Express, Port Gellhorn |
 | [ ] ^a08as4 | Manly Gaze | Location: Farmer Scrumpy's Red Apple Orchard, Manifest Canyon, Kelly County. Climb onto the tractor behind the main building to reach its open back door, then look for the magazine on top of a barrel in that room… |
 
+#### WAiNK spots (14)
+
+| Got | # | Type | Area | Scan |
+| --- | --- | --- | --- | --- |
+| [ ] ^jcvzf7 | 6 | Landmark | Kelly County | Farmer Scrumpy's Apple Orchard, barn on the hill among apple trees |
+| [ ] ^rri4xm | 11 | Landmark | Port Gellhorn | Gellhorn Fun Fair, Ferris wheel of the closed fair |
+| [ ] ^iqyhk2 | 14 | Landmark | Emerald Springs | Sky Ride, top of the old ride by the Emerald River |
+| [ ] ^5kq2vc | 20 | Landmark | Kelly County | Hoffman Observatory, abandoned observatory on a dirt road |
+| [ ] ^urh4it | 24 | Landmark | Emerald Springs | Howe Dairy Farm's Big Udder, cow-painted silo next to CR 62 |
+| [ ] ^nrpyqm | 27 | Landmark | Kelly County | Tucker's Citrus Farms Water Tower, aim up from the ground |
+| [ ] ^flmhr1 | 36 | Curiosity | Emerald Springs | Camp Moonflower, camp sign on Emerald Springs Drive |
+| [ ] ^9tl7tj | 46 | Curiosity | Frogswater | Dino Golf, sign of the closed Dino Adventure Golf |
+| [ ] ^64phj0 | 48 | Curiosity | Emerald Springs | Deserted Home, abandoned house beside the swamp |
+| [ ] ^gt6h03 | 65 | Curiosity | Emerald Springs | Selkie Hole, beam of light seen from the dock inside the sinkhole |
+| [ ] ^mlsks3 | 75 | Sculpture | Gellhorn | Monument of Leonida, pillar at the cliff edge north of town |
+| [ ] ^58hxwo | 81 | Sculpture | Buckskin Swamp | Buckskin Swamp Totem, totem pole behind the plaque on a small island |
+| [ ] ^relb9p | 83 | Sculpture | Frogswater | Thrillbilly Mascot, tire figure beside the Thrillbilly track |
+| [ ] ^jr89bo | 89 | Sculpture | Kelly County | Monument of Leonidan Supremacy, column with globe and horses near SR-73 |
+
+#### Cocaine flamingos (15 spots)
+
+White-beaked lawn flamingos; shoot one and the notification says if it counted.
+
+| Got | # | Where |
+| --- | --- | --- |
+| [ ] ^2orkdv | 83 | Fridge in the garbage heap, island west of Port Gellhorn |
+| [ ] ^fraimj | 84 | Yellow bungalow roof |
+| [ ] ^ooesfs | 85 | Washburn Ave gnome garden |
+| [ ] ^l9u814 | 86 | Trailer park white shed |
+| [ ] ^853dku | 87 | Ignatius Rd empty pool |
+| [ ] ^ozll16 | 88 | South Kelly County restrooms |
+| [ ] ^gta7b6 | 89 | Island west of Manifest Canyon |
+| [ ] ^80i66u | 92 | Buckskin Swamp, swamp camp |
+| [ ] ^6akw2k | 94 | Southwest of Draper Island |
+| [ ] ^j87gie | 95 | Near Prairie Court |
+| [ ] ^hbp048 | 96 | Orchard Ave, south of Port Gellhorn |
+| [ ] ^82air6 | 97 | North of Port Gellhorn |
+| [ ] ^ngvsy0 | 98 | Buckskin Swamp, floating |
+| [ ] ^z3ss9m | 99 | Avery Inn, by the payphone |
+| [ ] ^h3oa12 | 100 | Flea market north of Port Gellhorn |
+
 #### Challenges you can do here
 
 - [ ] ^odakx5 **Golf Rookie:** Play 18 holes at King Gator or Frontier Adventure Golf within 30 minutes, at 3 under par or better. (King Gator or Frontier)
@@ -481,7 +714,7 @@ One section per county with everything you can tick off there: cards, Jason’s 
 
 :::
 
-::: 📍 Leonard County: 33 cards, 1 watch, 3 magazines, 4 challenges
+::: 📍 Leonard County: 33 cards, 1 watch, 3 magazines, 3 WAiNK spots, 13 flamingo spots, 1 dive, 4 challenges
 
 #### Cards (33)
 
@@ -537,6 +770,42 @@ One section per county with everything you can tick off there: cards, Jason’s 
 | [ ] ^bcw54x | Foiled | Location: Unlocked Garage West of Andy's House, Belville. On a bed inside a breakable garage on the northern row of houses west of Andy's house in Belville, Leonard County… |
 | [ ] ^ziifm5 | Outback Gas Junkie Book Swap | Book swap in the southern suburb of Waning Sands, Leonard County. The mushroom-shaped shelf is outside a cream-colored house on Mamey Cir. |
 
+#### WAiNK spots (3)
+
+| Got | # | Type | Area | Scan |
+| --- | --- | --- | --- | --- |
+| [ ] ^rpr6mt | 13 | Landmark | Little Hardin Island | St. Lucia Lighthouse, striped lighthouse in the north of the island |
+| [ ] ^orbuyq | 53 | Curiosity | Belville | Belville Topiary, snake-shaped hedge behind a house on Harmony Drive |
+| [ ] ^07bhwf | 92 | Billboard | Leonard County | Peewees Billboard, east side of SR-27 south of the junction |
+
+#### Cocaine flamingos (13 spots)
+
+White-beaked lawn flamingos; shoot one and the notification says if it counted.
+
+| Got | # | Where |
+| --- | --- | --- |
+| [ ] ^o9tv8h | 113 | Little Hardin Island, south end |
+| [ ] ^kbel22 | 114 | South of Vinewood Beach |
+| [ ] ^tbc3v6 | 115 | Back yard west of Belville |
+| [ ] ^f9r6zr | 116 | Garage south of Waning Sands |
+| [ ] ^kcy698 | 117 | South of Waning Sands, second |
+| [ ] ^bp3r8g | 118 | South of Waning Sands, third |
+| [ ] ^socr2w | 119 | Waning Sands |
+| [ ] ^zguab1 | 120 | South of Vinewood Beach, second |
+| [ ] ^z4mo7b | 121 | Richard Barebone State Park, ship hull |
+| [ ] ^opm4rp | 122 | Richard Barebone State Park, rock by the wreck |
+| [ ] ^j66g8e | 123 | Front lawn west of Belville |
+| [ ] ^kd2el0 | 124 | Round island north of Lake Leonida |
+| [ ] ^dloi7s | 125 | Little Hardin Island, second rocky hole |
+
+#### Underwater discoveries (1)
+
+Not Kenton’s wrecks (you have those). Dive close to each one and it counts.
+
+| Got | Discovery | Where |
+| --- | --- | --- |
+| [ ] ^39cf1j | BURG Facility 2 | East of Little Hardin Island, below the yellow platform |
+
 #### Challenges you can do here
 
 - [ ] ^3q5kej **Waning Sands Run:** Go on foot from the gate of The Tip pier to Waning Sands within 13 minutes, without taking damage. (starts at The Tip pier)
@@ -546,7 +815,7 @@ One section per county with everything you can tick off there: cards, Jason’s 
 
 :::
 
-::: 📍 Mount Kalaga (Lummox County): 26 cards, 6 tattoos, 2 watches, 1 magazine, 1 challenge
+::: 📍 Mount Kalaga (Lummox County): 26 cards, 6 tattoos, 2 watches, 1 magazine, 21 WAiNK spots, 14 flamingo spots, 1 challenge
 
 #### Cards (26)
 
@@ -605,13 +874,60 @@ One section per county with everything you can tick off there: cards, Jason’s 
 | --- | --- | --- |
 | [ ] ^n46fyv | The Cowboy's Prayer is to Die Young | Location: Grayson Motel reception, Rockledge Rd, Moreau. The motel sits just north of Taco Bomb West Kalaga in Lummox County, and the book is on the table immediately to your right as you enter reception… |
 
+#### WAiNK spots (21)
+
+| Got | # | Type | Area | Scan |
+| --- | --- | --- | --- | --- |
+| [ ] ^xadam4 | 3 | Landmark | Lummox County | Bonanza Giant, large wooden figure on a wooded hill |
+| [ ] ^6fs37q | 5 | Landmark | Lummox County | Lawton Co. Paper Mill, ruined mill by the river |
+| [ ] ^d7lhss | 16 | Landmark | Lummox County | Outlaw's Cabin, collapsing cabin off Rockledge Road |
+| [ ] ^jue2tf | 18 | Landmark | Lummox County | Kalaga Lookout, painted rock on a ledge below the peak ruins |
+| [ ] ^2zqndl | 19 | Landmark | Lummox County | Grayson Cairns, stacked stones on a hilltop between four side roads |
+| [ ] ^mvt552 | 22 | Landmark | Grayson | Grayson Assembly, church front door in the middle of town |
+| [ ] ^okvq5v | 30 | Landmark | Lummox County | Tallaloko Amphitheater, bell house at the center of the ruins |
+| [ ] ^8szxiu | 33 | Curiosity | Lummox County | Wreck of the Meerwunder, cargo ship on its side among containers |
+| [ ] ^e6j628 | 38 | Curiosity | Lummox County | Fossilized Prints, footprints in rock under the bridge |
+| [ ] ^4yjcgd | 40 | Curiosity | Lummox County | Fairy Lane, small red house on the forest path between two arches |
+| [ ] ^zstlo0 | 42 | Curiosity | Lummox County | Imperial Spanish Ruins, inside the ruined tower's foot, aiming up |
+| [ ] ^4pvckb | 43 | Curiosity | Lummox County | Intriguing Substance, green slime on the wall under the sewer stairs |
+| [ ] ^45l4ww | 49 | Curiosity | Mount Kalaga | Lovers Lookout, wooden arch over the drop |
+| [ ] ^olbf7m | 50 | Curiosity | Grayson | Pet Cemetery, small gravestones south of town on SR-73 |
+| [ ] ^t8rjh4 | 57 | Curiosity | Moreau | C0-B8 Engine, rocket engine stuck in the ground near the gold mine |
+| [ ] ^xp112l | 58 | Curiosity | Featherstone Islands | C0-B8 Debris, rocket parts on a small island |
+| [ ] ^2s8q7v | 59 | Curiosity | Featherstone Islands | C0-B8 Fairing, rocket nose shell on the west shore of the eastern island |
+| [ ] ^8s50jk | 71 | Sculpture | Lummox County | Junkyard T-Rex, dinosaur made of hubcaps on a side road |
+| [ ] ^bulohk | 74 | Sculpture | Lummox County | Chariot to Valhalla, rusty motorcycle memorial beside Rockledge Road |
+| [ ] ^cyx0qf | 76 | Sculpture | Millport | Mother Rushwood, wooden statue at the shipping yard corner |
+| [ ] ^rxrcjs | 93 | Billboard | Lummox County | Peewees Billboard, west side of US-628 |
+
+#### Cocaine flamingos (14 spots)
+
+White-beaked lawn flamingos; shoot one and the notification says if it counted.
+
+| Got | # | Where |
+| --- | --- | --- |
+| [ ] ^p0n5g4 | 75 | Featherstone north island, shipwreck patch |
+| [ ] ^od75tg | 76 | Featherstone north island, containers |
+| [ ] ^xvp0oa | 77 | Featherstone north island, west rock |
+| [ ] ^vjls63 | 78–80 | Meerwunder beach (3) |
+| [ ] ^wvq2pb | 81–82 | Meerwunder beach, west of the containers (2) |
+| [ ] ^l3rwly | 104 | Cave entrance southwest of Hyde Island |
+| [ ] ^jcnbt9 | 105 | Inside that cave |
+| [ ] ^jv40sq | 106 | Northeast of Moreau (use Focus) |
+| [ ] ^nw0a1h | 107 | Waterfall |
+| [ ] ^tfwb52 | 108 | In the water northwest of Bonanza |
+| [ ] ^pr6l95 | 109 | Fire pit south of Bonanza |
+| [ ] ^mr7ke8 | 110 | In the water north of Bonanza |
+| [ ] ^0wxn7i | 111 | South of Bonanza |
+| [ ] ^73a4wv | 112 | North of Grayson |
+
 #### Challenges you can do here
 
 - [ ] ^nrp1tj **Southwind Cycle:** Ride a bicycle from Williams Guest House in Grayson to Chicky's Tiki Bar in Southwind within 22 minutes, without falling off.
 
 :::
 
-::: 📍 Ambrosia (Kelly County): 16 cards, 1 tattoo, 1 watch, 1 magazine
+::: 📍 Ambrosia (Kelly County): 16 cards, 1 tattoo, 1 watch, 1 magazine, 3 WAiNK spots, 6 flamingo spots
 
 #### Cards (16)
 
@@ -654,9 +970,30 @@ One section per county with everything you can tick off there: cards, Jason’s 
 | --- | --- | --- |
 | [ ] ^x7jblj | Humanity vs Space Book Swap | Book swap in Ambrosia, Kelly County, on the southwestern shore of Lake Leonida. The boat-shaped shelf stands in the open next to two trees at the corner of Reservoir St. |
 
+#### WAiNK spots (3)
+
+| Got | # | Type | Area | Scan |
+| --- | --- | --- | --- | --- |
+| [ ] ^k62w6t | 1 | Landmark | Ambrosia | Old Goliath, giant old tree at Magnolia Road and Sycamore Avenue |
+| [ ] ^bm3byn | 34 | Curiosity | Ambrosia | Anti Sugar Residence, lone house at the west construction site |
+| [ ] ^fui8jv | 62 | Curiosity | Ambrosia | Spaceship House, home-made lander on the roof |
+
+#### Cocaine flamingos (6 spots)
+
+White-beaked lawn flamingos; shoot one and the notification says if it counted.
+
+| Got | # | Where |
+| --- | --- | --- |
+| [ ] ^91wyrw | 90 | Ambrosia porch |
+| [ ] ^2joyzj | 91 | Floating in the canal south of Ambrosia |
+| [ ] ^bzyr4w | 93 | Southeast of Ambrosia |
+| [ ] ^ddobml | 101 | Southeast of Ambrosia, second |
+| [ ] ^spfbmk | 102 | Southwest of Ambrosia |
+| [ ] ^eo3h6o | 103 | Ambrosia, Magnolia Rd green house |
+
 :::
 
-::: 📍 Grassrivers (Mariana County): 6 cards, 1 challenge
+::: 📍 Grassrivers (Mariana County): 6 cards, 5 WAiNK spots, 7 flamingo spots, 1 dive, 1 challenge
 
 #### Cards (6)
 
@@ -670,6 +1007,38 @@ One section per county with everything you can tick off there: cards, Jason’s 
 | [ ] ^sblbrs | 190 | LS Corkers | Samuel Buono (Silver) | Grassrivers, Mariana County Sheriff's Office on US-82. Climb the radio tower outside the station to the top and check on top of the electrical box. |
 | [ ] ^y2eg2y | 271 | Top Hooker | Sapphire (Gold) | Grassrivers has a stone tower in its central west, and this card rests on a narrow ledge at the very top. The tower's ladder is broken and starts out of reach, so park a vehicle against the base and stand on its roof to grab it. |
 | [ ] ^rc3tsc | 50 | VC Manatees | Anthony Ross (Green) | Drive into western Pelican Valley and look for a small swamp outpost with an outdoor toilet. The Green card is tucked into a magazine sitting beside that toilet. |
+
+#### WAiNK spots (5)
+
+| Got | # | Type | Area | Scan |
+| --- | --- | --- | --- | --- |
+| [ ] ^r2der7 | 15 | Landmark | Pelican Valley | Pelican Valley Observation Tower, lookout off Sweetbay Road |
+| [ ] ^nbjhh9 | 37 | Curiosity | Wetman Bay | Dead Sharks, on the beach of the long island |
+| [ ] ^xr74jg | 47 | Curiosity | Wetman Bay | NoFlusher Homestead, main house on the Y-shaped island |
+| [ ] ^pke6zs | 55 | Curiosity | Wetman Bay | Wetman Bay Carcass, strange bones on a middle island |
+| [ ] ^m9c786 | 63 | Curiosity | Cottonmouth Lake | Vibrant Pond, warning sign on the shore where dead fish float |
+
+#### Cocaine flamingos (7 spots)
+
+White-beaked lawn flamingos; shoot one and the notification says if it counted.
+
+| Got | # | Where |
+| --- | --- | --- |
+| [ ] ^c9xout | 22 | Permit Keys, Beach Party Site sunflower shack |
+| [ ] ^v0ltkl | 24 | Southwest Grassrivers, front door |
+| [ ] ^7p30vg | 26 | Southeast Grassrivers |
+| [ ] ^v3ng08 | 27 | Southwest Pelican Valley |
+| [ ] ^3g8gwe | 29 | Northwest Grassrivers |
+| [ ] ^fz44bh | 35 | North Gullet Marsh crate |
+| [ ] ^cop7qx | 74 | Cottonmouth Lake sandbar island |
+
+#### Underwater discoveries (1)
+
+Not Kenton’s wrecks (you have those). Dive close to each one and it counts.
+
+| Got | Discovery | Where |
+| --- | --- | --- |
+| [ ] ^jvqgjq | Aquatic Bones | Sea southwest of Big Pine |
 
 #### Challenges you can do here
 
