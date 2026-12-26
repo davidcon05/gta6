@@ -4,23 +4,23 @@ You finished the story at 80%. **Do 100% first:** the platinum includes it (“A
 
 ### Your run order
 
-Based on your Stats page on December 19. Each run bundles things you can do together.
+Based on your Progress screen on December 25. Each run bundles things you can do together.
 
 - [ ] ^r2lx04 **1. Quick wins:** Mini golf (2 of 2) is done. Left: the **last video game** (3 of 4; see the table below), the **last unique playlist** (scan its posters with WAiNK; see below), and the **last Papa Audacity mission, The Audacity** (the launch party). Save first, and sell your DacityCoin after the helicopter ride, before the final jump, for $25,250 (see [Stats & quests](#stats)).
-- [ ] ^v9mygo **2. Road trip:** 28 more stick-ups (gang operations are all done). Do them as you come across them: convenience stores (most gas stations have one), liquor stores and fast food joints. **Check each one for collectibles** (magazines, cards, watches) before you leave. On the way, study animals with binoculars (79), sit at meditation spots (12) and take any stunt jump or bridge you pass (289).
-- [ ] ^9mlk50 **3. Race day:** 13 more unique race wins (17 of 30), each a different regular race. The 10 race challenge golds are done.
+- [ ] ^v9mygo **2. Road trip:** stick-ups (50 of 50) and gang operations are done. Still pick up meditation spots (12) and any stunt jump or bridge you pass (287) as you drive around.
+- [ ] ^9mlk50 **3. Race day (done):** all 30 unique races and the 10 race challenge golds.
 - [ ] ^k961u0 **4. Boat day:** 27 underwater discoveries, plus Kenton’s sets until you have 5 of 7. Kenton’s wrecks alone won’t finish it (see below).
-- [ ] ^gndd3n **5. Shooting ranges:** 40 golds at Griffin and Rodgers Ranch. Few places, but a grind.
-- [ ] ^8jes81 **6. Drones:** 42 time trials at 14 Top Fun vans, 3 each. Beat par on the first two; the third only needs finishing.
-- [ ] ^h7kt2d **7. Killtelligence day (Jason):** Bret’s 14 remaining target decks. Required for 100%.
+- [ ] ^gndd3n **5. Shooting ranges:** 40 more golds (2 of 42) at Griffin and Rodgers Ranch. Few places, but a grind.
+- [ ] ^8jes81 **6. Drones:** 41 more time trials (1 of 42) at 14 Top Fun vans, 3 each. Beat par on the first two; the third only needs finishing.
+- [ ] ^h7kt2d **7. Killtelligence day (Jason):** Bret’s 13 remaining target decks (2 of 15). Required for 100%. Study animals with binoculars while you hunt: 54 more (46 of 100).
 - [ ] ^f3lm9w **8. Flamingo day:** shoot 100 cocaine flamingos, the white-beaked lawn ones.
 - [ ] ^w4nk8p **9. WAiNK day:** scan the 91 WAiNK locations you have left.
 - [ ] ^9uu3ie **10. Hangouts:** 5 pool opponents, 90 basketball hoops.
 - [ ] ^qq66n9 **11. Card day:** 15 card sets. Sweep by region, not by set (see the card plan below).
-- [ ] ^c4rd2m **12. Magazine day:** 17 more magazines, books and comics.
-- [ ] ^st7l3x **13. Style day:** 42 more styles, mostly tattoo magazines and watches.
+- [ ] ^c4rd2m **12. Magazine day:** 13 more magazines (17 of 30), books and comics.
+- [ ] ^st7l3x **13. Style day:** 40 more styles (30 of 70), mostly tattoo magazines and watches.
 
-Challenges (48 left) mostly fill in as you play; check them after the drones (run 6).
+Challenges (25 of 70, so 45 left) mostly fill in as you play; check them after the drones (run 6).
 
 ### How to do them
 
@@ -55,9 +55,9 @@ You can’t tell whether a poster is already scanned, so rescan all four if the 
 
 :::
 
-::: Unique races (30 different wins needed · you: 17)
+::: Unique races (30 different wins needed · you: 30, done)
 
-**Not the same as the race challenges.** Unique Races (Progress > Activities) counts each *different* regular race you win: street, off-road and track races. Winning the same race twice adds nothing. You need 13 more wins, and 20 also gets the Earn Cash, Not Kudos trophy.
+**Not the same as the race challenges.** Unique Races (Progress > Activities) counts each *different* regular race you win: street, off-road and track races. Winning the same race twice adds nothing. You have all 30. 20 also got you the Earn Cash, Not Kudos trophy.
 
 Do one location at a time. Each one says what vehicle to bring; the rating is the road rating band your vehicle must fit, and buy-ins are minimums.
 
@@ -180,7 +180,7 @@ Sources: [Nerd Burglars](https://nerdburglars.net/gameguides/gta-6-underwater-di
 
 :::
 
-::: Killtelligence day: Bret’s target decks (14 left)
+::: Killtelligence day: Bret’s target decks (13 left)
 
 All 15 decks count for 100%. Play as Jason, alone; Bret texts each deck after the last one is handed in at Killtelligence Provisions, his cabin near Mount Kalaga. Use the W-22 for small animals, the Hawk & Little or Mediator for medium ones and the SM-69 for big game. Grouped by region so you can chain them; decks still come one at a time.
 
@@ -246,9 +246,9 @@ Sources: [card checklist](https://game-checklists.com/gta6/card-sets-checklist/)
 
 :::
 
-::: Easiest magazines, books and comics (17 more needed)
+::: Easiest magazines, books and comics (13 more needed)
 
-You have 13 of 30. These are in the open and not tied to a chapter; skip any you already have.
+You have 17 of 30. These are in the open and not tied to a chapter; skip any you already have.
 
 - **La Perle, Xero Food Mart rack:** Ratface and Special Friends Force.
 - **Port Gellhorn:** The Johnsons (Alpha Gas); Dicked Down Deep in Space (trailer northwest of the station garage).
@@ -260,7 +260,7 @@ Source: [magazine checklist](https://game-checklists.com/gta6/magazines-books-co
 
 :::
 
-::: Easiest styles (42 more needed)
+::: Easiest styles (40 more needed)
 
 You did the hair magazines, so go for tattoo magazines (17) and luxury watches (34). Scan each magazine with WAiNK.
 
@@ -279,16 +279,16 @@ You did the hair magazines, so go for tattoo magazines (17) and luxury watches (
 
 ### Robberies
 
-- [ ] ^aqp7wb Gang Operations 39 of 39 (see [Robberies](#robberies)) · *you: all cleared*. Finding the Key items is what counts; you don’t have to take the vehicles.
-- [ ] ^rhzpc0 Bank Jobs 22 of 22
-- [ ] ^c89iwj Bank Vaults 8 of 8 (see [Bank jobs](#bank))
-- [ ] ^e3446t Payday Loan Jobs 7 of 7
-- [ ] ^g3d7eq Smash ’N’ Grabs 34 of 35
-- [ ] ^clxqs0 Stick Ups 50 of 91 · *you: 22*
-- [ ] ^vo5tou Fence $100,000 of narcotics
-- [ ] ^h6sflc Fence $100,000 of jewelry
-- [ ] ^4iwnlc Fence $250,000 of marked bills
-- [ ] ^ud8ls3 Fence $200,000 of vehicles
+- [ ] ^aqp7wb Gang Operations 39 of 39 (see [Robberies](#robberies)) · *you: done*
+- [ ] ^rhzpc0 Bank Jobs 22 of 22 · *you: done*
+- [ ] ^c89iwj Bank Vaults 8 of 8 (see [Bank jobs](#bank)) · *you: done*
+- [ ] ^e3446t Payday Loan Jobs 7 of 7 · *you: done*
+- [ ] ^g3d7eq Smash ’N’ Grabs 34 of 35 · *you: done*
+- [ ] ^clxqs0 Stick Ups 50 of 91 · *you: 50, done*
+- [ ] ^vo5tou Fence $100,000 of narcotics · *you: done*
+- [ ] ^h6sflc Fence $100,000 of jewelry · *you: done*
+- [ ] ^4iwnlc Fence $250,000 of marked bills · *you: done*
+- [ ] ^ud8ls3 Fence $200,000 of vehicles · *you: done*
 
 ### Collectibles and exploration
 
@@ -296,28 +296,28 @@ You did the hair magazines, so go for tattoo magazines (17) and luxury watches (
 - [ ] ^lp66zq Collectible Card Sets 15 · *you: 0*
 - [ ] ^m85snu WAiNK Locations 100 · *you: 9*
 - [ ] ^3q5ezp Underwater Discoveries 33 of 33 · *you: 6*
-- [ ] ^u8vp0a Magazines, Books and Comics 30 · *you: 13*
+- [ ] ^u8vp0a Magazines, Books and Comics 30 · *you: 17*
 - [ ] ^hu6qmg Meditations 15 · *you: 3*
 - [ ] ^cs89o5 Cocaine Flamingos 100 · *you: 0*
 - [ ] ^rcvffe Unique Playlists 2 of 2 · *you: 1*. **[The Vault](https://www.pushsquare.com/guides/gta-6-unique-playlist-locations):** red gas-mask poster at the top of the stairs in The Vault nightclub, NW 7th St, Downtown. **[The Sniper of La Perle](https://powerpyx.com/gta-6-all-unique-playlist-collectible-locations)** (all 4): Aunt Zola’s pinboard left of the entrance and Twa Ponya Tattoo table on the right (La Perle), Drip Drops counter behind the clerk’s monitor (La Perle), and upstairs at Jack of Hearts, Crosstown, first door on the left in the studio corridor.
-- [ ] ^8e7c3v Discovered Styles 70 of 79 · *you: 28*
+- [ ] ^8e7c3v Discovered Styles 70 of 79 · *you: 30*
 - [ ] ^a9qbtj Base-Model Vehicles 200 of 277
 - [ ] ^8xb4sq Standard Issue Weapons 50 of 66
-- [ ] ^mipnv5 Animals Studied 100 of 255 · *you: 21*
+- [ ] ^mipnv5 Animals Studied 100 of 255 · *you: 46*
 
 ### Activities
 
-- [ ] ^68h8tv Unique Races 30 of 40 · *you: 17*. Different regular races won, not the challenges (see Unique races above).
+- [ ] ^68h8tv Unique Races 30 of 40 · *you: 30, done*
 - [ ] ^9i5329 Race Challenge Gold Medals 10 of 13 · *you: 10, done*
 - [ ] ^63ks0j Shooting Range Gold Medals 42 of 42 · *you: 2*
 - [ ] ^hd7uqi Video Games: play all 4 · *you: 3*
 - [ ] ^8nhg61 Pool Opponents 5 of 7 · *you: 0*
 - [ ] ^5xdoua Mini Golf 2 of 3 locations · *you: 2, done*
 - [ ] ^lknhma Basketball Hoops 90 of 100 · *you: 0*
-- [ ] ^4dxs1b Drone Time Trials 42 of 42 · *you: 0*
-- [ ] ^6rknju Stunts 300 of 397 (the trophy only needs 250) · *you: 11*
-- [ ] ^7a59he Challenges 70 of 80 · *you: 22*
-- [ ] ^zl62x1 Bret’s Target Decks 15 of 15 · *you: 1*
+- [ ] ^4dxs1b Drone Time Trials 42 of 42 · *you: 1*
+- [ ] ^6rknju Stunts 300 of 397 (the trophy only needs 250) · *you: 13*
+- [ ] ^7a59he Challenges 70 of 80 · *you: 25*
+- [ ] ^zl62x1 Bret’s Target Decks 15 of 15 · *you: 2*
 - [ ] ^5hbe0a Optional Tasks 100
 
 ## After 100%: the rest of the platinum

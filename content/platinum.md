@@ -53,7 +53,7 @@ Most of these come from the [100%](#complete) runs, so that tab has the details.
 - [ ] ^h2n6rd “Win a Top Fun Drone Race at every location.” All 14 Top Fun vans. Same as run 6 on the [100%](#complete) tab.
 
 #### Earn Cash, Not Kudos (bronze)
-- [ ] ^e4v1kp “Win 20 different races.” You have 17, so 3 more. These are regular races, not the race challenges; they also count toward Unique Races on the [100%](#complete) tab, which needs 30.
+- [ ] ^e4v1kp “Win 20 different races.” You have 30 different race wins, so this should already be earned. Check your trophy list.
 
 #### The Shootist (silver)
 - [ ] ^s9j3tb “Earn a gold medal in all Shooting Range challenges.” All 42 golds. Run 5 on the [100%](#complete) tab.
