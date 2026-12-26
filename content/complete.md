@@ -17,7 +17,7 @@ Based on your Progress screen on December 25. Each run bundles things you can do
 - [ ] ^f3lm9w **9. Flamingo day:** shoot 100 of the 125 cocaine flamingos (0 of 100). Full list by region below.
 - [ ] ^9uu3ie **10. Basketball day:** sink a shot at 90 of the 100 hoops (0 of 90). Full list by region below.
 - [ ] ^w4nk8p **11. WAiNK day:** scan 91 more WAiNK locations (9 of 100). Full list by county below.
-- [ ] ^qq66n9 **12. Card day:** 15 card sets, 372 cards. Card-by-card list below, county by county; the last county finishes the last sets.
+- [ ] ^qq66n9 **12. Card day:** 15 card sets, 369 cards left. Card-by-card list below, county by county; the last county finishes the last sets.
 - [ ] ^st7l3x **13. Style day:** 40 more styles (30 of 70): Jason’s 13 magazines, 15 tattoo magazines and 21 watches, minus 9 you can skip. Full lists below.
 
 Challenges (25 of 70, so 45 left) mostly fill in as you play; check them after the drones (run 7).
@@ -494,15 +494,15 @@ Numbers match the [WAiNK checklist](https://pindrop.gg/gta-6/checklists/waink-sc
 
 :::
 
-::: Card day: card by card, county by county (15 of 18 sets · you: 0)
+::: Card day: card by card, county by county (15 of 18 sets · you: 0 sets, 3 cards)
 
 **Do these 15 sets:** all 13 small ones plus **Ratface** and **Ed Comics**, the two 36-card sets with the most cards in Vice City. **Skip** Right Wing, Jack of Hearts and Nine1Nine; their cards are spread over the whole map.
 
-That’s 372 cards. Go county by county in this order and every set finishes in the county listed under “Sets you finish here”, so by the last county you’re done. Tick each card as you get it; tell me which ones you already have and I’ll take them off the list.
+That’s 369 cards still to find (372 minus the 3 you have). Go county by county in this order and every set finishes in the county listed under “Sets you finish here”, so by the last county you’re done. Tick each card as you get it; tell me which ones you already have and I’ll take them off the list.
 
 Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sell them:** a card counts once you pick it up, and selling one at a pawn shop doesn’t take it off your Progress list ([AllThingsHow](https://allthings.how/gta-6-should-you-sell-collectible-cards/)).
 
-#### Vice City (190 cards)
+#### Vice City (188 cards)
 
 **Sets you finish here:** none yet.
 
@@ -532,7 +532,6 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^z3vkrw | 102 | Club De Futbol | Ian Harris (Gold) | Mansion garage on the western side of Delamore Dr in Leaf Links. The card is on the second shelf of the shelving unit inside. |
 | [ ] ^mxdxtq | 284 | Delights Dancers | Mario | On the roof of the Vice-Dale Water and Sewage building, where VCIA meets Southside. Climb up and walk along the edge of the roofline to find it. |
 | [ ] ^9arwyr | 286 | Delights Dancers | Cyrus | Top floor of Park Apartments in eastern VCIA. Enter the second-to-last apartment on the right; the card is on the side of the kitchen fridge. |
-| [ ] ^ufx214 | 288 | Delights Dancers | Lance | On the desk inside a lifeguard stand on the southern shoreline of Vice Beach. Climb up into the stand to grab it. |
 | [ ] ^w2spxi | 289 | Delights Dancers | Crystal | Under a chair on a stone balcony in Downtown Vice City. Reach it from the alleys that branch off East Royale St. |
 | [ ] ^4gmqlq | 290 | Delights Dancers | Tracy | Salton, Vice-Dale Water Dept. facility on Westbrook Dr, upper storage room of the riverside building reached by the rear ladder, on the floor by a folding chair. |
 | [ ] ^0236c1 | 292 | Delights Dancers | Kandi | Second floor above Farmacia Tu Salud at Northbrook Dr and NW 4th Ave in Little Cuba. Go into the bathroom of the first apartment and check the toilet. |
@@ -687,7 +686,6 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^yojwdl | 28 | VC Narcos | Beck R. Heffer (Silver) | Hamlet, Te Invito building, on the arched ledge of the tower above the entrance. The Silver tag is the card's rarity colour, and the Orange and Teal versions of Beck R. Heffer are separate cards in the Vice City Narcos set. |
 | [ ] ^8tlsgi | 29 | VC Narcos | Beck R. Heffer (Teal) | Downtown, Courthouse train station, at the end of the bench on the western platform. This is the Teal version of Beck R. Heffer, and the same set also lists the Orange and Silver versions. |
 | [ ] ^v6qk6g | 30 | VC Narcos | Branko Roncevic | Southern La Perle on NW 9th Ave. Find the red house directly across the street from the bus stop; the card sits on top of the front porch railing. |
-| [ ] ^yfxklw | 31 | VC Narcos | Bryson Powers | Check the southern lifeguard booth on Washington Beach, where the card is tucked into a magazine on the ledge. |
 | [ ] ^3n9t2t | 32 | VC Narcos | Christoph Schulz | Eris store inside Sahara Arena , Downtown. Head through to the staff room behind the fitting counter; the card is on the middle shelf of the storage cabinet. |
 | [ ] ^8g9ru7 | 33 | VC Narcos | Dylan Ezequiel Mack Jr. (Bronze) | Northeastern Downtown, at Sahara Arena . Walk to the middle of the plaza where the giant basketball hoop sculpture stands and grab the card from its base. |
 | [ ] ^7akrin | 34 | VC Narcos | Dylan Ezequiel Mack Jr. (Gold) | Washington Beach, highest rooftop of the Amphitrite Apartments, on a book beside an electrical box. appears in this set in several colours, and Gold is the one found here, alongside Bronze and Silver. |
@@ -771,7 +769,7 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^ty3npy | 46 | VC Narcos | Carl Kasey | Key Lento, Mariana County: in Key Lento Public Park by the basketball court on Surfside Dr. The card is on the ground among some bags under the bench next to the court, close to a picnic table. |
 | [ ] ^8amt7w | 47 | VC Narcos | Nicky McVee (Silver) | Mariana County, Watson Bay: small blue house on Seabell Ave, south of the main road just outside downtown and southwest of Top Fun Drones. The card is on the side of the kitchen fridge. The door is alarmed, so breaking in sets off a crime alert. |
 
-#### Port Gellhorn (34 cards)
+#### Port Gellhorn (33 cards)
 
 **Sets you finish here:** none yet.
 
@@ -781,7 +779,6 @@ Cards can’t be bought, and a duplicate adds nothing. **You don’t have to sel
 | [ ] ^r0uf8o | 256 | Backyard Wrestling | Blood Smith | Kelly County, south-central Manifest Canyon just south of the narrow river. Climb into the treehouse covered by a red tarp and search the floor next to a pile of magazines. |
 | [ ] ^6ch7kc | 76 | Club De Futbol | Ayokunumi Kasimu | Port Gellhorn, Kelly County: in the top row of the stands, next to a backpack. Some players find it instead in a yellow SCOOP container directly west of Roval Jewelry in the Decor District, which needs the Cut-off Tool to open. |
 | [ ] ^lrx719 | 285 | Delights Dancers | Harley | Port Gellhorn, inside Delights Cabaret . The card sits on the seat of a small booth against the east wall. If you miss it before Chapter 2 ends, you can still walk back into Delights later in the game and collect it. |
-| [ ] ^2kruk8 | 291 | Delights Dancers | Vicki | Port Gellhorn, Starlet Motel reception office, on the bathroom floor next to the toilet. Easiest in Chapter 2, but players report you can still come back for it later. If it is not in the office, check the alternate spot on a Southside rooftop at SW 10th Ave and SW 11th St in Vice City. |
 | [ ] ^k5ajpw | 296 | Delights Dancers | Jason | Inside the Delights Cabaret in Port Gellhorn, Kelly County. Go into the club restroom and check the counter by the sinks. |
 | [ ] ^ywkuhw | 454 | Ed Comics | Femi-Nemesis (Bronze) | Found at the entrance to Maroon Key on Aerostat Rd, Kelly County. Climb the small rusted lookout tower; the card is on or beside the blue plastic chair next to the railing. |
 | [ ] ^ov6aa7 | 457 | Ed Comics | Fornicator (Light Blue) | King Gator Adventure Golf , the tower in the middle of the course. Climb up inside the tower; the card sits on top of a barrel. |
