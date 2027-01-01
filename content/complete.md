@@ -1345,7 +1345,7 @@ Start each one once; you don’t need to finish. You have 3 of 4: Bang For Your 
 | Time Jackers: Rewind | Same home console |
 | Bang For Your Buck | Arcade cabinets only: inside The Rusty Anchor, Key Lento (turn left, opposite the bar), or outside Bargain World, Port Gellhorn |
 
-Finishing any one game also earns the Stick Fiddler trophy.
+You finished one, which earned the Stick Fiddler trophy; the rest only need starting.
 
 :::
 

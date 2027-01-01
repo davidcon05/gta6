@@ -1,6 +1,6 @@
 ## Platinum
 
-**You have 39 of 55 trophies** (1 gold, 2 silvers, 36 bronze), as of December 22. That leaves 16: the platinum, A Long Road, 4 silvers and 10 bronzes. Six of those bronzes are visible in your list and four are hidden. Tips come mostly from [PowerPyx](https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap), so trust your trophy list where it differs.
+**You have 40 of 55 trophies** (1 gold, 2 silvers, 37 bronze), as of January 1. That leaves 15: the platinum, A Long Road, 4 silvers and 9 bronzes. Five of those bronzes are visible in your list and four are hidden. Tips come mostly from [PowerPyx](https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap), so trust your trophy list where it differs.
 
 **Cheats turn off trophies** for that session. Don’t use any while you’re hunting these.
 
@@ -33,12 +33,9 @@ Hidden trophies show their names once you earn them. There are 28 in total, and 
 
 :::
 
-### Visible trophies (12 left)
+### Visible trophies (11 left)
 
 Most of these come from the [100%](#complete) runs, so that tab has the details.
-
-#### Stick Fiddler (bronze)
-- [ ] ^mkdokj “Complete an arcade game.” Beat every level of one of the four games: the three on your home console, or Bang For Your Buck at an arcade cabinet. Starting them (done for 100%) isn’t enough; you have to finish one.
 
 #### Master of None (bronze)
 - [ ] ^t1g8ve “Try each type of activity once.” Fishing, hunting, golf, a shooting range, pool, basketball, a video game, a race and every stunt type. Your Stats showed 0 pool games and 0 hoops, so play one game of pool and shoot one hoop, and make sure you’ve done each stunt type (jumps, bridges and so on).
@@ -73,8 +70,8 @@ Most of these come from the [100%](#complete) runs, so that tab has the details.
 #### Vice Got a Price! (platinum)
 - [ ] ^d4k7qh “Congratulations! You’re a Leonida Legend.” Pops with the last one.
 
-::: Already earned (38)
+::: Already earned (40)
 
-Worked out from your list and counts. Story trophies (12), Maximum Withdrawal (silver), Road to Rehabilitation, The Lone Rider, Sneakthief, Gunslinger, Hot Together, Retail Therapy, A Classic Blitz Play, Pest Control, Whip It Good, Positive Mental Attitude, Treat Yo Self, Little Boxes, On the Spot, Dime on the Dollar and Baited My Tackle, plus 10 of the 12 other hidden ones above (Supply & Demand and the 11 to check).
+Worked out from your list and counts. Story trophies (12), Maximum Withdrawal (silver), Strangers & Freaks (silver), Stick Fiddler (January 1), Road to Rehabilitation, The Lone Rider, Sneakthief, Gunslinger, Hot Together, Retail Therapy, A Classic Blitz Play, Pest Control, Whip It Good, Positive Mental Attitude, Treat Yo Self, Little Boxes, On the Spot, Dime on the Dollar and Baited My Tackle, plus 10 of the 12 other hidden ones above (Supply & Demand and the 11 to check).
 
 :::
