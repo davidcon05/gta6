@@ -1,6 +1,6 @@
 ## Platinum
 
-**You have 40 of 55 trophies** (1 gold, 2 silvers, 37 bronze), as of January 1. That leaves 15: the platinum, A Long Road, 4 silvers and 9 bronzes. Five of those bronzes are visible in your list and four are hidden. Tips come mostly from [PowerPyx](https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap), so trust your trophy list where it differs.
+**You have 42 of 55 trophies** (1 gold, 3 silvers, 38 bronze), as of January 1. That leaves 13: the platinum, A Long Road, 3 silvers and 8 bronzes. Four of those bronzes are visible in your list and four are hidden. Tips come mostly from [PowerPyx](https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap), so trust your trophy list where it differs.
 
 **Cheats turn off trophies** for that session. Don’t use any while you’re hunting these.
 
@@ -33,7 +33,7 @@ Hidden trophies show their names once you earn them. There are 28 in total, and 
 
 :::
 
-### Visible trophies (11 left)
+### Visible trophies (9 left)
 
 Most of these come from the [100%](#complete) runs, so that tab has the details.
 
@@ -49,9 +49,6 @@ Most of these come from the [100%](#complete) runs, so that tab has the details.
 #### Top Fun (bronze)
 - [ ] ^h2n6rd “Win a Top Fun Drone Race at every location.” All 14 Top Fun vans. Same as run 6 on the [100%](#complete) tab.
 
-#### Earn Cash, Not Kudos (bronze)
-- [ ] ^e4v1kp “Win 20 different races.” You have 30 different race wins, so this should already be earned. Check your trophy list.
-
 #### The Shootist (silver)
 - [ ] ^s9j3tb “Earn a gold medal in all Shooting Range challenges.” All 42 golds. Run 5 on the [100%](#complete) tab.
 
@@ -61,17 +58,14 @@ Most of these come from the [100%](#complete) runs, so that tab has the details.
 #### Don’t Touch My Deck (silver)
 - [ ] ^d3k8zx “Complete 3 Collectible Card sets.” Pops early on card day; start with the small sets.
 
-#### You WAiNKer! (silver)
-- [ ] ^y5w1ka “WAiNK It at 100 locations.” WAiNK day on the [100%](#complete) tab.
-
 #### A Long Road (gold, 84%)
 - [ ] ^a6l4rd “Attain 100% Completion.” Everything on the [100%](#complete) tab.
 
 #### Vice Got a Price! (platinum)
 - [ ] ^d4k7qh “Congratulations! You’re a Leonida Legend.” Pops with the last one.
 
-::: Already earned (40)
+::: Already earned (42)
 
-Worked out from your list and counts. Story trophies (12), Maximum Withdrawal (silver), Strangers & Freaks (silver), Stick Fiddler (January 1), Road to Rehabilitation, The Lone Rider, Sneakthief, Gunslinger, Hot Together, Retail Therapy, A Classic Blitz Play, Pest Control, Whip It Good, Positive Mental Attitude, Treat Yo Self, Little Boxes, On the Spot, Dime on the Dollar and Baited My Tackle, plus 10 of the 12 other hidden ones above (Supply & Demand and the 11 to check).
+Worked out from your list and counts. Story trophies (12), Maximum Withdrawal (silver), Strangers & Freaks (silver), Stick Fiddler, Earn Cash Not Kudos, You WAiNKer! (silver), Road to Rehabilitation, The Lone Rider, Sneakthief, Gunslinger, Hot Together, Retail Therapy, A Classic Blitz Play, Pest Control, Whip It Good, Positive Mental Attitude, Treat Yo Self, Little Boxes, On the Spot, Dime on the Dollar and Baited My Tackle, plus 10 of the 12 other hidden ones above (Supply & Demand and the 11 to check).
 
 :::
